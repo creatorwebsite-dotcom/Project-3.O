@@ -1,5 +1,205 @@
 [
   {
+    "id": "fe70e9d4ee55",
+    "intent_signature": "2172740a83__INTENT_APPLY",
+    "title": "NLUJ Various Posts Online Form 2026 (23 Vacancy)",
+    "overview": "National Law University Jodhpur (NLUJ) has released Notification No. NLUJ/Estt/Rect/441/2026/12436 for 23 vacancies, including Professors, Associate Professor, and Assistant Professor posts. Eligible candidates can apply online at nlujodhpur.ac.in till 14 December 2026.",
+    "summary": "National Law University Jodhpur (NLUJ) has released Notification No. NLUJ/Estt/Rect/441/2026/12436 for 23 vacancies, including Professors, Associate Professor, and Assistant Professor posts. Eligible candidates can apply online at nlujodhpur.ac.in till 14 December 2026.",
+    "dept": "NLUJ Various Posts",
+    "category": "latest_jobs",
+    "category_label": "Latest Jobs",
+    "admin_box": "Latest Jobs",
+    "is_new_admin_box": false,
+    "primary_intent": "INTENT_APPLY",
+    "job_type": "Govt",
+    "sector": "govt_only",
+    "state": "all",
+    "state_name": "All India / Central",
+    "scope": "central",
+    "unique_quote": "🦁 [NLUJ Various Posts (23 Vacancy) Sangharsh Shuru]: Yeh sirf ek online form nahi, aapke sapno ka appointment letter hai—aaj se har ek minute ko etihasik banayein!",
+    "source": "FreeJobAlertMirror",
+    "date": "29 Nov 2026",
+    "post_date": "29 Nov 2026",
+    "releaseDate": "29 Nov 2026",
+    "lastDate": "14 Dec 2026",
+    "post_timestamp": 1795910400,
+    "isExtended": false,
+    "isTodayLastDate": false,
+    "rightEndTag": "",
+    "rightEndBadgeHtml": "",
+    "rushScore": 80,
+    "isTrendingTop6": false,
+    "total_vacancy": "23 Posts",
+    "totalPosts": "23 Posts",
+    "qual": "Contract Term Regular/contractual positions | S.N. Position UR OBC SC ST EWS** Total",
+    "feeGen": "S.N. Position UR OBC SC ST EWS** Total",
+    "feeSc": "Candidates other than SC, ST and PWD Rs.1000/- (non-refundable)",
+    "important_dates": {
+      "release_date": "29 Nov 2026",
+      "notification_date": "29 Nov 2026",
+      "apply_start_date": "",
+      "last_date": "14 Dec 2026",
+      "extended_date": "",
+      "fee_last_date": "",
+      "exam_date": "",
+      "admit_card_date": "",
+      "answer_key_date": "",
+      "result_date": ""
+    },
+    "dates": {
+      "start": "29 Nov 2026",
+      "end": "14 Dec 2026",
+      "exam": ""
+    },
+    "application_fee": [
+      "S.N. Position UR OBC SC ST EWS** Total",
+      "Candidates other than SC, ST and PWD Rs.1000/- (non-refundable)",
+      "SC, ST and PWD Exempted",
+      "GMRC Recruitment 2026 – Apply Online for 19 Joint General Manager, Manager and More Posts 3 hours ago Arun Kumar"
+    ],
+    "age_criteria": [],
+    "eligibility_list": [
+      "Contract Term Regular/contractual positions",
+      "S.N. Position UR OBC SC ST EWS** Total",
+      "The university invites applications for regular/contractual positions for faculty posts.",
+      "The number of positions for contractual engagement shall be decided by the Selection Committee.",
+      "NIScPR Recruitment 2026 – Walkin for 5 Project Associate, Project Scientist and More Posts B.Tech/B.E · MBBS · M.Phil/Ph.D · Last Date: 15 Dec 2026",
+      "GIMS Recruitment 2026 – Apply Online for 6 DEO, MTS and More Posts 10TH · 12TH · Diploma · Last Date: 30 Nov 2026",
+      "IIT Roorkee Research Associate Recruitment 2026 – Walkin Post Graduate · M.Phil/Ph.D · Last Date: 01 Dec 2026",
+      "Admit HPRCA Panchayat Secretary Admit Card 2026 Out"
+    ],
+    "vacancy_rows": [
+      [
+        "Organisation",
+        "National Law University Jodhpur"
+      ],
+      [
+        "Posts",
+        "Professors (Law); Associate Professor (Law / Management / Insurance Studies); Assistant Professor (Law / Insurance studies)"
+      ],
+      [
+        "Total Vacancies",
+        "23"
+      ],
+      [
+        "Last Date to Apply",
+        "14.12.2026"
+      ],
+      [
+        "S.N.",
+        "Position",
+        "UR",
+        "OBC",
+        "SC",
+        "ST",
+        "EWS**"
+      ],
+      [
+        "2",
+        "Associate Professor (Law / Management / Insurance Studies)",
+        "01",
+        "01+02*",
+        "01+01*",
+        "01*",
+        "01"
+      ],
+      [
+        "3",
+        "Assistant Professor (Law / Insurance studies)",
+        "02",
+        "01+04*",
+        "01+01*",
+        "-",
+        "01"
+      ],
+      [
+        "Post",
+        "Qualification",
+        "Experience"
+      ],
+      [
+        "Associate Professor (Law / Management / Insurance Studies)",
+        "As per UGC regulations",
+        "As per UGC regulations"
+      ],
+      [
+        "Assistant Professor (Law / Insurance studies)",
+        "As per UGC regulations",
+        "As per UGC regulations"
+      ],
+      [
+        "Last date of submission of Application Form",
+        "14.12.2026"
+      ],
+      [
+        "Candidates other than SC, ST and PWD",
+        "Rs.1000/- (non-refundable)"
+      ],
+      [
+        "SC, ST and PWD",
+        "Exempted"
+      ],
+      [
+        "Apply Online – NLUJ Faculty Application",
+        "Online application, last date 14.12.2026"
+      ]
+    ],
+    "selection_process": [
+      "Bank of India Credit Officer Interview Call Letter 2026",
+      "IBPS RRB Clerk PET Admit Card 2026",
+      "GPSC Medical Officer Interview Call Letter 2026",
+      "IBPS CRP PO MT XVI Mains Score Card 2026"
+    ],
+    "exam_pattern": [
+      "NIScPR Recruitment 2026 – Walkin for 5 Project Associate, Project Scientist and More Posts 41 minutes ago Aarav Sharma",
+      "MPPSC State Service Syllabus 2026",
+      "SVSU Skill Instructor Syllabus 2026",
+      "AUD Assistant Registrar Syllabus 2026",
+      "Akola Nagar Parishad Syllabus 2026",
+      "AIIMS NORCET 12 Syllabus 2027",
+      "UPSSSC JE Syllabus 2026",
+      "RRB Station Master Syllabus 2026"
+    ],
+    "exam_strategy_90_days": {
+      "month_1": "आधिकारिक सिलेबस (Official Syllabus) को डिकोड करें, Core Domain Subjects और State/General Studies के फाउंडेशन नोट्स तैयार करें और बुनियादी अवधारणाओं को मज़बूत करें।",
+      "month_2": "Previous Year Question Papers (PYQs) के ट्रेंड को समझें, हाई-वेटेज टॉपिक्स पर विशेष पकड़ बनाएं और हर सप्ताह 3 विषयवार टेस्ट (Topic-wise Tests) देकर समय प्रबंधन सुधारें।",
+      "month_3": "अंतिम 30 दिनों में कोई नई किताब न छूएं—केवल अपने शॉर्ट नोट्स का रिविज़न करें, रोज़ाना 1 Full Mock Test दें और परीक्षा हॉल के टेम्परामेंट व एक्यूरेसी पर फोकस करें।"
+    },
+    "link": "https://nlujodhpur.ac.in/recruitment",
+    "url": "https://nlujodhpur.ac.in/recruitment",
+    "apply_link": "https://nlujodhpur.ac.in/recruitment",
+    "applyUrl": "https://nlujodhpur.ac.in/recruitment",
+    "notif_url": "https://nlujodhpur.ac.in/news/571",
+    "notifUrl": "https://nlujodhpur.ac.in/news/571",
+    "download_pdf": "https://nlujodhpur.ac.in/news/571",
+    "admit_card_link": "",
+    "answer_key_link": "",
+    "result_link": "",
+    "syllabus_link": "",
+    "official_website": "https://nlujodhpur.ac.in",
+    "webUrl": "https://nlujodhpur.ac.in",
+    "all_links": [
+      {
+        "label": "Apply Online – NLUJ Faculty Application Online application, last date 14.12.2026",
+        "url": "https://nlujodhpur.ac.in/recruitment"
+      },
+      {
+        "label": "NLUJ Recruitment Notification PDF Official notification dated 29.11.2026",
+        "url": "https://nlujodhpur.ac.in/news/571"
+      },
+      {
+        "label": "National Law University Jodhpur Official Website Vacancies and updates",
+        "url": "https://nlujodhpur.ac.in"
+      }
+    ],
+    "short_view": "<div class=\"short-view-card\" style=\"background:#ffffff; border:2px solid #094053; border-radius:12px; padding:16px; margin-bottom:16px; box-shadow:0 4px 14px rgba(9,64,83,0.08);\">\n    <div style=\"background:linear-gradient(90deg,#fef3c7,#fde68a); border-left:4px solid #d97706; padding:8px 12px; margin-bottom:12px; font-weight:800; color:#92400e; font-size:13px; border-radius:4px;\">\n        🦁 [NLUJ Various Posts (23 Vacancy) Sangharsh Shuru]: Yeh sirf ek online form nahi, aapke sapno ka appointment letter hai—aaj se har ek minute ko etihasik banayein!\n    </div>\n    <div style=\"display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap; margin-bottom:10px;\">\n        <h3 style=\"margin:0; color:#094053; font-size:17px; font-weight:900; line-height:1.35;\">📢 NLUJ Various Posts Online Form 2026 (23 Vacancy)</h3>\n        \n    </div>\n    <p style='margin:0 0 10px; font-size:13px; color:#334155; line-height:1.5;'>National Law University Jodhpur (NLUJ) has released Notification No. NLUJ/Estt/Rect/441/2026/12436 for 23 vacancies, including Professors, Associate Professor, and Assistant Professor posts. Eligible candidates can apply online at nlujodhpur.ac.in till 14 December 2026.</p>\n    <div style=\"display:grid; grid-template-columns:repeat(auto-fit, minmax(195px, 1fr)); gap:8px; background:#f8fafc; padding:11px; border-radius:8px; border:1px solid #cbd5e1; font-size:12.5px; margin-bottom:12px;\">\n        <div><strong>📌 Category:</strong> Latest Jobs</div>\n        <div><strong>🏛️ Sector / State:</strong> Govt (All India / Central)</div>\n        <div><strong>🗓️ Release Date:</strong> <span style='color:#0369a1; font-weight:800;'>29 Nov 2026</span></div>\n        <div><strong>📜 Notification Date:</strong> 29 Nov 2026</div>\n        \n        <div><strong>🔴 Last Date:</strong> <span style='color:#dc2626; font-weight:800;'>14 Dec 2026</span></div>\n        \n        \n        <div><strong>📊 Total Vacancy:</strong> <span style='color:#15803d; font-weight:900;'>23 Posts</span></div>\n    </div>\n    <div style='font-size:12.5px; color:#1e293b; background:#fffbeb; border:1px solid #fde68a; padding:8px 10px; border-radius:6px; margin-bottom:10px;'><strong>🎓 Eligibility:</strong> Contract Term Regular/contractual positions | S.N. Position UR OBC SC ST EWS** Total</div>\n    <div style='font-size:12.5px; color:#1e293b; background:#f0fdf4; border:1px solid #86efac; padding:8px 10px; border-radius:6px; margin-bottom:10px;'><strong>💳 Application Fee:</strong> S.N. Position UR OBC SC ST EWS** Total | Candidates other than SC, ST and PWD Rs.1000/- (non-refundable)</div>\n    <div style=\"margin-top:8px;\"><a href='https://nlujodhpur.ac.in/recruitment' target='_blank' rel='noopener' style='display:inline-block; background:#1d4ed8; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>🚀 Apply Online / Registration</a><a href='https://nlujodhpur.ac.in/news/571' target='_blank' rel='noopener' style='display:inline-block; background:#0f766e; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>📄 Official Notification PDF</a><a href='https://nlujodhpur.ac.in' target='_blank' rel='noopener' style='display:inline-block; background:#334155; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>🌐 Official Website</a></div>\n</div>",
+    "description": "<div class=\"short-view-card\" style=\"background:#ffffff; border:2px solid #094053; border-radius:12px; padding:16px; margin-bottom:16px; box-shadow:0 4px 14px rgba(9,64,83,0.08);\">\n    <div style=\"background:linear-gradient(90deg,#fef3c7,#fde68a); border-left:4px solid #d97706; padding:8px 12px; margin-bottom:12px; font-weight:800; color:#92400e; font-size:13px; border-radius:4px;\">\n        🦁 [NLUJ Various Posts (23 Vacancy) Sangharsh Shuru]: Yeh sirf ek online form nahi, aapke sapno ka appointment letter hai—aaj se har ek minute ko etihasik banayein!\n    </div>\n    <div style=\"display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap; margin-bottom:10px;\">\n        <h3 style=\"margin:0; color:#094053; font-size:17px; font-weight:900; line-height:1.35;\">📢 NLUJ Various Posts Online Form 2026 (23 Vacancy)</h3>\n        \n    </div>\n    <p style='margin:0 0 10px; font-size:13px; color:#334155; line-height:1.5;'>National Law University Jodhpur (NLUJ) has released Notification No. NLUJ/Estt/Rect/441/2026/12436 for 23 vacancies, including Professors, Associate Professor, and Assistant Professor posts. Eligible candidates can apply online at nlujodhpur.ac.in till 14 December 2026.</p>\n    <div style=\"display:grid; grid-template-columns:repeat(auto-fit, minmax(195px, 1fr)); gap:8px; background:#f8fafc; padding:11px; border-radius:8px; border:1px solid #cbd5e1; font-size:12.5px; margin-bottom:12px;\">\n        <div><strong>📌 Category:</strong> Latest Jobs</div>\n        <div><strong>🏛️ Sector / State:</strong> Govt (All India / Central)</div>\n        <div><strong>🗓️ Release Date:</strong> <span style='color:#0369a1; font-weight:800;'>29 Nov 2026</span></div>\n        <div><strong>📜 Notification Date:</strong> 29 Nov 2026</div>\n        \n        <div><strong>🔴 Last Date:</strong> <span style='color:#dc2626; font-weight:800;'>14 Dec 2026</span></div>\n        \n        \n        <div><strong>📊 Total Vacancy:</strong> <span style='color:#15803d; font-weight:900;'>23 Posts</span></div>\n    </div>\n    <div style='font-size:12.5px; color:#1e293b; background:#fffbeb; border:1px solid #fde68a; padding:8px 10px; border-radius:6px; margin-bottom:10px;'><strong>🎓 Eligibility:</strong> Contract Term Regular/contractual positions | S.N. Position UR OBC SC ST EWS** Total</div>\n    <div style='font-size:12.5px; color:#1e293b; background:#f0fdf4; border:1px solid #86efac; padding:8px 10px; border-radius:6px; margin-bottom:10px;'><strong>💳 Application Fee:</strong> S.N. Position UR OBC SC ST EWS** Total | Candidates other than SC, ST and PWD Rs.1000/- (non-refundable)</div>\n    <div style=\"margin-top:8px;\"><a href='https://nlujodhpur.ac.in/recruitment' target='_blank' rel='noopener' style='display:inline-block; background:#1d4ed8; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>🚀 Apply Online / Registration</a><a href='https://nlujodhpur.ac.in/news/571' target='_blank' rel='noopener' style='display:inline-block; background:#0f766e; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>📄 Official Notification PDF</a><a href='https://nlujodhpur.ac.in' target='_blank' rel='noopener' style='display:inline-block; background:#334155; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>🌐 Official Website</a></div>\n</div>\n<div class=\"full-dossier-view\" style=\"background:#ffffff; border:2px solid #006975; border-radius:12px; padding:18px; margin-bottom:20px;\">\n    <h4 style=\"margin:0 0 14px; color:#094053; border-bottom:2px solid #094053; padding-bottom:6px; font-size:15px;\">\n        📋 COMPLETE POST DESCRIPTION & OFFICIAL DETAILS\n    </h4>\n\n    <div style=\"display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; margin-bottom:16px;\">\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#b91c1c; font-size:13.5px;\">📅 Important Dates</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.65;\"><li><strong>Post Release / Update Date:</strong> <span style='color:#0f172a;'>29 Nov 2026</span></li><li><strong>Notification Date:</strong> <span style='color:#0f172a;'>29 Nov 2026</span></li><li><strong>Last Date to Apply:</strong> <span style='color:#dc2626; font-weight:800;'>14 Dec 2026</span></li></ul>\n        </div>\n\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#047857; font-size:13.5px;\">💳 Application Fee</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.65;\"><li>S.N. Position UR OBC SC ST EWS** Total</li><li>Candidates other than SC, ST and PWD Rs.1000/- (non-refundable)</li><li>SC, ST and PWD Exempted</li><li>GMRC Recruitment 2026 – Apply Online for 19 Joint General Manager, Manager and More Posts 3 hours ago Arun Kumar</li></ul>\n        </div>\n\n        \n\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#0369a1; font-size:13.5px;\">🎓 Eligibility Criteria</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.65;\"><li>Contract Term Regular/contractual positions</li><li>S.N. Position UR OBC SC ST EWS** Total</li><li>The university invites applications for regular/contractual positions for faculty posts.</li><li>The number of positions for contractual engagement shall be decided by the Selection Committee.</li><li>NIScPR Recruitment 2026 – Walkin for 5 Project Associate, Project Scientist and More Posts B.Tech/B.E · MBBS · M.Phil/Ph.D · Last Date: 15 Dec 2026</li><li>GIMS Recruitment 2026 – Apply Online for 6 DEO, MTS and More Posts 10TH · 12TH · Diploma · Last Date: 30 Nov 2026</li><li>IIT Roorkee Research Associate Recruitment 2026 – Walkin Post Graduate · M.Phil/Ph.D · Last Date: 01 Dec 2026</li><li>Admit HPRCA Panchayat Secretary Admit Card 2026 Out</li></ul>\n        </div>\n    </div>\n\n    <div style=\"background:#ffffff; border:1px solid #cbd5e1; padding:12px; border-radius:8px; margin-bottom:16px; overflow-x:auto;\">\n        <h5 style=\"margin:0 0 8px; color:#1e40af; font-size:13.5px;\">📊 Vacancy & Post-Wise / Category-Wise Details (Total: 23 Posts)</h5>\n        <table style=\"width:100%; border-collapse:collapse; font-size:12.5px;\">\n            <tbody><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Organisation</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>National Law University Jodhpur</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Posts</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Professors (Law); Associate Professor (Law / Management / Insurance Studies); Assistant Professor (Law / Insurance studies)</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Total Vacancies</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>23</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Last Date to Apply</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>14.12.2026</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>S.N.</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Position</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>UR</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>OBC</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>SC</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>ST</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>EWS**</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>2</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Associate Professor (Law / Management / Insurance Studies)</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01+02*</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01+01*</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01*</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>3</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Assistant Professor (Law / Insurance studies)</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>02</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01+04*</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01+01*</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>-</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Post</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Qualification</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Experience</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Associate Professor (Law / Management / Insurance Studies)</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>As per UGC regulations</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>As per UGC regulations</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Assistant Professor (Law / Insurance studies)</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>As per UGC regulations</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>As per UGC regulations</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Last date of submission of Application Form</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>14.12.2026</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Candidates other than SC, ST and PWD</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Rs.1000/- (non-refundable)</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>SC, ST and PWD</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Exempted</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Apply Online – NLUJ Faculty Application</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Online application, last date 14.12.2026</td></tr></tbody>\n        </table>\n    </div>\n\n    <div style=\"display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; margin-bottom:16px;\">\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#6d28d9; font-size:13.5px;\">⚙️ Selection Process</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.6;\"><li>Bank of India Credit Officer Interview Call Letter 2026</li><li>IBPS RRB Clerk PET Admit Card 2026</li><li>GPSC Medical Officer Interview Call Letter 2026</li><li>IBPS CRP PO MT XVI Mains Score Card 2026</li></ul>\n        </div>\n\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#0f766e; font-size:13.5px;\">📝 Exam Pattern & Syllabus</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.6;\"><li>NIScPR Recruitment 2026 – Walkin for 5 Project Associate, Project Scientist and More Posts 41 minutes ago Aarav Sharma</li><li>MPPSC State Service Syllabus 2026</li><li>SVSU Skill Instructor Syllabus 2026</li><li>AUD Assistant Registrar Syllabus 2026</li><li>Akola Nagar Parishad Syllabus 2026</li><li>AIIMS NORCET 12 Syllabus 2027</li><li>UPSSSC JE Syllabus 2026</li><li>RRB Station Master Syllabus 2026</li></ul>\n        </div>\n    </div>\n\n    <div style=\"background:#eef2ff; border-left:4px solid #4f46e5; padding:14px; border-radius:8px; margin-bottom:16px;\">\n        <h4 style=\"margin:0 0 8px; color:#312e81; font-size:14px;\">🎯 90-DAY MASTER PREPARATION STRATEGY</h4>\n        <ul style=\"margin:0; padding-left:18px; font-size:13px; color:#1e293b; line-height:1.65;\">\n            <li><strong>Month 1 (Days 1–30 | Foundation & Core Syllabus):</strong> आधिकारिक सिलेबस (Official Syllabus) को डिकोड करें, Core Domain Subjects और State/General Studies के फाउंडेशन नोट्स तैयार करें और बुनियादी अवधारणाओं को मज़बूत करें।</li>\n            <li><strong>Month 2 (Days 31–60 | Speed, PYQs & Sectional Mastery):</strong> Previous Year Question Papers (PYQs) के ट्रेंड को समझें, हाई-वेटेज टॉपिक्स पर विशेष पकड़ बनाएं और हर सप्ताह 3 विषयवार टेस्ट (Topic-wise Tests) देकर समय प्रबंधन सुधारें।</li>\n            <li><strong>Month 3 (Days 61–90 | Full-Length Mocks & High-Yield Revision):</strong> अंतिम 30 दिनों में कोई नई किताब न छूएं—केवल अपने शॉर्ट नोट्स का रिविज़न करें, रोज़ाना 1 Full Mock Test दें और परीक्षा हॉल के टेम्परामेंट व एक्यूरेसी पर फोकस करें।</li>\n        </ul>\n    </div>\n\n    <div style=\"background:#f8fafc; border:2px solid #094053; padding:12px; border-radius:8px;\">\n        <h5 style=\"margin:0 0 8px; color:#094053; font-size:13.5px;\">🔗 Important Direct Links & PDF Files</h5>\n        <table style=\"width:100%; border-collapse:collapse; font-size:12.8px; background:#ffffff;\">\n            <tbody><tr><td style='padding:8px 10px; border:1px solid #cbd5e1; font-weight:800; color:#094053;'>Apply Online – NLUJ Faculty Application Online application, last date 14.12.2026</td><td style='padding:8px 10px; border:1px solid #cbd5e1; text-align:center;'><a href='https://nlujodhpur.ac.in/recruitment' target='_blank' rel='noopener' style='color:#1d4ed8; font-weight:900; text-decoration:underline;'>Click Here</a></td></tr><tr><td style='padding:8px 10px; border:1px solid #cbd5e1; font-weight:800; color:#094053;'>NLUJ Recruitment Notification PDF Official notification dated 29.11.2026</td><td style='padding:8px 10px; border:1px solid #cbd5e1; text-align:center;'><a href='https://nlujodhpur.ac.in/news/571' target='_blank' rel='noopener' style='color:#1d4ed8; font-weight:900; text-decoration:underline;'>Click Here</a></td></tr><tr><td style='padding:8px 10px; border:1px solid #cbd5e1; font-weight:800; color:#094053;'>National Law University Jodhpur Official Website Vacancies and updates</td><td style='padding:8px 10px; border:1px solid #cbd5e1; text-align:center;'><a href='https://nlujodhpur.ac.in' target='_blank' rel='noopener' style='color:#1d4ed8; font-weight:900; text-decoration:underline;'>Click Here</a></td></tr></tbody>\n        </table>\n    </div>\n</div>",
+    "content": "<div class=\"short-view-card\" style=\"background:#ffffff; border:2px solid #094053; border-radius:12px; padding:16px; margin-bottom:16px; box-shadow:0 4px 14px rgba(9,64,83,0.08);\">\n    <div style=\"background:linear-gradient(90deg,#fef3c7,#fde68a); border-left:4px solid #d97706; padding:8px 12px; margin-bottom:12px; font-weight:800; color:#92400e; font-size:13px; border-radius:4px;\">\n        🦁 [NLUJ Various Posts (23 Vacancy) Sangharsh Shuru]: Yeh sirf ek online form nahi, aapke sapno ka appointment letter hai—aaj se har ek minute ko etihasik banayein!\n    </div>\n    <div style=\"display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap; margin-bottom:10px;\">\n        <h3 style=\"margin:0; color:#094053; font-size:17px; font-weight:900; line-height:1.35;\">📢 NLUJ Various Posts Online Form 2026 (23 Vacancy)</h3>\n        \n    </div>\n    <p style='margin:0 0 10px; font-size:13px; color:#334155; line-height:1.5;'>National Law University Jodhpur (NLUJ) has released Notification No. NLUJ/Estt/Rect/441/2026/12436 for 23 vacancies, including Professors, Associate Professor, and Assistant Professor posts. Eligible candidates can apply online at nlujodhpur.ac.in till 14 December 2026.</p>\n    <div style=\"display:grid; grid-template-columns:repeat(auto-fit, minmax(195px, 1fr)); gap:8px; background:#f8fafc; padding:11px; border-radius:8px; border:1px solid #cbd5e1; font-size:12.5px; margin-bottom:12px;\">\n        <div><strong>📌 Category:</strong> Latest Jobs</div>\n        <div><strong>🏛️ Sector / State:</strong> Govt (All India / Central)</div>\n        <div><strong>🗓️ Release Date:</strong> <span style='color:#0369a1; font-weight:800;'>29 Nov 2026</span></div>\n        <div><strong>📜 Notification Date:</strong> 29 Nov 2026</div>\n        \n        <div><strong>🔴 Last Date:</strong> <span style='color:#dc2626; font-weight:800;'>14 Dec 2026</span></div>\n        \n        \n        <div><strong>📊 Total Vacancy:</strong> <span style='color:#15803d; font-weight:900;'>23 Posts</span></div>\n    </div>\n    <div style='font-size:12.5px; color:#1e293b; background:#fffbeb; border:1px solid #fde68a; padding:8px 10px; border-radius:6px; margin-bottom:10px;'><strong>🎓 Eligibility:</strong> Contract Term Regular/contractual positions | S.N. Position UR OBC SC ST EWS** Total</div>\n    <div style='font-size:12.5px; color:#1e293b; background:#f0fdf4; border:1px solid #86efac; padding:8px 10px; border-radius:6px; margin-bottom:10px;'><strong>💳 Application Fee:</strong> S.N. Position UR OBC SC ST EWS** Total | Candidates other than SC, ST and PWD Rs.1000/- (non-refundable)</div>\n    <div style=\"margin-top:8px;\"><a href='https://nlujodhpur.ac.in/recruitment' target='_blank' rel='noopener' style='display:inline-block; background:#1d4ed8; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>🚀 Apply Online / Registration</a><a href='https://nlujodhpur.ac.in/news/571' target='_blank' rel='noopener' style='display:inline-block; background:#0f766e; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>📄 Official Notification PDF</a><a href='https://nlujodhpur.ac.in' target='_blank' rel='noopener' style='display:inline-block; background:#334155; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>🌐 Official Website</a></div>\n</div>\n<div class=\"full-dossier-view\" style=\"background:#ffffff; border:2px solid #006975; border-radius:12px; padding:18px; margin-bottom:20px;\">\n    <h4 style=\"margin:0 0 14px; color:#094053; border-bottom:2px solid #094053; padding-bottom:6px; font-size:15px;\">\n        📋 COMPLETE POST DESCRIPTION & OFFICIAL DETAILS\n    </h4>\n\n    <div style=\"display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; margin-bottom:16px;\">\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#b91c1c; font-size:13.5px;\">📅 Important Dates</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.65;\"><li><strong>Post Release / Update Date:</strong> <span style='color:#0f172a;'>29 Nov 2026</span></li><li><strong>Notification Date:</strong> <span style='color:#0f172a;'>29 Nov 2026</span></li><li><strong>Last Date to Apply:</strong> <span style='color:#dc2626; font-weight:800;'>14 Dec 2026</span></li></ul>\n        </div>\n\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#047857; font-size:13.5px;\">💳 Application Fee</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.65;\"><li>S.N. Position UR OBC SC ST EWS** Total</li><li>Candidates other than SC, ST and PWD Rs.1000/- (non-refundable)</li><li>SC, ST and PWD Exempted</li><li>GMRC Recruitment 2026 – Apply Online for 19 Joint General Manager, Manager and More Posts 3 hours ago Arun Kumar</li></ul>\n        </div>\n\n        \n\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#0369a1; font-size:13.5px;\">🎓 Eligibility Criteria</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.65;\"><li>Contract Term Regular/contractual positions</li><li>S.N. Position UR OBC SC ST EWS** Total</li><li>The university invites applications for regular/contractual positions for faculty posts.</li><li>The number of positions for contractual engagement shall be decided by the Selection Committee.</li><li>NIScPR Recruitment 2026 – Walkin for 5 Project Associate, Project Scientist and More Posts B.Tech/B.E · MBBS · M.Phil/Ph.D · Last Date: 15 Dec 2026</li><li>GIMS Recruitment 2026 – Apply Online for 6 DEO, MTS and More Posts 10TH · 12TH · Diploma · Last Date: 30 Nov 2026</li><li>IIT Roorkee Research Associate Recruitment 2026 – Walkin Post Graduate · M.Phil/Ph.D · Last Date: 01 Dec 2026</li><li>Admit HPRCA Panchayat Secretary Admit Card 2026 Out</li></ul>\n        </div>\n    </div>\n\n    <div style=\"background:#ffffff; border:1px solid #cbd5e1; padding:12px; border-radius:8px; margin-bottom:16px; overflow-x:auto;\">\n        <h5 style=\"margin:0 0 8px; color:#1e40af; font-size:13.5px;\">📊 Vacancy & Post-Wise / Category-Wise Details (Total: 23 Posts)</h5>\n        <table style=\"width:100%; border-collapse:collapse; font-size:12.5px;\">\n            <tbody><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Organisation</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>National Law University Jodhpur</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Posts</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Professors (Law); Associate Professor (Law / Management / Insurance Studies); Assistant Professor (Law / Insurance studies)</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Total Vacancies</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>23</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Last Date to Apply</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>14.12.2026</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>S.N.</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Position</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>UR</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>OBC</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>SC</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>ST</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>EWS**</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>2</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Associate Professor (Law / Management / Insurance Studies)</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01+02*</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01+01*</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01*</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>3</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Assistant Professor (Law / Insurance studies)</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>02</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01+04*</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01+01*</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>-</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>01</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Post</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Qualification</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Experience</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Associate Professor (Law / Management / Insurance Studies)</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>As per UGC regulations</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>As per UGC regulations</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Assistant Professor (Law / Insurance studies)</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>As per UGC regulations</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>As per UGC regulations</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Last date of submission of Application Form</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>14.12.2026</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Candidates other than SC, ST and PWD</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Rs.1000/- (non-refundable)</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>SC, ST and PWD</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Exempted</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Apply Online – NLUJ Faculty Application</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Online application, last date 14.12.2026</td></tr></tbody>\n        </table>\n    </div>\n\n    <div style=\"display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; margin-bottom:16px;\">\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#6d28d9; font-size:13.5px;\">⚙️ Selection Process</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.6;\"><li>Bank of India Credit Officer Interview Call Letter 2026</li><li>IBPS RRB Clerk PET Admit Card 2026</li><li>GPSC Medical Officer Interview Call Letter 2026</li><li>IBPS CRP PO MT XVI Mains Score Card 2026</li></ul>\n        </div>\n\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#0f766e; font-size:13.5px;\">📝 Exam Pattern & Syllabus</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.6;\"><li>NIScPR Recruitment 2026 – Walkin for 5 Project Associate, Project Scientist and More Posts 41 minutes ago Aarav Sharma</li><li>MPPSC State Service Syllabus 2026</li><li>SVSU Skill Instructor Syllabus 2026</li><li>AUD Assistant Registrar Syllabus 2026</li><li>Akola Nagar Parishad Syllabus 2026</li><li>AIIMS NORCET 12 Syllabus 2027</li><li>UPSSSC JE Syllabus 2026</li><li>RRB Station Master Syllabus 2026</li></ul>\n        </div>\n    </div>\n\n    <div style=\"background:#eef2ff; border-left:4px solid #4f46e5; padding:14px; border-radius:8px; margin-bottom:16px;\">\n        <h4 style=\"margin:0 0 8px; color:#312e81; font-size:14px;\">🎯 90-DAY MASTER PREPARATION STRATEGY</h4>\n        <ul style=\"margin:0; padding-left:18px; font-size:13px; color:#1e293b; line-height:1.65;\">\n            <li><strong>Month 1 (Days 1–30 | Foundation & Core Syllabus):</strong> आधिकारिक सिलेबस (Official Syllabus) को डिकोड करें, Core Domain Subjects और State/General Studies के फाउंडेशन नोट्स तैयार करें और बुनियादी अवधारणाओं को मज़बूत करें।</li>\n            <li><strong>Month 2 (Days 31–60 | Speed, PYQs & Sectional Mastery):</strong> Previous Year Question Papers (PYQs) के ट्रेंड को समझें, हाई-वेटेज टॉपिक्स पर विशेष पकड़ बनाएं और हर सप्ताह 3 विषयवार टेस्ट (Topic-wise Tests) देकर समय प्रबंधन सुधारें।</li>\n            <li><strong>Month 3 (Days 61–90 | Full-Length Mocks & High-Yield Revision):</strong> अंतिम 30 दिनों में कोई नई किताब न छूएं—केवल अपने शॉर्ट नोट्स का रिविज़न करें, रोज़ाना 1 Full Mock Test दें और परीक्षा हॉल के टेम्परामेंट व एक्यूरेसी पर फोकस करें।</li>\n        </ul>\n    </div>\n\n    <div style=\"background:#f8fafc; border:2px solid #094053; padding:12px; border-radius:8px;\">\n        <h5 style=\"margin:0 0 8px; color:#094053; font-size:13.5px;\">🔗 Important Direct Links & PDF Files</h5>\n        <table style=\"width:100%; border-collapse:collapse; font-size:12.8px; background:#ffffff;\">\n            <tbody><tr><td style='padding:8px 10px; border:1px solid #cbd5e1; font-weight:800; color:#094053;'>Apply Online – NLUJ Faculty Application Online application, last date 14.12.2026</td><td style='padding:8px 10px; border:1px solid #cbd5e1; text-align:center;'><a href='https://nlujodhpur.ac.in/recruitment' target='_blank' rel='noopener' style='color:#1d4ed8; font-weight:900; text-decoration:underline;'>Click Here</a></td></tr><tr><td style='padding:8px 10px; border:1px solid #cbd5e1; font-weight:800; color:#094053;'>NLUJ Recruitment Notification PDF Official notification dated 29.11.2026</td><td style='padding:8px 10px; border:1px solid #cbd5e1; text-align:center;'><a href='https://nlujodhpur.ac.in/news/571' target='_blank' rel='noopener' style='color:#1d4ed8; font-weight:900; text-decoration:underline;'>Click Here</a></td></tr><tr><td style='padding:8px 10px; border:1px solid #cbd5e1; font-weight:800; color:#094053;'>National Law University Jodhpur Official Website Vacancies and updates</td><td style='padding:8px 10px; border:1px solid #cbd5e1; text-align:center;'><a href='https://nlujodhpur.ac.in' target='_blank' rel='noopener' style='color:#1d4ed8; font-weight:900; text-decoration:underline;'>Click Here</a></td></tr></tbody>\n        </table>\n    </div>\n</div>",
+    "updated_at": "2026-11-28 19:54:56",
+    "updatedAt": "2026-11-28T19:54:56.463644",
+    "status": "pending_review"
+  },
+  {
     "id": "e682b74e71d2",
     "intent_signature": "d02015ff1a__INTENT_APPLY",
     "title": "NHPC Trainee Engineer and Officer Online Form 2026 (47 Vacancy)",
