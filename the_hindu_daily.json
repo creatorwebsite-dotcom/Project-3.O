@@ -1,12 +1,12 @@
 {
-  "updatedAt": "03 Dec 2026, 04:09 AM IST",
+  "updatedAt": "03 Dec 2026, 05:51 AM IST",
   "currentDateIso": "2026-12-03",
   "currentDateDisplay": "03 Dec 2026",
   "availableDates": [
     {
       "dateIso": "2026-12-03",
       "dateDisplay": "03 Dec 2026",
-      "updatedAt": "03 Dec 2026, 04:09 AM IST",
+      "updatedAt": "03 Dec 2026, 05:51 AM IST",
       "articleCount": 30
     },
     {
@@ -23,9 +23,77 @@
     }
   ],
   "hookLine1": "The Hindu Printed Broadsheet & Editorial Digest (03 Dec 2026)",
-  "hookLine2": "100% In-App Full Newspaper Pages & Deep Editorial Analysis • Updated: 03 Dec 2026, 04:09 AM IST",
+  "hookLine2": "100% In-App Full Newspaper Pages & Deep Editorial Analysis • Updated: 03 Dec 2026, 05:51 AM IST",
   "totalArticles": 30,
   "articles": [
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Four tigers, including two cubs, found dead in Maharashtra’s wildlife sanctuary",
+      "link": "https://www.thehindu.com/news/national/maharashtra/four-tigers-including-two-cubs-found-dead-in-maharashtras-wildlife-sanctuary/article71770980.ece",
+      "pubDate": "Thu, 03 Dec 2026 05:32:05 +0530",
+      "dateIso": "2026-12-03",
+      "dateDisplay": "03 Dec 2026",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/ndyaoh/article71771692.ece/alternates/LANDSCAPE_1200/Tiger_04.jpg",
+      "fullParagraphs": [
+        "Four tigers, including two cubs, were found dead in the Umred Pauni Karhandla Wildlife Sanctuary in east Maharashtra over two days, with the Forest Department investigating whether poisoning or a territorial fight led to the separate incidents.",
+        "A tiger, a tigress and two cubs were found dead in the Ranai beat area on Tuesday and Wednesday, respectively.",
+        "Authorities are examining whether the cubs belonged to the dead tigress and whether they died from the same cause.",
+        "On Wednesday afternoon (December 2, 2026), two tiger cubs were found dead in dense vegetation behind Ranai Lake while the carcass of a tigress was found in a decomposed condition in Compartment No. 230, according to a release issued by the Forest Department.",
+        "A postmortem examination confirmed that all organs of the tigress were intact. Based on preliminary observations, it is suspected that the big cat and the cubs may have died of poisoning. Some organs of the tigress were sent to WRTC for testing, the release said.",
+        "Veterinarians said the tigress and her cubs might have died seven to eight days earlier.",
+        "The tiger was found dead in compartment No. 392 of the Ranai Beat on December 1 during patrolling. All the body parts and organs of the deceased big cat were intact, the release said.",
+        "According to the preliminary examination, the tiger had not died due to poaching or electrocution. Instead, the preliminary findings indicated that the tiger had died in a territorial fight with another big cat.",
+        "The exact cause of the death of four tigers is yet to be ascertained.",
+        "Forest officials suspect that the animals may have been poisoned, but official confirmation is awaited pending postmortem and laboratory test reports.",
+        "\"An investigation is underway to determine whether the deaths are connected and whether poisoning was involved. The cause will be known only after the postmortem and necessary test reports,\" an official said."
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> Four tigers, including two cubs, were found dead in the Umred Pauni Karhandla Wildlife Sanctuary in east Maharashtra over two days, with the Forest Department investigating whether poisoning or a territorial fight led to the separate incidents.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> A tiger, a tigress and two cubs were found dead in the Ranai beat area on Tuesday and Wednesday, respectively. Authorities are examining whether the cubs belonged to the dead tigress and whether they died from the same cause.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The cause will be known only after the postmortem and necessary test reports,\" an official said.",
+      "vocabList": [
+        "Karhandla",
+        "Wildlife",
+        "Sanctuary",
+        "Maharashtra",
+        "Investigating",
+        "Poisoning"
+      ],
+      "summary": "Four tigers, including two cubs, were found dead in the Umred Pauni Karhandla Wildlife Sanctuary in east Maharashtra over two days, with the Forest Department investigating whether poisoning or a territorial fight led to the separate incidents.",
+      "keyPoints": "• Four tigers, including two cubs, were found dead in the Umred Pauni Karhandla Wildlife Sanctuary in east Maharashtra over two days, with the Forest Department investigating whether poisoning or a territorial fight led to the separate incidents.<br>• A tiger, a tigress and two cubs were found dead in the Ranai beat area on Tuesday and Wednesday, respectively.<br>• Authorities are examining whether the cubs belonged to the dead tigress and whether they died from the same cause."
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Odisha Police arrest Bihar man over alleged Al-Qaeda links",
+      "link": "https://www.thehindu.com/news/national/odisha/odisha-police-arrest-bihar-man-over-alleged-al-qaeda-links/article71770975.ece",
+      "pubDate": "Thu, 03 Dec 2026 04:12:51 +0530",
+      "dateIso": "2026-12-03",
+      "dateDisplay": "03 Dec 2026",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+      "fullParagraphs": [
+        "The Special Task Force (STF) of Odisha Police has arrested an air-conditioner mechanic from Bihar for alleged links with the terror outfit Al-Qaeda. He was suspected to be plotting terrorist activities in Odisha.",
+        "The mechanic identified as Habibur Rahman, a native of Darbhanga district in Bihar, was picked up from Khandagiri area of Bhubaneswar on Tuesday (December 1, 2026).",
+        "The Commissionerate police said Mr. Rahman was allegedly working in coordination with Pakistan-based handlers and an Al-Qaeda-linked terror network in order to create a module in Odisha. A joint operation by the STF and the Commissionerate Police tracked him.",
+        "The NIA has joined the investigation over possible involvement of other persons and the wider network behind the alleged terror module.",
+        "He booked under Sections 113(3), 196 and 61 of the Bharatiya Nyaya Sanhita (BNS), besides Sections 13, 16, 18, 20, 38 and 39 of the Unlawful Activities (Prevention) Act (UAPA).",
+        "According to STF Inspector General Himansu Lal, the group Mr. Rahman was trying to activate, was planning to launch their activities in low scale arson before expanding their operation to larger violence.",
+        "The arrest was result of three months of intelligence gathering after arrival of the youth from Bihar. His social media posts made the security agencies suspicious. The operative was trying to recruit different persons using social media by constantly radicalise them, said a senior police officer. Before the module could get bigger, the joint operation was planned and he was nabbed.",
+        "STF officials said the alleged Odisha module appeared to have a modus operandi similar to those busted recently in Bihar and Uttar Pradesh.",
+        "As per Mr. Lal, similar modules were tracked in Bihar and Uttar Pradesh where terrorist groups had recruited a skilled labourer."
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> The Special Task Force (STF) of Odisha Police has arrested an air-conditioner mechanic from Bihar for alleged links with the terror outfit Al-Qaeda.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> He was suspected to be plotting terrorist activities in Odisha. The mechanic identified as Habibur Rahman, a native of Darbhanga district in Bihar, was picked up from Khandagiri area of Bhubaneswar on Tuesday (December 1, 2026).<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Lal, similar modules were tracked in Bihar and Uttar Pradesh where terrorist groups had recruited a skilled labourer.",
+      "vocabList": [
+        "Arrested",
+        "Conditioner",
+        "Mechanic",
+        "Suspected",
+        "Plotting",
+        "Terrorist"
+      ],
+      "summary": "The Special Task Force (STF) of Odisha Police has arrested an air-conditioner mechanic from Bihar for alleged links with the terror outfit Al-Qaeda. He was suspected to be plotting terrorist activities in Odisha.",
+      "keyPoints": "• The Special Task Force (STF) of Odisha Police has arrested an air-conditioner mechanic from Bihar for alleged links with the terror outfit Al-Qaeda. He was suspected to be plotting terrorist activities in Odisha.<br>• The mechanic identified as Habibur Rahman, a native of Darbhanga district in Bihar, was picked up from Khandagiri area of Bhubaneswar on Tuesday (December 1, 2026).<br>• The Commissionerate police said Mr. Rahman was allegedly working in coordination with Pakistan-based handlers and an Al-Qaeda-linked terror network in order to create a module in Odisha. A joint operation by the STF and the Commissionerate Police tracked him."
+    },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
@@ -160,59 +228,6 @@
       ],
       "summary": "Civic rights groups and political leaders across party lines in Kolkata demanded that the voters wrongfully deleted in the SIR exercise be restored back into the West Bengal electoral rolls. Activists said that people from across party lines and different ideologies have come together under one platform to “save the democracy” of the nation.",
       "keyPoints": "• Civic rights groups and political leaders across party lines in Kolkata demanded that the voters wrongfully deleted in the SIR exercise be restored back into the West Bengal electoral rolls. Activists said that people from across party lines and different ideologies have come together under one platform to “save the democracy” of the nation.<br>• “If the elected MPs are stopped from voting (referencing delimitation vote in Lok Sabha), imagine what happens to the vote of the common people of the country,” activist Yogendra Yadav said from the mass convention stage on Tuesday (December 1, 2026).<br>• ALSO WATCH Watch: Is the SIR being used to deny basic rights in West Bengal? | The Hindu Editorial"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Farmers set up protest camp outside Haryana CM’s office, seek higher sugarcane price",
-      "link": "https://www.thehindu.com/news/national/haryana//article71770181.ece",
-      "pubDate": "Thu, 03 Dec 2026 02:38:48 +0530",
-      "dateIso": "2026-12-03",
-      "dateDisplay": "03 Dec 2026",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "imageUrl": "",
-      "fullParagraphs": [
-        "All-India Kisan Sabha national vice-president Inderjit Singh told The Hindu that an agreement had been reached between the farmers and the district administration to arrange a meeting with Chief Minister Nayab Saini on December 7, after his return from a visit abroad"
-      ],
-      "deepExplanation": "<strong>Detailed Analysis:</strong> All-India Kisan Sabha national vice-president Inderjit Singh told The Hindu that an agreement had been reached between the farmers and the district administration to arrange a meeting with Chief Minister Nayab Saini on December 7, after his return from a visit abroad",
-      "vocabList": [],
-      "summary": "All-India Kisan Sabha national vice-president Inderjit Singh told The Hindu that an agreement had been reached between the farmers and the district administration to arrange a meeting with Chief Minister Nayab Saini on December 7, after his return from a visit abroad",
-      "keyPoints": "• All-India Kisan Sabha national vice-president Inderjit Singh told The Hindu that an agreement had been reached between the farmers and the district administration to arrange a meeting with Chief Minister Nayab Saini on December 7, after his return from a visit abroad"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "It’s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills",
-      "link": "https://www.thehindu.com/news/national/bihar/its-good-expelled-jdu-mla-anant-singh-on-lok-sabha-clearing-delimitation-bills/article71769127.ece",
-      "pubDate": "Thu, 03 Dec 2026 02:37:03 +0530",
-      "dateIso": "2026-12-03",
-      "dateDisplay": "03 Dec 2026",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/451z1i/article71770831.ece/alternates/LANDSCAPE_1200/20261202058L.jpg",
-      "fullParagraphs": [
-        "Anant Singh, the expelled bahubali (strongman) MLA of the Janata Dal-United (JD-U), an ally of the ruling National Democratic Alliance (NDA), on Wednesday (December 2, 2026) reached the Bihar Assembly to participate in the ongoing five-day winter session. Describing Prime Minister Narendra Modi as a “fit man”, Mr. Singh appreciated the passage of the Delimitation Bills in the Lok Sabha on Tuesday (December 1, 2026).",
-        "“ Badhiya hai . More women will now come to power, become legislators,” Mr. Singh told media persons jostling for his attention.",
-        "ALSO WATCH Watch: From PM Modi to Rahul Gandhi: How leaders reacted to the passage of the Delimitation Bill",
-        "An increase in the number of lawmakers “would mean more work being done for the people”, the five-term Mokama MLA, who was expelled on October 24 from the JD(U) along with his wife and former MLA Neelam Devi for “anti-party activities”, said. Mr. Singh had campaigned vigorously for an Opposition candidate in the recently concluded Bihar MLC election.",
-        "When a media person pointed out that his own Assembly constituency could also be redrawn after the delimitation exercise, the seemingly unfazed Mr. Singh said, “ Hoga toh ka dikkat hai? Hoga to duniya le hoga, humre bhi hoga (So what if it happens? It will happen to everyone and to me as well).”",
-        "When asked about Prime Minister Narendra Modi, he said said: “ Woh bhi aadmi hain...bhagwan ne unko bhi banaya hai, fit hain (He is also a human being created by God. He is a fit man)”. “Whatever has happened is right. It is good,” he added.",
-        "The JD(U) had written to the Bihar Assembly Speaker Prem Kumar to terminate Mr. Singh’s membership from the House. However, the Speaker’s Secretariat is yet to take a decision on the issue. “I’m yet to be disqualified from the Assembly. I can come here as long as I am a member of it,” Mr. Singh said, adding, “ Jab membership khatam ho jayega to nahi ayyenge (when my membership ends, I will not come to the Assembly).”",
-        "In connection with a murder case, Mr. Singh, who is also known as ‘ Chhote Sarkar ‘ (’mini government’) said he would surrender at a competent court on December 4. The ongoing winter session of the Bihar Assembly ends on December 4. The marriage of his younger daughter, Shivangi, on November 25, at his ancestral village, Nandwan, in Patna district, recently hit the headlines for its opulence. Lakhs of people attended the wedding, in which over 150 varieties of dishes were reportedly served.",
-        "The Supreme Court, while suspending the March 19, 2026 bail order issued in the case by the Patna High Court, had in the last week of October 2026 directed Mr. Singh to surrender by December 4 at the competent court in connection with the murder of the previous bahubali of the Mokama tal (riverine) area, Dularchand Yadav, during the 2025 Assembly election campaign.",
-        "When asked recently if he would field one of his sons from Mokama in his place, Mr. Singh said, “I’ll ask him whether he has the courage to go to jail before entering politics.” “I have full faith in the court and hope to secure justice and be released from jail soon,” he added.",
-        "Mr. Singh credited former Bihar Chief Minister Nitish Kumar as the “leader who has taken me so far politically”. When asked how he could be expelled from Mr. Kumar’s party, the JD(U), he said, “I have no problem with that. It is their party and they expelled me. But Nitish ji will remain my leader.”"
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> Anant Singh, the expelled bahubali (strongman) MLA of the Janata Dal-United (JD-U), an ally of the ruling National Democratic Alliance (NDA), on Wednesday (December 2, 2026) reached the Bihar Assembly to participate in the ongoing five-day winter session.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Describing Prime Minister Narendra Modi as a “fit man”, Mr. Singh appreciated the passage of the Delimitation Bills in the Lok Sabha on Tuesday (December 1, 2026).<br><br><strong>3. Way Forward & Exam Conclusion:</strong> But Nitish ji will remain my leader.”",
-      "vocabList": [
-        "Expelled",
-        "Bahubali",
-        "Strongman",
-        "Democratic",
-        "Alliance",
-        "Wednesday"
-      ],
-      "summary": "Anant Singh, the expelled bahubali (strongman) MLA of the Janata Dal-United (JD-U), an ally of the ruling National Democratic Alliance (NDA), on Wednesday (December 2, 2026) reached the Bihar Assembly to participate in the ongoing five-day winter session. Describing Prime Minister Narendra Modi as a “fit man”, Mr. Singh appreciated the passage of the Delimitation Bills in the Lok Sabha on Tuesday (December 1, 2026).",
-      "keyPoints": "• Anant Singh, the expelled bahubali (strongman) MLA of the Janata Dal-United (JD-U), an ally of the ruling National Democratic Alliance (NDA), on Wednesday (December 2, 2026) reached the Bihar Assembly to participate in the ongoing five-day winter session. Describing Prime Minister Narendra Modi as a “fit man”, Mr. Singh appreciated the passage of the Delimitation Bills in the Lok Sabha on Tuesday (December 1, 2026).<br>• “ Badhiya hai . More women will now come to power, become legislators,” Mr. Singh told media persons jostling for his attention.<br>• ALSO WATCH Watch: From PM Modi to Rahul Gandhi: How leaders reacted to the passage of the Delimitation Bill"
     },
     {
       "category": "economy",
@@ -411,6 +426,42 @@
     {
       "category": "ir",
       "categoryLabel": "🌐 International Relations",
+      "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
+      "link": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+      "pubDate": "Thu, 03 Dec 2026 04:28:45 +0530",
+      "dateIso": "2026-12-03",
+      "dateDisplay": "03 Dec 2026",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/t03ore/article71770982.ece/alternates/LANDSCAPE_1200/Fort_Hood_Shooting_Death_Penalty.JPEG-0730f%201.jpg",
+      "fullParagraphs": [
+        "A federal appeals court on Wednesday (December 2, 2026) allowed the ⁠U.S. military to move forward with plans to execute Nidal Hasan, the former U.S. Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, a reversal ‌of a lower court decision from earlier in the week.",
+        "In a written order, a three-judge panel of the 10th U.S. Circuit Court of ‌Appeals said a federal judge “committed legal error” in a ruling that indefinitely ‌paused ⁠Hasan’s execution.",
+        "“Hasan has not made a strong showing that he ⁠is likely to succeed on the merits of his two intended claims,” the appeals court said, adding that “delaying his scheduled execution would frustrate the death penalty by undermining its retributive and deterrent functions.”",
+        "The execution ​would be the first carried out ‌by the U.S. military after a court-martial conviction since 1961.",
+        "The decision from the 10th U.S. Circuit Court of Appeals is likely to be appealed to the U.S. Supreme Court. The American Civil Liberties Union, which represents Hasan, did ‌not immediately respond to a request for comment.",
+        "Hasan, a former Army psychiatrist, ​used a laser-sighted handgun to kill 13 people in a medical facility at the sprawling Fort Hood base before he was shot ⁠by military police, ending his attack and leaving him paralyzed from the chest down.",
+        "Hasan, born in the U.S. to Palestinian parents, admitted at the outset of his ‌military trial that he was the killer. The judge did not allow him to pursue his planned defense that the killings were justified because he was defending the Taliban in Afghanistan from the US military.",
+        "He was convicted of 13 counts of premeditated murder by a jury in a military court-martial in 2013.",
+        "Hasan, imprisoned at the Fort Leavenworth military base in Kansas, represented himself at his military trial, ‌but is now being assisted by federal defenders and ACLU lawyers.",
+        "President Donald Trump in October ​approved the execution of Hasan by a military firing squad at Fort Hood, calling him “a very bad and evil man.” U.S. Defence Secretary ⁠Pete Hegseth later promised to livestream Hasan’s death, which would have been a first. Trump ⁠canceled Hegseth’s livestream plans after widespread outcry.",
+        "U.S. District Judge Anthony Mattivi on Monday said Hasan had shown a “significant possibility of success” in his claim against ‌Trump and Hegseth and said he would be “irreparably harmed” without a chance to press the argument in court.",
+        "“The rule of law must be jealously ​guarded, and cases like this one test it most,” the judge wrote"
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> A federal appeals court on Wednesday (December 2, 2026) allowed the ⁠U.S.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> military to move forward with plans to execute Nidal Hasan, the former U.S. Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, a reversal ‌of a lower court decision from earlier in the week.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> “The rule of law must be jealously ​guarded, and cases like this one test it most,” the judge wrote",
+      "vocabList": [
+        "Wednesday",
+        "December",
+        "Military",
+        "Convicted",
+        "Reversal",
+        "Decision"
+      ],
+      "summary": "A federal appeals court on Wednesday (December 2, 2026) allowed the ⁠U.S. military to move forward with plans to execute Nidal Hasan, the former U.S. Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, a reversal ‌of a lower court decision from earlier in the week.",
+      "keyPoints": "• A federal appeals court on Wednesday (December 2, 2026) allowed the ⁠U.S. military to move forward with plans to execute Nidal Hasan, the former U.S. Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, a reversal ‌of a lower court decision from earlier in the week.<br>• In a written order, a three-judge panel of the 10th U.S. Circuit Court of ‌Appeals said a federal judge “committed legal error” in a ruling that indefinitely ‌paused ⁠Hasan’s execution.<br>• “Hasan has not made a strong showing that he ⁠is likely to succeed on the merits of his two intended claims,” the appeals court said, adding that “delaying his scheduled execution would frustrate the death penalty by undermining its retributive and deterrent functions.”"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
       "title": "Epstein files Bill heads to Trump's desk after U.S. Senate passage",
       "link": "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece",
       "pubDate": "Thu, 03 Dec 2026 00:36:41 +0530",
@@ -523,20 +574,30 @@
       "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
       "imageUrl": "https://th-i.thgim.com/public/incoming/494gpd/article71768602.ece/alternates/LANDSCAPE_1200/Belgium_NATO_Foreign_Ministers_227_4.jpg",
       "fullParagraphs": [
-        "U.S. Secretary of State Marco Rubio warned on Wednesday (December 2, 2026) that the risk of the Ukraine war spilling over had increased, as North Atlantic Treaty Organisation (NATO) allies debated how to respond to the threat from Moscow on their soil.",
-        "“We are seeing signs that, in many ways, the threat of this metastasizing has grown over the last few weeks and months in a way that is alarming and that needs to be addressed,” Mr. Rubio said at the start of a meeting of NATO foreign ministers in Brussels."
+        "The United States on Wednesday (December 2, 2026) warned against allowing Russia's war on Ukraine to spread as Poland urged its NATO partners to consider shooting down missiles and drones threatening the alliance's territory.",
+        "The U.S. warning, issued by Secretary of State Marco Rubio, came as Poland sought aircraft and military equipment from NATO allies after three Russian missiles struck Polish territory last month just as European troops were holding military exercises.",
+        "NATO foreign ministers debated a Polish request to consider shooting down missiles and drones over Ukraine. Several countries were supportive but remain wary of the unintended consequences of striking moving targets over great distances.",
+        "Mr. Rubio said he didn't want to tell Poland or Ukraine how to conduct themselves when under attack, but he expressed concern about the spread of the war “in ways that are almost unimaginable in the dangers that it poses.”",
+        "A Ukrainian drone attack on a Russian warship in Libya days after the missile incident also has caused some concern among some European NATO allies, notably Italy.",
+        "Russia has summoned the ambassadors of Albania and Libya to protest against the alleged use of their territories for attacks on Russian ships in the port of Benghazi. Albania rejects claims that the drone attack was launched from its territory.",
+        "Polish Prime Minister Donald Tusk described the missile hits as a provocation intended to intimidate European nations as their troops trained for a postwar Ukraine security operation.",
+        "The incident marked an escalation from past acts of sabotage, arson, cyberattacks, assassination attempts and drone incursions blamed on Russia. NATO diplomats held emergency talks about it last week.",
+        "But pressed repeatedly after Wednesday's meeting on whether Poland should be able to shoot down Russian drones or missiles without consulting its allies, NATO Secretary-General Mark Rutte said: “At the moment, there is no consensus on that.”",
+        "Despite Mr. Rutte's repeated insistence that NATO will protect every inch of its territory, the 32-nation alliance could not prevent the missiles from crashing down inside Poland and its members are divided over how to respond.",
+        "“Russia has been sending saboteurs, death squads, and of late drones and armed cruise missiles,” Polish Foreign Minister Radek Sikorski told reporters ahead of the meeting in Brussels for talks on how to counter the rising Russian threat, and the war in Ukraine.",
+        "“As an alliance we need to have a persuasive answer,” Sikorski said, adding that he would make the case \"that we should anticipate how to neutralize threats, not just wait for them.”"
       ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> Secretary of State Marco Rubio warned on Wednesday (December 2, 2026) that the risk of the Ukraine war spilling over had increased, as North Atlantic Treaty Organisation (NATO) allies debated how to respond to the threat from Moscow on their soil.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> “We are seeing signs that, in many ways, the threat of this metastasizing has grown over the last few weeks and months in a way that is alarming and that needs to be addressed,” Mr. Rubio said at the start of a meeting of NATO foreign ministers in Brussels.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Rubio said at the start of a meeting of NATO foreign ministers in Brussels.",
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> The United States on Wednesday (December 2, 2026) warned against allowing Russia's war on Ukraine to spread as Poland urged its NATO partners to consider shooting down missiles and drones threatening the alliance's territory.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> warning, issued by Secretary of State Marco Rubio, came as Poland sought aircraft and military equipment from NATO allies after three Russian missiles struck Polish territory last month just as European troops were holding military exercises. NATO foreign ministers debated a Polish request to consider shooting down missiles and drones over Ukraine.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> “As an alliance we need to have a persuasive answer,” Sikorski said, adding that he would make the case \"that we should anticipate how to neutralize threats, not just wait for them.”",
       "vocabList": [
-        "Secretary",
         "Wednesday",
         "December",
-        "Spilling",
-        "Increased",
-        "Atlantic"
+        "Allowing",
+        "Partners",
+        "Consider",
+        "Shooting"
       ],
-      "summary": "U.S. Secretary of State Marco Rubio warned on Wednesday (December 2, 2026) that the risk of the Ukraine war spilling over had increased, as North Atlantic Treaty Organisation (NATO) allies debated how to respond to the threat from Moscow on their soil.",
-      "keyPoints": "• U.S. Secretary of State Marco Rubio warned on Wednesday (December 2, 2026) that the risk of the Ukraine war spilling over had increased, as North Atlantic Treaty Organisation (NATO) allies debated how to respond to the threat from Moscow on their soil.<br>• “We are seeing signs that, in many ways, the threat of this metastasizing has grown over the last few weeks and months in a way that is alarming and that needs to be addressed,” Mr. Rubio said at the start of a meeting of NATO foreign ministers in Brussels."
+      "summary": "The United States on Wednesday (December 2, 2026) warned against allowing Russia's war on Ukraine to spread as Poland urged its NATO partners to consider shooting down missiles and drones threatening the alliance's territory.",
+      "keyPoints": "• The United States on Wednesday (December 2, 2026) warned against allowing Russia's war on Ukraine to spread as Poland urged its NATO partners to consider shooting down missiles and drones threatening the alliance's territory.<br>• The U.S. warning, issued by Secretary of State Marco Rubio, came as Poland sought aircraft and military equipment from NATO allies after three Russian missiles struck Polish territory last month just as European troops were holding military exercises.<br>• NATO foreign ministers debated a Polish request to consider shooting down missiles and drones over Ukraine. Several countries were supportive but remain wary of the unintended consequences of striking moving targets over great distances."
     },
     {
       "category": "ir",
@@ -572,40 +633,40 @@
       "keyPoints": "• Pope Leo slammed on Wednesday (December 2, 2026) a series of attacks on churches in the West Bank as \"racist\", and urged that religious freedom and the \"right to live in peace\" be guaranteed for all Palestinians.<br>• “I wish to express my special closeness to the Palestinian Christian communities... whose places of worship have recently been subjected to desecration and to racist and anti-Christian attacks,” he said.<br>• \"I appeal for religious freedom to be recognized and guaranteed for Christians and all Palestinians, as well as the right to live in peace and with dignity in their own land,\" he said during the weekly general audience at the Vatican."
     },
     {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Warren Buffett omits annual donation to Bill Gates’ foundation after his Epstein ties were disclosed",
-      "link": "https://www.thehindu.com/news/international/warren-buffett-omits-annual-donation-to-bill-gates-foundation-after-his-epstein-ties-were-disclosed/article71222154.ece",
-      "pubDate": "Wed, 02 Dec 2026 14:21:24 +0530",
+      "category": "scitech",
+      "categoryLabel": "🚀 Science, Tech & Environment",
+      "title": "'Horrifying' heat: November record so far above normal, it hit levels not expected until 2030s",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/horrifying-heat-november-record-so-far-above-normal-it-hit-levels-not-expected-until-2030s/article71770817.ece",
+      "pubDate": "Thu, 03 Dec 2026 02:01:19 +0530",
       "dateIso": "2026-12-03",
       "dateDisplay": "03 Dec 2026",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/62awea/article71222224.ece/alternates/LANDSCAPE_1200/Buffetts_Benevolence__1177.jpg",
+      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/s6056z/article71770819.ece/alternates/LANDSCAPE_1200/Climate_Heat_Deaths_El_Nino_45969.jpg",
       "fullParagraphs": [
-        "Billionaire Warren Buffett omitted Bill Gates’ foundation from his annual donations this year after disclosures of the Microsoft co-founder’s ties to convicted sex offender Jeffrey Epstein. He will donate about $6 billion to four foundations connected to his own family, but did not mention Mr. Gates in his announcement on Tuesday (July 14, 2026).",
-        "Mr. Buffett also said in his statement that he wants all of his remaining Berkshire Hathaway stock worth more than $140 billion donated to charity by the end of 2034. Previously the plan was for his three children to distribute his remaining fortune within 10 years of the 95-year-old investor’s death.",
-        "“Of course, mortality is unpredictable, but my remaining shares will be donated to the four foundations one way or the other by December 31, 2034,” Mr. Buffett said in a statement. “The goal is to have the grants grow annually to each of the three foundations managed by each of my children and the annual grant to the Susan Thompson Buffett Foundation grow at a somewhat greater rate.”",
-        "Mr. Buffett and the Gates Foundation did not immediately respond on Tuesday to questions. CNBC said Mr. Buffett is scheduled to give the channel an exclusive interview on this topic on Wednesday (July 15, 2026) morning.",
-        "The majority of Mr. Buffett’s charitable gifts — worth more than $61 billion — have gone to the Gates Foundation since he announced the plan to give away his fortune in 2006. He has been giving blocks of Berkshire Hathaway stock to the Gates Foundation and the four foundations run by his three children regularly.",
-        "Mr. Buffett plans to give about $4.5 billion in stock to the Susan Thompson Buffett Foundation this year and about $500 million in shares each to the Sherwood Foundation, Howard G. Buffett Foundation and Novo Foundation, which are run by his children.",
-        "So the total amount of donations announced on Tuesday is similar to the roughly $6 billion in donations he made last summer, with Mr. Buffett’s family foundations getting significantly more than in previous years that would seem to account for the money that would have gone to the Gates Foundation.",
-        "Mr. Gates denies any knowledge of Epstein’s crimes and has not been accused of any wrongdoing. He said he only met with Epstein because he thought it might help him raise money for charitable causes.",
-        "Epstein, who was accused of sexually abusing dozens of underage girls, was found dead at the Manhattan federal lockup in August 2019 and his death was later ruled a suicide by New York City’s medical examiner.",
-        "Mr. Buffett already said in 2024 that he planned to cut off donations to the Gates Foundation after his death and let his three children decide how to distribute the rest of his fortune. The decision he announced on Tuesday will accelerate that plan.",
-        "Mr. Buffett and Mr. Gates used to be exceptionally close friends who talked often, played bridge online and even took vacations together. Mr. Gates also served on the board of Mr. Buffett’s conglomerate for years and the legendary investor sat on the board of the Gates Foundation. But Mr. Buffett told CNBC in March that he hadn’t talked to Mr. Gates for months since before the Epstein files were released in the fall of 2025.",
-        "In the past, Mr. Buffett stood up for Mr. Gates. Three years ago, Mr. Buffett cut off a man who was presenting a resolution at the Berkshire Hathaway shareholder meeting after he questioned Mr. Gates’ character because of his ties with Epstein. Peter Flaherty was arrested that day for trespassing even though he had been approved to make the presentation beforehand. The charge was later dropped, but the incident led to a lawsuit, which is still pending in the courts."
+        "Earth's average temperature for November spiked so far above normal that it not only shattered a record — it soared to a level of warmth many climate models didn't expect for seven or eight more years, according to data published Wednesday (December 2, 2026). Scientists called the readings “horrifying,” “insane” and “crazy”.",
+        "The world averaged more than 2.05 degrees Celsius (3.69 degrees Fahrenheit) above pre-industrial temperatures last month, according to the European climate service Copernicus.",
+        "That monthly mark not only zipped past the Paris Agreement's primary goal of limiting long term warming to 1.5 degrees Celsius (2.8 degrees Fahrenheit) — it also eclipsed the secondary limit of “well below 2 degrees”.",
+        "Increased global temperatures put pressure on ecosystems and increase the probability, and ferocity, of extreme weather events like storms, floods heat waves and long-term drought.",
+        "“It is shocking to be crossing this threshold, if only for one month. Because soon, we'll cross it for a year, and then for a decade,” said Brown University climate scientist Kim Cobb.",
+        "“These warming levels seemed so far off when the Paris Agreement was signed over 10 years ago, and yet here we are, watching another milestone approaching all too fast.”",
+        "Scientists blame a combination of climate change, caused by the burning of fuels like oil and gas, and a monster-sized El Nino, the temporary and natural warming of the equatorial Pacific Ocean that warps weather worldwide and spikes global temperatures.",
+        "The long-term warming from climate change seems to be speeding up, many but not all climate scientists have said, with the latest data providing further evidence for their claims.",
+        "“Given the acceleration of warming we've seen and given this super El Nino, that's why we're seeing such crazy high global temperatures right now,” said Berkeley Earth climate scientist Zeke Hausfather.",
+        "Usually an El Niño adds about two tenths of a degree Celsius (nearly four-tenths of a degree Fahrenheit) to global temperatures, but this record-setting one may end up adding twice as much as the usual El Nino, said Samantha Burgess, the lead climate scientist for Copernicus.",
+        "El Nino usually peaks from November to February, so Hausfather said he wouldn't be surprised to see two or three more months that are 2 degrees Celsius or more above normal, and then 2027 setting a new record for hottest year, he and other scientists said.",
+        "Ms. Burgess said scientists at Copernicus have been watching the daily global air temperatures spike so high that about a month ago, they had to change their colour-coded maps of daily temperatures to add a new “ugly red” with some white in it to reflect the increasingly abnormal temperatures."
       ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> Billionaire Warren Buffett omitted Bill Gates’ foundation from his annual donations this year after disclosures of the Microsoft co-founder’s ties to convicted sex offender Jeffrey Epstein.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> He will donate about $6 billion to four foundations connected to his own family, but did not mention Mr. Gates in his announcement on Tuesday (July 14, 2026).<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The charge was later dropped, but the incident led to a lawsuit, which is still pending in the courts.",
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> Earth's average temperature for November spiked so far above normal that it not only shattered a record — it soared to a level of warmth many climate models didn't expect for seven or eight more years, according to data published Wednesday (December 2, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Scientists called the readings “horrifying,” “insane” and “crazy”. The world averaged more than 2.05 degrees Celsius (3.69 degrees Fahrenheit) above pre-industrial temperatures last month, according to the European climate service Copernicus.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Burgess said scientists at Copernicus have been watching the daily global air temperatures spike so high that about a month ago, they had to change their colour-coded maps of daily temperatures to add a new “ugly red” with some white in it to reflect the increasingly abnormal temperatures.",
       "vocabList": [
-        "Billionaire",
-        "Foundation",
-        "Donations",
-        "Disclosures",
-        "Microsoft",
-        "Convicted"
+        "Temperature",
+        "November",
+        "Shattered",
+        "Published",
+        "Wednesday",
+        "December"
       ],
-      "summary": "Billionaire Warren Buffett omitted Bill Gates’ foundation from his annual donations this year after disclosures of the Microsoft co-founder’s ties to convicted sex offender Jeffrey Epstein. He will donate about $6 billion to four foundations connected to his own family, but did not mention Mr. Gates in his announcement on Tuesday (July 14, 2026).",
-      "keyPoints": "• Billionaire Warren Buffett omitted Bill Gates’ foundation from his annual donations this year after disclosures of the Microsoft co-founder’s ties to convicted sex offender Jeffrey Epstein. He will donate about $6 billion to four foundations connected to his own family, but did not mention Mr. Gates in his announcement on Tuesday (July 14, 2026).<br>• Mr. Buffett also said in his statement that he wants all of his remaining Berkshire Hathaway stock worth more than $140 billion donated to charity by the end of 2034. Previously the plan was for his three children to distribute his remaining fortune within 10 years of the 95-year-old investor’s death.<br>• “Of course, mortality is unpredictable, but my remaining shares will be donated to the four foundations one way or the other by December 31, 2034,” Mr. Buffett said in a statement. “The goal is to have the grants grow annually to each of the three foundations managed by each of my children and the annual grant to the Susan Thompson Buffett Foundation grow at a somewhat greater rate.”"
+      "summary": "Earth's average temperature for November spiked so far above normal that it not only shattered a record — it soared to a level of warmth many climate models didn't expect for seven or eight more years, according to data published Wednesday (December 2, 2026). Scientists called the readings “horrifying,” “insane” and “crazy”.",
+      "keyPoints": "• Earth's average temperature for November spiked so far above normal that it not only shattered a record — it soared to a level of warmth many climate models didn't expect for seven or eight more years, according to data published Wednesday (December 2, 2026). Scientists called the readings “horrifying,” “insane” and “crazy”.<br>• The world averaged more than 2.05 degrees Celsius (3.69 degrees Fahrenheit) above pre-industrial temperatures last month, according to the European climate service Copernicus.<br>• That monthly mark not only zipped past the Paris Agreement's primary goal of limiting long term warming to 1.5 degrees Celsius (2.8 degrees Fahrenheit) — it also eclipsed the secondary limit of “well below 2 degrees”."
     },
     {
       "category": "scitech",
@@ -750,41 +811,6 @@
       ],
       "summary": "Amazon cut jobs on Tuesday across a ‌broad swath of units, including books, ​Kindle, Amazon Business and human ⁠resources, amid its weeklong glitzy Amazon Web Services cloud computing show in Las Vegas.",
       "keyPoints": "• Amazon cut jobs on Tuesday across a ‌broad swath of units, including books, ​Kindle, Amazon Business and human ⁠resources, amid its weeklong glitzy Amazon Web Services cloud computing show in Las Vegas.<br>• The ‌job cuts affected fewer than 1,000 workers, according to a ‌person familiar with the matter. ‌Amazon ⁠confirmed the layoffs following a Reuters ⁠inquiry.<br>• “We’ve adjusted parts of our teams, in particular businesses, because we believe this structure will ​better enable us to ‌deliver on our priorities,” an Amazon spokesperson said. “We’ve made the difficult decision to eliminate a relatively small ‌number of roles.”"
-    },
-    {
-      "category": "scitech",
-      "categoryLabel": "🚀 Science, Tech & Environment",
-      "title": "Visakhapatnam students showcase innovative cooling solutions at BrainyBotz AROHA 2026",
-      "link": "https://www.thehindu.com/sci-tech/science/visakhapatnam-students-showcase-innovative-cooling-solutions-at-brainybotz-aroha-2026/article71763868.ece",
-      "pubDate": "Wed, 02 Dec 2026 13:58:44 +0530",
-      "dateIso": "2026-12-03",
-      "dateDisplay": "03 Dec 2026",
-      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/66fr5h/article71763889.ece/alternates/LANDSCAPE_1200/0005Robo.jpg",
-      "fullParagraphs": [
-        "What if a house could stay cool even in peak summer without an air conditioner? That was the question young innovators set out to answer at AROHA 2026, the annual expo organised by Visakhapatnam-based BrainyBotz EdTech at the Ratan Tata Innovation Hub held recently.",
-        "Centred on the theme ‘Beat the Heat: Cool Homes for All’, the event brought together students from eight schools in and around Visakhapatnam to develop practical solutions that can bring down indoor temperatures by 4 to 8 degrees Celsius without air conditioning. Their projects explored the use of natural ventilation, green spaces, traditional building techniques and solar energy to address rising temperatures.",
-        "A highlight of this year’s edition was the inaugural BrainyBotz STEM and Innovation Challenge, in which 20 finalist teams presented research reports and working prototypes for cash awards of ₹50,000.",
-        "Students present their innovative projects at AROHA 2026 organised by Visakhapatnam-based BrainyBotz EdTech Private Limited at the Ratan Tata Innovation Hub in Visakhapatnam. | Photo Credit: KR Deepak",
-        "Among the projects was Raincool 360, developed by Monviteja, a Class V student of Delhi Public School, Vizianagaram, and her teammates. The model combined a terracotta cooling wall with drip irrigation, a rooftop garden, green walls and cross ventilation. The team explored how these features could work together to reduce heat inside buildings. “Working on this project helped us understand how simple features such as plants, ventilation and terracotta walls can keep a house cool. We wanted to put together different ideas and see how they could work as one system,” said Monviteja.",
-        "Class VI students Saesha Naina and Dhanush Paidi of Silver Oaks presented Eco Breeze Master Matrix, a low-cost hybrid cooling system incorporating a ‘jaali’ wall, cross ventilation, a terrace garden, a pond and an air exchanger.",
-        "Rudra Shourya, a Class V student of Divine Touch School, presented a smart vertical garden designed for densely built urban areas. The model proposed growing plants vertically in cities where open spaces for greenery are limited.",
-        "The exhibition also featured projects developed by children from BrainyBotz’s STEM and Robotics clubs, including spiderbots, Namaste Bots, AI voice assistants, sensing robots, LEGO builds and augmented and virtual reality experiences. Several other schools showcased their robotics and STEM projects. Close to 500 students, parents, teachers and mentors attended the event.",
-        "Guided by the motto ‘Where Curiosity Meets Creativity’, the annual expo gives children an opportunity to apply classroom learning to practical problems. BrainyBotz follows the Japanese Shu-Ha-Ri learning philosophy, which means ‘follow the rules, break the rules, transcend the rules’. The edtech firm has trained more than 1,000 students in robotics, coding and artificial intelligence over the past few years.",
-        "To join their workshops, reach out to Brainybotz on Instagram @brainybotz.",
-        "The Hindu MetroPlus / science (general) / engineering / robotics / electronics / environmental issues"
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> What if a house could stay cool even in peak summer without an air conditioner?<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> That was the question young innovators set out to answer at AROHA 2026, the annual expo organised by Visakhapatnam-based BrainyBotz EdTech at the Ratan Tata Innovation Hub held recently. Centred on the theme ‘Beat the Heat: Cool Homes for All’, the event brought together students from eight schools in and around Visakhapatnam to develop practical solutions that can bring down indoor temperatures by 4 to 8 degrees Celsius without air conditioning.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The Hindu MetroPlus / science (general) / engineering / robotics / electronics / environmental issues",
-      "vocabList": [
-        "Conditioner",
-        "Question",
-        "Innovators",
-        "Organised",
-        "Visakhapatnam",
-        "Brainybotz"
-      ],
-      "summary": "What if a house could stay cool even in peak summer without an air conditioner? That was the question young innovators set out to answer at AROHA 2026, the annual expo organised by Visakhapatnam-based BrainyBotz EdTech at the Ratan Tata Innovation Hub held recently.",
-      "keyPoints": "• What if a house could stay cool even in peak summer without an air conditioner? That was the question young innovators set out to answer at AROHA 2026, the annual expo organised by Visakhapatnam-based BrainyBotz EdTech at the Ratan Tata Innovation Hub held recently.<br>• Centred on the theme ‘Beat the Heat: Cool Homes for All’, the event brought together students from eight schools in and around Visakhapatnam to develop practical solutions that can bring down indoor temperatures by 4 to 8 degrees Celsius without air conditioning. Their projects explored the use of natural ventilation, green spaces, traditional building techniques and solar energy to address rising temperatures.<br>• A highlight of this year’s edition was the inaugural BrainyBotz STEM and Innovation Challenge, in which 20 finalist teams presented research reports and working prototypes for cash awards of ₹50,000."
     },
     {
       "category": "editorial",
@@ -953,8 +979,76 @@
     "2026-12-03": {
       "dateIso": "2026-12-03",
       "dateDisplay": "03 Dec 2026",
-      "updatedAt": "03 Dec 2026, 04:09 AM IST",
+      "updatedAt": "03 Dec 2026, 05:51 AM IST",
       "articles": [
+        {
+          "category": "national",
+          "categoryLabel": "🏛️ National & Polity",
+          "title": "Four tigers, including two cubs, found dead in Maharashtra’s wildlife sanctuary",
+          "link": "https://www.thehindu.com/news/national/maharashtra/four-tigers-including-two-cubs-found-dead-in-maharashtras-wildlife-sanctuary/article71770980.ece",
+          "pubDate": "Thu, 03 Dec 2026 05:32:05 +0530",
+          "dateIso": "2026-12-03",
+          "dateDisplay": "03 Dec 2026",
+          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/ndyaoh/article71771692.ece/alternates/LANDSCAPE_1200/Tiger_04.jpg",
+          "fullParagraphs": [
+            "Four tigers, including two cubs, were found dead in the Umred Pauni Karhandla Wildlife Sanctuary in east Maharashtra over two days, with the Forest Department investigating whether poisoning or a territorial fight led to the separate incidents.",
+            "A tiger, a tigress and two cubs were found dead in the Ranai beat area on Tuesday and Wednesday, respectively.",
+            "Authorities are examining whether the cubs belonged to the dead tigress and whether they died from the same cause.",
+            "On Wednesday afternoon (December 2, 2026), two tiger cubs were found dead in dense vegetation behind Ranai Lake while the carcass of a tigress was found in a decomposed condition in Compartment No. 230, according to a release issued by the Forest Department.",
+            "A postmortem examination confirmed that all organs of the tigress were intact. Based on preliminary observations, it is suspected that the big cat and the cubs may have died of poisoning. Some organs of the tigress were sent to WRTC for testing, the release said.",
+            "Veterinarians said the tigress and her cubs might have died seven to eight days earlier.",
+            "The tiger was found dead in compartment No. 392 of the Ranai Beat on December 1 during patrolling. All the body parts and organs of the deceased big cat were intact, the release said.",
+            "According to the preliminary examination, the tiger had not died due to poaching or electrocution. Instead, the preliminary findings indicated that the tiger had died in a territorial fight with another big cat.",
+            "The exact cause of the death of four tigers is yet to be ascertained.",
+            "Forest officials suspect that the animals may have been poisoned, but official confirmation is awaited pending postmortem and laboratory test reports.",
+            "\"An investigation is underway to determine whether the deaths are connected and whether poisoning was involved. The cause will be known only after the postmortem and necessary test reports,\" an official said."
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> Four tigers, including two cubs, were found dead in the Umred Pauni Karhandla Wildlife Sanctuary in east Maharashtra over two days, with the Forest Department investigating whether poisoning or a territorial fight led to the separate incidents.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> A tiger, a tigress and two cubs were found dead in the Ranai beat area on Tuesday and Wednesday, respectively. Authorities are examining whether the cubs belonged to the dead tigress and whether they died from the same cause.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The cause will be known only after the postmortem and necessary test reports,\" an official said.",
+          "vocabList": [
+            "Karhandla",
+            "Wildlife",
+            "Sanctuary",
+            "Maharashtra",
+            "Investigating",
+            "Poisoning"
+          ],
+          "summary": "Four tigers, including two cubs, were found dead in the Umred Pauni Karhandla Wildlife Sanctuary in east Maharashtra over two days, with the Forest Department investigating whether poisoning or a territorial fight led to the separate incidents.",
+          "keyPoints": "• Four tigers, including two cubs, were found dead in the Umred Pauni Karhandla Wildlife Sanctuary in east Maharashtra over two days, with the Forest Department investigating whether poisoning or a territorial fight led to the separate incidents.<br>• A tiger, a tigress and two cubs were found dead in the Ranai beat area on Tuesday and Wednesday, respectively.<br>• Authorities are examining whether the cubs belonged to the dead tigress and whether they died from the same cause."
+        },
+        {
+          "category": "national",
+          "categoryLabel": "🏛️ National & Polity",
+          "title": "Odisha Police arrest Bihar man over alleged Al-Qaeda links",
+          "link": "https://www.thehindu.com/news/national/odisha/odisha-police-arrest-bihar-man-over-alleged-al-qaeda-links/article71770975.ece",
+          "pubDate": "Thu, 03 Dec 2026 04:12:51 +0530",
+          "dateIso": "2026-12-03",
+          "dateDisplay": "03 Dec 2026",
+          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+          "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+          "fullParagraphs": [
+            "The Special Task Force (STF) of Odisha Police has arrested an air-conditioner mechanic from Bihar for alleged links with the terror outfit Al-Qaeda. He was suspected to be plotting terrorist activities in Odisha.",
+            "The mechanic identified as Habibur Rahman, a native of Darbhanga district in Bihar, was picked up from Khandagiri area of Bhubaneswar on Tuesday (December 1, 2026).",
+            "The Commissionerate police said Mr. Rahman was allegedly working in coordination with Pakistan-based handlers and an Al-Qaeda-linked terror network in order to create a module in Odisha. A joint operation by the STF and the Commissionerate Police tracked him.",
+            "The NIA has joined the investigation over possible involvement of other persons and the wider network behind the alleged terror module.",
+            "He booked under Sections 113(3), 196 and 61 of the Bharatiya Nyaya Sanhita (BNS), besides Sections 13, 16, 18, 20, 38 and 39 of the Unlawful Activities (Prevention) Act (UAPA).",
+            "According to STF Inspector General Himansu Lal, the group Mr. Rahman was trying to activate, was planning to launch their activities in low scale arson before expanding their operation to larger violence.",
+            "The arrest was result of three months of intelligence gathering after arrival of the youth from Bihar. His social media posts made the security agencies suspicious. The operative was trying to recruit different persons using social media by constantly radicalise them, said a senior police officer. Before the module could get bigger, the joint operation was planned and he was nabbed.",
+            "STF officials said the alleged Odisha module appeared to have a modus operandi similar to those busted recently in Bihar and Uttar Pradesh.",
+            "As per Mr. Lal, similar modules were tracked in Bihar and Uttar Pradesh where terrorist groups had recruited a skilled labourer."
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> The Special Task Force (STF) of Odisha Police has arrested an air-conditioner mechanic from Bihar for alleged links with the terror outfit Al-Qaeda.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> He was suspected to be plotting terrorist activities in Odisha. The mechanic identified as Habibur Rahman, a native of Darbhanga district in Bihar, was picked up from Khandagiri area of Bhubaneswar on Tuesday (December 1, 2026).<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Lal, similar modules were tracked in Bihar and Uttar Pradesh where terrorist groups had recruited a skilled labourer.",
+          "vocabList": [
+            "Arrested",
+            "Conditioner",
+            "Mechanic",
+            "Suspected",
+            "Plotting",
+            "Terrorist"
+          ],
+          "summary": "The Special Task Force (STF) of Odisha Police has arrested an air-conditioner mechanic from Bihar for alleged links with the terror outfit Al-Qaeda. He was suspected to be plotting terrorist activities in Odisha.",
+          "keyPoints": "• The Special Task Force (STF) of Odisha Police has arrested an air-conditioner mechanic from Bihar for alleged links with the terror outfit Al-Qaeda. He was suspected to be plotting terrorist activities in Odisha.<br>• The mechanic identified as Habibur Rahman, a native of Darbhanga district in Bihar, was picked up from Khandagiri area of Bhubaneswar on Tuesday (December 1, 2026).<br>• The Commissionerate police said Mr. Rahman was allegedly working in coordination with Pakistan-based handlers and an Al-Qaeda-linked terror network in order to create a module in Odisha. A joint operation by the STF and the Commissionerate Police tracked him."
+        },
         {
           "category": "national",
           "categoryLabel": "🏛️ National & Polity",
@@ -1089,59 +1183,6 @@
           ],
           "summary": "Civic rights groups and political leaders across party lines in Kolkata demanded that the voters wrongfully deleted in the SIR exercise be restored back into the West Bengal electoral rolls. Activists said that people from across party lines and different ideologies have come together under one platform to “save the democracy” of the nation.",
           "keyPoints": "• Civic rights groups and political leaders across party lines in Kolkata demanded that the voters wrongfully deleted in the SIR exercise be restored back into the West Bengal electoral rolls. Activists said that people from across party lines and different ideologies have come together under one platform to “save the democracy” of the nation.<br>• “If the elected MPs are stopped from voting (referencing delimitation vote in Lok Sabha), imagine what happens to the vote of the common people of the country,” activist Yogendra Yadav said from the mass convention stage on Tuesday (December 1, 2026).<br>• ALSO WATCH Watch: Is the SIR being used to deny basic rights in West Bengal? | The Hindu Editorial"
-        },
-        {
-          "category": "national",
-          "categoryLabel": "🏛️ National & Polity",
-          "title": "Farmers set up protest camp outside Haryana CM’s office, seek higher sugarcane price",
-          "link": "https://www.thehindu.com/news/national/haryana//article71770181.ece",
-          "pubDate": "Thu, 03 Dec 2026 02:38:48 +0530",
-          "dateIso": "2026-12-03",
-          "dateDisplay": "03 Dec 2026",
-          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-          "imageUrl": "",
-          "fullParagraphs": [
-            "All-India Kisan Sabha national vice-president Inderjit Singh told The Hindu that an agreement had been reached between the farmers and the district administration to arrange a meeting with Chief Minister Nayab Saini on December 7, after his return from a visit abroad"
-          ],
-          "deepExplanation": "<strong>Detailed Analysis:</strong> All-India Kisan Sabha national vice-president Inderjit Singh told The Hindu that an agreement had been reached between the farmers and the district administration to arrange a meeting with Chief Minister Nayab Saini on December 7, after his return from a visit abroad",
-          "vocabList": [],
-          "summary": "All-India Kisan Sabha national vice-president Inderjit Singh told The Hindu that an agreement had been reached between the farmers and the district administration to arrange a meeting with Chief Minister Nayab Saini on December 7, after his return from a visit abroad",
-          "keyPoints": "• All-India Kisan Sabha national vice-president Inderjit Singh told The Hindu that an agreement had been reached between the farmers and the district administration to arrange a meeting with Chief Minister Nayab Saini on December 7, after his return from a visit abroad"
-        },
-        {
-          "category": "national",
-          "categoryLabel": "🏛️ National & Polity",
-          "title": "It’s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills",
-          "link": "https://www.thehindu.com/news/national/bihar/its-good-expelled-jdu-mla-anant-singh-on-lok-sabha-clearing-delimitation-bills/article71769127.ece",
-          "pubDate": "Thu, 03 Dec 2026 02:37:03 +0530",
-          "dateIso": "2026-12-03",
-          "dateDisplay": "03 Dec 2026",
-          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/451z1i/article71770831.ece/alternates/LANDSCAPE_1200/20261202058L.jpg",
-          "fullParagraphs": [
-            "Anant Singh, the expelled bahubali (strongman) MLA of the Janata Dal-United (JD-U), an ally of the ruling National Democratic Alliance (NDA), on Wednesday (December 2, 2026) reached the Bihar Assembly to participate in the ongoing five-day winter session. Describing Prime Minister Narendra Modi as a “fit man”, Mr. Singh appreciated the passage of the Delimitation Bills in the Lok Sabha on Tuesday (December 1, 2026).",
-            "“ Badhiya hai . More women will now come to power, become legislators,” Mr. Singh told media persons jostling for his attention.",
-            "ALSO WATCH Watch: From PM Modi to Rahul Gandhi: How leaders reacted to the passage of the Delimitation Bill",
-            "An increase in the number of lawmakers “would mean more work being done for the people”, the five-term Mokama MLA, who was expelled on October 24 from the JD(U) along with his wife and former MLA Neelam Devi for “anti-party activities”, said. Mr. Singh had campaigned vigorously for an Opposition candidate in the recently concluded Bihar MLC election.",
-            "When a media person pointed out that his own Assembly constituency could also be redrawn after the delimitation exercise, the seemingly unfazed Mr. Singh said, “ Hoga toh ka dikkat hai? Hoga to duniya le hoga, humre bhi hoga (So what if it happens? It will happen to everyone and to me as well).”",
-            "When asked about Prime Minister Narendra Modi, he said said: “ Woh bhi aadmi hain...bhagwan ne unko bhi banaya hai, fit hain (He is also a human being created by God. He is a fit man)”. “Whatever has happened is right. It is good,” he added.",
-            "The JD(U) had written to the Bihar Assembly Speaker Prem Kumar to terminate Mr. Singh’s membership from the House. However, the Speaker’s Secretariat is yet to take a decision on the issue. “I’m yet to be disqualified from the Assembly. I can come here as long as I am a member of it,” Mr. Singh said, adding, “ Jab membership khatam ho jayega to nahi ayyenge (when my membership ends, I will not come to the Assembly).”",
-            "In connection with a murder case, Mr. Singh, who is also known as ‘ Chhote Sarkar ‘ (’mini government’) said he would surrender at a competent court on December 4. The ongoing winter session of the Bihar Assembly ends on December 4. The marriage of his younger daughter, Shivangi, on November 25, at his ancestral village, Nandwan, in Patna district, recently hit the headlines for its opulence. Lakhs of people attended the wedding, in which over 150 varieties of dishes were reportedly served.",
-            "The Supreme Court, while suspending the March 19, 2026 bail order issued in the case by the Patna High Court, had in the last week of October 2026 directed Mr. Singh to surrender by December 4 at the competent court in connection with the murder of the previous bahubali of the Mokama tal (riverine) area, Dularchand Yadav, during the 2025 Assembly election campaign.",
-            "When asked recently if he would field one of his sons from Mokama in his place, Mr. Singh said, “I’ll ask him whether he has the courage to go to jail before entering politics.” “I have full faith in the court and hope to secure justice and be released from jail soon,” he added.",
-            "Mr. Singh credited former Bihar Chief Minister Nitish Kumar as the “leader who has taken me so far politically”. When asked how he could be expelled from Mr. Kumar’s party, the JD(U), he said, “I have no problem with that. It is their party and they expelled me. But Nitish ji will remain my leader.”"
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> Anant Singh, the expelled bahubali (strongman) MLA of the Janata Dal-United (JD-U), an ally of the ruling National Democratic Alliance (NDA), on Wednesday (December 2, 2026) reached the Bihar Assembly to participate in the ongoing five-day winter session.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Describing Prime Minister Narendra Modi as a “fit man”, Mr. Singh appreciated the passage of the Delimitation Bills in the Lok Sabha on Tuesday (December 1, 2026).<br><br><strong>3. Way Forward & Exam Conclusion:</strong> But Nitish ji will remain my leader.”",
-          "vocabList": [
-            "Expelled",
-            "Bahubali",
-            "Strongman",
-            "Democratic",
-            "Alliance",
-            "Wednesday"
-          ],
-          "summary": "Anant Singh, the expelled bahubali (strongman) MLA of the Janata Dal-United (JD-U), an ally of the ruling National Democratic Alliance (NDA), on Wednesday (December 2, 2026) reached the Bihar Assembly to participate in the ongoing five-day winter session. Describing Prime Minister Narendra Modi as a “fit man”, Mr. Singh appreciated the passage of the Delimitation Bills in the Lok Sabha on Tuesday (December 1, 2026).",
-          "keyPoints": "• Anant Singh, the expelled bahubali (strongman) MLA of the Janata Dal-United (JD-U), an ally of the ruling National Democratic Alliance (NDA), on Wednesday (December 2, 2026) reached the Bihar Assembly to participate in the ongoing five-day winter session. Describing Prime Minister Narendra Modi as a “fit man”, Mr. Singh appreciated the passage of the Delimitation Bills in the Lok Sabha on Tuesday (December 1, 2026).<br>• “ Badhiya hai . More women will now come to power, become legislators,” Mr. Singh told media persons jostling for his attention.<br>• ALSO WATCH Watch: From PM Modi to Rahul Gandhi: How leaders reacted to the passage of the Delimitation Bill"
         },
         {
           "category": "economy",
@@ -1340,6 +1381,42 @@
         {
           "category": "ir",
           "categoryLabel": "🌐 International Relations",
+          "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
+          "link": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+          "pubDate": "Thu, 03 Dec 2026 04:28:45 +0530",
+          "dateIso": "2026-12-03",
+          "dateDisplay": "03 Dec 2026",
+          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/t03ore/article71770982.ece/alternates/LANDSCAPE_1200/Fort_Hood_Shooting_Death_Penalty.JPEG-0730f%201.jpg",
+          "fullParagraphs": [
+            "A federal appeals court on Wednesday (December 2, 2026) allowed the ⁠U.S. military to move forward with plans to execute Nidal Hasan, the former U.S. Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, a reversal ‌of a lower court decision from earlier in the week.",
+            "In a written order, a three-judge panel of the 10th U.S. Circuit Court of ‌Appeals said a federal judge “committed legal error” in a ruling that indefinitely ‌paused ⁠Hasan’s execution.",
+            "“Hasan has not made a strong showing that he ⁠is likely to succeed on the merits of his two intended claims,” the appeals court said, adding that “delaying his scheduled execution would frustrate the death penalty by undermining its retributive and deterrent functions.”",
+            "The execution ​would be the first carried out ‌by the U.S. military after a court-martial conviction since 1961.",
+            "The decision from the 10th U.S. Circuit Court of Appeals is likely to be appealed to the U.S. Supreme Court. The American Civil Liberties Union, which represents Hasan, did ‌not immediately respond to a request for comment.",
+            "Hasan, a former Army psychiatrist, ​used a laser-sighted handgun to kill 13 people in a medical facility at the sprawling Fort Hood base before he was shot ⁠by military police, ending his attack and leaving him paralyzed from the chest down.",
+            "Hasan, born in the U.S. to Palestinian parents, admitted at the outset of his ‌military trial that he was the killer. The judge did not allow him to pursue his planned defense that the killings were justified because he was defending the Taliban in Afghanistan from the US military.",
+            "He was convicted of 13 counts of premeditated murder by a jury in a military court-martial in 2013.",
+            "Hasan, imprisoned at the Fort Leavenworth military base in Kansas, represented himself at his military trial, ‌but is now being assisted by federal defenders and ACLU lawyers.",
+            "President Donald Trump in October ​approved the execution of Hasan by a military firing squad at Fort Hood, calling him “a very bad and evil man.” U.S. Defence Secretary ⁠Pete Hegseth later promised to livestream Hasan’s death, which would have been a first. Trump ⁠canceled Hegseth’s livestream plans after widespread outcry.",
+            "U.S. District Judge Anthony Mattivi on Monday said Hasan had shown a “significant possibility of success” in his claim against ‌Trump and Hegseth and said he would be “irreparably harmed” without a chance to press the argument in court.",
+            "“The rule of law must be jealously ​guarded, and cases like this one test it most,” the judge wrote"
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> A federal appeals court on Wednesday (December 2, 2026) allowed the ⁠U.S.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> military to move forward with plans to execute Nidal Hasan, the former U.S. Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, a reversal ‌of a lower court decision from earlier in the week.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> “The rule of law must be jealously ​guarded, and cases like this one test it most,” the judge wrote",
+          "vocabList": [
+            "Wednesday",
+            "December",
+            "Military",
+            "Convicted",
+            "Reversal",
+            "Decision"
+          ],
+          "summary": "A federal appeals court on Wednesday (December 2, 2026) allowed the ⁠U.S. military to move forward with plans to execute Nidal Hasan, the former U.S. Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, a reversal ‌of a lower court decision from earlier in the week.",
+          "keyPoints": "• A federal appeals court on Wednesday (December 2, 2026) allowed the ⁠U.S. military to move forward with plans to execute Nidal Hasan, the former U.S. Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, a reversal ‌of a lower court decision from earlier in the week.<br>• In a written order, a three-judge panel of the 10th U.S. Circuit Court of ‌Appeals said a federal judge “committed legal error” in a ruling that indefinitely ‌paused ⁠Hasan’s execution.<br>• “Hasan has not made a strong showing that he ⁠is likely to succeed on the merits of his two intended claims,” the appeals court said, adding that “delaying his scheduled execution would frustrate the death penalty by undermining its retributive and deterrent functions.”"
+        },
+        {
+          "category": "ir",
+          "categoryLabel": "🌐 International Relations",
           "title": "Epstein files Bill heads to Trump's desk after U.S. Senate passage",
           "link": "https://www.thehindu.com/news/international/epstein-files-bill-heads-to-trumps-desk-after-us-senate-passage/article71770727.ece",
           "pubDate": "Thu, 03 Dec 2026 00:36:41 +0530",
@@ -1452,20 +1529,30 @@
           "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
           "imageUrl": "https://th-i.thgim.com/public/incoming/494gpd/article71768602.ece/alternates/LANDSCAPE_1200/Belgium_NATO_Foreign_Ministers_227_4.jpg",
           "fullParagraphs": [
-            "U.S. Secretary of State Marco Rubio warned on Wednesday (December 2, 2026) that the risk of the Ukraine war spilling over had increased, as North Atlantic Treaty Organisation (NATO) allies debated how to respond to the threat from Moscow on their soil.",
-            "“We are seeing signs that, in many ways, the threat of this metastasizing has grown over the last few weeks and months in a way that is alarming and that needs to be addressed,” Mr. Rubio said at the start of a meeting of NATO foreign ministers in Brussels."
+            "The United States on Wednesday (December 2, 2026) warned against allowing Russia's war on Ukraine to spread as Poland urged its NATO partners to consider shooting down missiles and drones threatening the alliance's territory.",
+            "The U.S. warning, issued by Secretary of State Marco Rubio, came as Poland sought aircraft and military equipment from NATO allies after three Russian missiles struck Polish territory last month just as European troops were holding military exercises.",
+            "NATO foreign ministers debated a Polish request to consider shooting down missiles and drones over Ukraine. Several countries were supportive but remain wary of the unintended consequences of striking moving targets over great distances.",
+            "Mr. Rubio said he didn't want to tell Poland or Ukraine how to conduct themselves when under attack, but he expressed concern about the spread of the war “in ways that are almost unimaginable in the dangers that it poses.”",
+            "A Ukrainian drone attack on a Russian warship in Libya days after the missile incident also has caused some concern among some European NATO allies, notably Italy.",
+            "Russia has summoned the ambassadors of Albania and Libya to protest against the alleged use of their territories for attacks on Russian ships in the port of Benghazi. Albania rejects claims that the drone attack was launched from its territory.",
+            "Polish Prime Minister Donald Tusk described the missile hits as a provocation intended to intimidate European nations as their troops trained for a postwar Ukraine security operation.",
+            "The incident marked an escalation from past acts of sabotage, arson, cyberattacks, assassination attempts and drone incursions blamed on Russia. NATO diplomats held emergency talks about it last week.",
+            "But pressed repeatedly after Wednesday's meeting on whether Poland should be able to shoot down Russian drones or missiles without consulting its allies, NATO Secretary-General Mark Rutte said: “At the moment, there is no consensus on that.”",
+            "Despite Mr. Rutte's repeated insistence that NATO will protect every inch of its territory, the 32-nation alliance could not prevent the missiles from crashing down inside Poland and its members are divided over how to respond.",
+            "“Russia has been sending saboteurs, death squads, and of late drones and armed cruise missiles,” Polish Foreign Minister Radek Sikorski told reporters ahead of the meeting in Brussels for talks on how to counter the rising Russian threat, and the war in Ukraine.",
+            "“As an alliance we need to have a persuasive answer,” Sikorski said, adding that he would make the case \"that we should anticipate how to neutralize threats, not just wait for them.”"
           ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> Secretary of State Marco Rubio warned on Wednesday (December 2, 2026) that the risk of the Ukraine war spilling over had increased, as North Atlantic Treaty Organisation (NATO) allies debated how to respond to the threat from Moscow on their soil.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> “We are seeing signs that, in many ways, the threat of this metastasizing has grown over the last few weeks and months in a way that is alarming and that needs to be addressed,” Mr. Rubio said at the start of a meeting of NATO foreign ministers in Brussels.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Rubio said at the start of a meeting of NATO foreign ministers in Brussels.",
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> The United States on Wednesday (December 2, 2026) warned against allowing Russia's war on Ukraine to spread as Poland urged its NATO partners to consider shooting down missiles and drones threatening the alliance's territory.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> warning, issued by Secretary of State Marco Rubio, came as Poland sought aircraft and military equipment from NATO allies after three Russian missiles struck Polish territory last month just as European troops were holding military exercises. NATO foreign ministers debated a Polish request to consider shooting down missiles and drones over Ukraine.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> “As an alliance we need to have a persuasive answer,” Sikorski said, adding that he would make the case \"that we should anticipate how to neutralize threats, not just wait for them.”",
           "vocabList": [
-            "Secretary",
             "Wednesday",
             "December",
-            "Spilling",
-            "Increased",
-            "Atlantic"
+            "Allowing",
+            "Partners",
+            "Consider",
+            "Shooting"
           ],
-          "summary": "U.S. Secretary of State Marco Rubio warned on Wednesday (December 2, 2026) that the risk of the Ukraine war spilling over had increased, as North Atlantic Treaty Organisation (NATO) allies debated how to respond to the threat from Moscow on their soil.",
-          "keyPoints": "• U.S. Secretary of State Marco Rubio warned on Wednesday (December 2, 2026) that the risk of the Ukraine war spilling over had increased, as North Atlantic Treaty Organisation (NATO) allies debated how to respond to the threat from Moscow on their soil.<br>• “We are seeing signs that, in many ways, the threat of this metastasizing has grown over the last few weeks and months in a way that is alarming and that needs to be addressed,” Mr. Rubio said at the start of a meeting of NATO foreign ministers in Brussels."
+          "summary": "The United States on Wednesday (December 2, 2026) warned against allowing Russia's war on Ukraine to spread as Poland urged its NATO partners to consider shooting down missiles and drones threatening the alliance's territory.",
+          "keyPoints": "• The United States on Wednesday (December 2, 2026) warned against allowing Russia's war on Ukraine to spread as Poland urged its NATO partners to consider shooting down missiles and drones threatening the alliance's territory.<br>• The U.S. warning, issued by Secretary of State Marco Rubio, came as Poland sought aircraft and military equipment from NATO allies after three Russian missiles struck Polish territory last month just as European troops were holding military exercises.<br>• NATO foreign ministers debated a Polish request to consider shooting down missiles and drones over Ukraine. Several countries were supportive but remain wary of the unintended consequences of striking moving targets over great distances."
         },
         {
           "category": "ir",
@@ -1501,40 +1588,40 @@
           "keyPoints": "• Pope Leo slammed on Wednesday (December 2, 2026) a series of attacks on churches in the West Bank as \"racist\", and urged that religious freedom and the \"right to live in peace\" be guaranteed for all Palestinians.<br>• “I wish to express my special closeness to the Palestinian Christian communities... whose places of worship have recently been subjected to desecration and to racist and anti-Christian attacks,” he said.<br>• \"I appeal for religious freedom to be recognized and guaranteed for Christians and all Palestinians, as well as the right to live in peace and with dignity in their own land,\" he said during the weekly general audience at the Vatican."
         },
         {
-          "category": "ir",
-          "categoryLabel": "🌐 International Relations",
-          "title": "Warren Buffett omits annual donation to Bill Gates’ foundation after his Epstein ties were disclosed",
-          "link": "https://www.thehindu.com/news/international/warren-buffett-omits-annual-donation-to-bill-gates-foundation-after-his-epstein-ties-were-disclosed/article71222154.ece",
-          "pubDate": "Wed, 02 Dec 2026 14:21:24 +0530",
+          "category": "scitech",
+          "categoryLabel": "🚀 Science, Tech & Environment",
+          "title": "'Horrifying' heat: November record so far above normal, it hit levels not expected until 2030s",
+          "link": "https://www.thehindu.com/sci-tech/energy-and-environment/horrifying-heat-november-record-so-far-above-normal-it-hit-levels-not-expected-until-2030s/article71770817.ece",
+          "pubDate": "Thu, 03 Dec 2026 02:01:19 +0530",
           "dateIso": "2026-12-03",
           "dateDisplay": "03 Dec 2026",
-          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/62awea/article71222224.ece/alternates/LANDSCAPE_1200/Buffetts_Benevolence__1177.jpg",
+          "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/s6056z/article71770819.ece/alternates/LANDSCAPE_1200/Climate_Heat_Deaths_El_Nino_45969.jpg",
           "fullParagraphs": [
-            "Billionaire Warren Buffett omitted Bill Gates’ foundation from his annual donations this year after disclosures of the Microsoft co-founder’s ties to convicted sex offender Jeffrey Epstein. He will donate about $6 billion to four foundations connected to his own family, but did not mention Mr. Gates in his announcement on Tuesday (July 14, 2026).",
-            "Mr. Buffett also said in his statement that he wants all of his remaining Berkshire Hathaway stock worth more than $140 billion donated to charity by the end of 2034. Previously the plan was for his three children to distribute his remaining fortune within 10 years of the 95-year-old investor’s death.",
-            "“Of course, mortality is unpredictable, but my remaining shares will be donated to the four foundations one way or the other by December 31, 2034,” Mr. Buffett said in a statement. “The goal is to have the grants grow annually to each of the three foundations managed by each of my children and the annual grant to the Susan Thompson Buffett Foundation grow at a somewhat greater rate.”",
-            "Mr. Buffett and the Gates Foundation did not immediately respond on Tuesday to questions. CNBC said Mr. Buffett is scheduled to give the channel an exclusive interview on this topic on Wednesday (July 15, 2026) morning.",
-            "The majority of Mr. Buffett’s charitable gifts — worth more than $61 billion — have gone to the Gates Foundation since he announced the plan to give away his fortune in 2006. He has been giving blocks of Berkshire Hathaway stock to the Gates Foundation and the four foundations run by his three children regularly.",
-            "Mr. Buffett plans to give about $4.5 billion in stock to the Susan Thompson Buffett Foundation this year and about $500 million in shares each to the Sherwood Foundation, Howard G. Buffett Foundation and Novo Foundation, which are run by his children.",
-            "So the total amount of donations announced on Tuesday is similar to the roughly $6 billion in donations he made last summer, with Mr. Buffett’s family foundations getting significantly more than in previous years that would seem to account for the money that would have gone to the Gates Foundation.",
-            "Mr. Gates denies any knowledge of Epstein’s crimes and has not been accused of any wrongdoing. He said he only met with Epstein because he thought it might help him raise money for charitable causes.",
-            "Epstein, who was accused of sexually abusing dozens of underage girls, was found dead at the Manhattan federal lockup in August 2019 and his death was later ruled a suicide by New York City’s medical examiner.",
-            "Mr. Buffett already said in 2024 that he planned to cut off donations to the Gates Foundation after his death and let his three children decide how to distribute the rest of his fortune. The decision he announced on Tuesday will accelerate that plan.",
-            "Mr. Buffett and Mr. Gates used to be exceptionally close friends who talked often, played bridge online and even took vacations together. Mr. Gates also served on the board of Mr. Buffett’s conglomerate for years and the legendary investor sat on the board of the Gates Foundation. But Mr. Buffett told CNBC in March that he hadn’t talked to Mr. Gates for months since before the Epstein files were released in the fall of 2025.",
-            "In the past, Mr. Buffett stood up for Mr. Gates. Three years ago, Mr. Buffett cut off a man who was presenting a resolution at the Berkshire Hathaway shareholder meeting after he questioned Mr. Gates’ character because of his ties with Epstein. Peter Flaherty was arrested that day for trespassing even though he had been approved to make the presentation beforehand. The charge was later dropped, but the incident led to a lawsuit, which is still pending in the courts."
+            "Earth's average temperature for November spiked so far above normal that it not only shattered a record — it soared to a level of warmth many climate models didn't expect for seven or eight more years, according to data published Wednesday (December 2, 2026). Scientists called the readings “horrifying,” “insane” and “crazy”.",
+            "The world averaged more than 2.05 degrees Celsius (3.69 degrees Fahrenheit) above pre-industrial temperatures last month, according to the European climate service Copernicus.",
+            "That monthly mark not only zipped past the Paris Agreement's primary goal of limiting long term warming to 1.5 degrees Celsius (2.8 degrees Fahrenheit) — it also eclipsed the secondary limit of “well below 2 degrees”.",
+            "Increased global temperatures put pressure on ecosystems and increase the probability, and ferocity, of extreme weather events like storms, floods heat waves and long-term drought.",
+            "“It is shocking to be crossing this threshold, if only for one month. Because soon, we'll cross it for a year, and then for a decade,” said Brown University climate scientist Kim Cobb.",
+            "“These warming levels seemed so far off when the Paris Agreement was signed over 10 years ago, and yet here we are, watching another milestone approaching all too fast.”",
+            "Scientists blame a combination of climate change, caused by the burning of fuels like oil and gas, and a monster-sized El Nino, the temporary and natural warming of the equatorial Pacific Ocean that warps weather worldwide and spikes global temperatures.",
+            "The long-term warming from climate change seems to be speeding up, many but not all climate scientists have said, with the latest data providing further evidence for their claims.",
+            "“Given the acceleration of warming we've seen and given this super El Nino, that's why we're seeing such crazy high global temperatures right now,” said Berkeley Earth climate scientist Zeke Hausfather.",
+            "Usually an El Niño adds about two tenths of a degree Celsius (nearly four-tenths of a degree Fahrenheit) to global temperatures, but this record-setting one may end up adding twice as much as the usual El Nino, said Samantha Burgess, the lead climate scientist for Copernicus.",
+            "El Nino usually peaks from November to February, so Hausfather said he wouldn't be surprised to see two or three more months that are 2 degrees Celsius or more above normal, and then 2027 setting a new record for hottest year, he and other scientists said.",
+            "Ms. Burgess said scientists at Copernicus have been watching the daily global air temperatures spike so high that about a month ago, they had to change their colour-coded maps of daily temperatures to add a new “ugly red” with some white in it to reflect the increasingly abnormal temperatures."
           ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> Billionaire Warren Buffett omitted Bill Gates’ foundation from his annual donations this year after disclosures of the Microsoft co-founder’s ties to convicted sex offender Jeffrey Epstein.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> He will donate about $6 billion to four foundations connected to his own family, but did not mention Mr. Gates in his announcement on Tuesday (July 14, 2026).<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The charge was later dropped, but the incident led to a lawsuit, which is still pending in the courts.",
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> Earth's average temperature for November spiked so far above normal that it not only shattered a record — it soared to a level of warmth many climate models didn't expect for seven or eight more years, according to data published Wednesday (December 2, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Scientists called the readings “horrifying,” “insane” and “crazy”. The world averaged more than 2.05 degrees Celsius (3.69 degrees Fahrenheit) above pre-industrial temperatures last month, according to the European climate service Copernicus.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Burgess said scientists at Copernicus have been watching the daily global air temperatures spike so high that about a month ago, they had to change their colour-coded maps of daily temperatures to add a new “ugly red” with some white in it to reflect the increasingly abnormal temperatures.",
           "vocabList": [
-            "Billionaire",
-            "Foundation",
-            "Donations",
-            "Disclosures",
-            "Microsoft",
-            "Convicted"
+            "Temperature",
+            "November",
+            "Shattered",
+            "Published",
+            "Wednesday",
+            "December"
           ],
-          "summary": "Billionaire Warren Buffett omitted Bill Gates’ foundation from his annual donations this year after disclosures of the Microsoft co-founder’s ties to convicted sex offender Jeffrey Epstein. He will donate about $6 billion to four foundations connected to his own family, but did not mention Mr. Gates in his announcement on Tuesday (July 14, 2026).",
-          "keyPoints": "• Billionaire Warren Buffett omitted Bill Gates’ foundation from his annual donations this year after disclosures of the Microsoft co-founder’s ties to convicted sex offender Jeffrey Epstein. He will donate about $6 billion to four foundations connected to his own family, but did not mention Mr. Gates in his announcement on Tuesday (July 14, 2026).<br>• Mr. Buffett also said in his statement that he wants all of his remaining Berkshire Hathaway stock worth more than $140 billion donated to charity by the end of 2034. Previously the plan was for his three children to distribute his remaining fortune within 10 years of the 95-year-old investor’s death.<br>• “Of course, mortality is unpredictable, but my remaining shares will be donated to the four foundations one way or the other by December 31, 2034,” Mr. Buffett said in a statement. “The goal is to have the grants grow annually to each of the three foundations managed by each of my children and the annual grant to the Susan Thompson Buffett Foundation grow at a somewhat greater rate.”"
+          "summary": "Earth's average temperature for November spiked so far above normal that it not only shattered a record — it soared to a level of warmth many climate models didn't expect for seven or eight more years, according to data published Wednesday (December 2, 2026). Scientists called the readings “horrifying,” “insane” and “crazy”.",
+          "keyPoints": "• Earth's average temperature for November spiked so far above normal that it not only shattered a record — it soared to a level of warmth many climate models didn't expect for seven or eight more years, according to data published Wednesday (December 2, 2026). Scientists called the readings “horrifying,” “insane” and “crazy”.<br>• The world averaged more than 2.05 degrees Celsius (3.69 degrees Fahrenheit) above pre-industrial temperatures last month, according to the European climate service Copernicus.<br>• That monthly mark not only zipped past the Paris Agreement's primary goal of limiting long term warming to 1.5 degrees Celsius (2.8 degrees Fahrenheit) — it also eclipsed the secondary limit of “well below 2 degrees”."
         },
         {
           "category": "scitech",
@@ -1679,41 +1766,6 @@
           ],
           "summary": "Amazon cut jobs on Tuesday across a ‌broad swath of units, including books, ​Kindle, Amazon Business and human ⁠resources, amid its weeklong glitzy Amazon Web Services cloud computing show in Las Vegas.",
           "keyPoints": "• Amazon cut jobs on Tuesday across a ‌broad swath of units, including books, ​Kindle, Amazon Business and human ⁠resources, amid its weeklong glitzy Amazon Web Services cloud computing show in Las Vegas.<br>• The ‌job cuts affected fewer than 1,000 workers, according to a ‌person familiar with the matter. ‌Amazon ⁠confirmed the layoffs following a Reuters ⁠inquiry.<br>• “We’ve adjusted parts of our teams, in particular businesses, because we believe this structure will ​better enable us to ‌deliver on our priorities,” an Amazon spokesperson said. “We’ve made the difficult decision to eliminate a relatively small ‌number of roles.”"
-        },
-        {
-          "category": "scitech",
-          "categoryLabel": "🚀 Science, Tech & Environment",
-          "title": "Visakhapatnam students showcase innovative cooling solutions at BrainyBotz AROHA 2026",
-          "link": "https://www.thehindu.com/sci-tech/science/visakhapatnam-students-showcase-innovative-cooling-solutions-at-brainybotz-aroha-2026/article71763868.ece",
-          "pubDate": "Wed, 02 Dec 2026 13:58:44 +0530",
-          "dateIso": "2026-12-03",
-          "dateDisplay": "03 Dec 2026",
-          "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/66fr5h/article71763889.ece/alternates/LANDSCAPE_1200/0005Robo.jpg",
-          "fullParagraphs": [
-            "What if a house could stay cool even in peak summer without an air conditioner? That was the question young innovators set out to answer at AROHA 2026, the annual expo organised by Visakhapatnam-based BrainyBotz EdTech at the Ratan Tata Innovation Hub held recently.",
-            "Centred on the theme ‘Beat the Heat: Cool Homes for All’, the event brought together students from eight schools in and around Visakhapatnam to develop practical solutions that can bring down indoor temperatures by 4 to 8 degrees Celsius without air conditioning. Their projects explored the use of natural ventilation, green spaces, traditional building techniques and solar energy to address rising temperatures.",
-            "A highlight of this year’s edition was the inaugural BrainyBotz STEM and Innovation Challenge, in which 20 finalist teams presented research reports and working prototypes for cash awards of ₹50,000.",
-            "Students present their innovative projects at AROHA 2026 organised by Visakhapatnam-based BrainyBotz EdTech Private Limited at the Ratan Tata Innovation Hub in Visakhapatnam. | Photo Credit: KR Deepak",
-            "Among the projects was Raincool 360, developed by Monviteja, a Class V student of Delhi Public School, Vizianagaram, and her teammates. The model combined a terracotta cooling wall with drip irrigation, a rooftop garden, green walls and cross ventilation. The team explored how these features could work together to reduce heat inside buildings. “Working on this project helped us understand how simple features such as plants, ventilation and terracotta walls can keep a house cool. We wanted to put together different ideas and see how they could work as one system,” said Monviteja.",
-            "Class VI students Saesha Naina and Dhanush Paidi of Silver Oaks presented Eco Breeze Master Matrix, a low-cost hybrid cooling system incorporating a ‘jaali’ wall, cross ventilation, a terrace garden, a pond and an air exchanger.",
-            "Rudra Shourya, a Class V student of Divine Touch School, presented a smart vertical garden designed for densely built urban areas. The model proposed growing plants vertically in cities where open spaces for greenery are limited.",
-            "The exhibition also featured projects developed by children from BrainyBotz’s STEM and Robotics clubs, including spiderbots, Namaste Bots, AI voice assistants, sensing robots, LEGO builds and augmented and virtual reality experiences. Several other schools showcased their robotics and STEM projects. Close to 500 students, parents, teachers and mentors attended the event.",
-            "Guided by the motto ‘Where Curiosity Meets Creativity’, the annual expo gives children an opportunity to apply classroom learning to practical problems. BrainyBotz follows the Japanese Shu-Ha-Ri learning philosophy, which means ‘follow the rules, break the rules, transcend the rules’. The edtech firm has trained more than 1,000 students in robotics, coding and artificial intelligence over the past few years.",
-            "To join their workshops, reach out to Brainybotz on Instagram @brainybotz.",
-            "The Hindu MetroPlus / science (general) / engineering / robotics / electronics / environmental issues"
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> What if a house could stay cool even in peak summer without an air conditioner?<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> That was the question young innovators set out to answer at AROHA 2026, the annual expo organised by Visakhapatnam-based BrainyBotz EdTech at the Ratan Tata Innovation Hub held recently. Centred on the theme ‘Beat the Heat: Cool Homes for All’, the event brought together students from eight schools in and around Visakhapatnam to develop practical solutions that can bring down indoor temperatures by 4 to 8 degrees Celsius without air conditioning.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The Hindu MetroPlus / science (general) / engineering / robotics / electronics / environmental issues",
-          "vocabList": [
-            "Conditioner",
-            "Question",
-            "Innovators",
-            "Organised",
-            "Visakhapatnam",
-            "Brainybotz"
-          ],
-          "summary": "What if a house could stay cool even in peak summer without an air conditioner? That was the question young innovators set out to answer at AROHA 2026, the annual expo organised by Visakhapatnam-based BrainyBotz EdTech at the Ratan Tata Innovation Hub held recently.",
-          "keyPoints": "• What if a house could stay cool even in peak summer without an air conditioner? That was the question young innovators set out to answer at AROHA 2026, the annual expo organised by Visakhapatnam-based BrainyBotz EdTech at the Ratan Tata Innovation Hub held recently.<br>• Centred on the theme ‘Beat the Heat: Cool Homes for All’, the event brought together students from eight schools in and around Visakhapatnam to develop practical solutions that can bring down indoor temperatures by 4 to 8 degrees Celsius without air conditioning. Their projects explored the use of natural ventilation, green spaces, traditional building techniques and solar energy to address rising temperatures.<br>• A highlight of this year’s edition was the inaugural BrainyBotz STEM and Innovation Challenge, in which 20 finalist teams presented research reports and working prototypes for cash awards of ₹50,000."
         },
         {
           "category": "editorial",
@@ -3829,32 +3881,88 @@
       "id": "gk_03 Dec 2026_1",
       "cat": "🏛️ National & Polity",
       "date": "03 Dec 2026",
+      "qEn": "[03 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Four tigers, including two cubs, were found dead in the Umred Pauni Karhandla Wildlife Sanctuary in east Maharashtra over two days...\"?",
+      "qHi": "[03 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Four tigers, including two cubs, were found dead in the Umred Pauni Karhandla Wildlife Sanctuary in east Maharashtra over two days...\"?",
+      "qMr": "[03 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Four tigers, including two cubs, were found dead in the Umred Pauni Karhandla Wildlife Sanctuary in east Maharashtra over two days...\"?",
+      "optsEn": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel",
+        "Four tigers, including two cubs, found dead in Maharashtra’s wildlife sanctuary"
+      ],
+      "optsHi": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel",
+        "Four tigers, including two cubs, found dead in Maharashtra’s wildlife sanctuary"
+      ],
+      "optsMr": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel",
+        "Four tigers, including two cubs, found dead in Maharashtra’s wildlife sanctuary"
+      ],
+      "ans": 3,
+      "explanation": "<strong>1. Core Context & Background:</strong> Four tigers, including two cubs, were found dead in the Umred Pauni Karhandla Wildlife Sanctuary in east Maharashtra over two days, with the Forest Department investigating whether poisoning or a territorial fight led to the separate incidents.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> A tiger, a tigress and two cubs were found dead in the Ranai beat area on Tuesday and Wednesday, respectively. Authorities are examining whether the cubs belonged to the dead tigress and whether they died from the same cause.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The cause will be known only after the postmortem and necessary test reports,\" an official said."
+    },
+    {
+      "id": "gk_03 Dec 2026_2",
+      "cat": "🏛️ National & Polity",
+      "date": "03 Dec 2026",
+      "qEn": "[03 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"The Special Task Force (STF) of Odisha Police has arrested an air-conditioner mechanic from Bihar for alleged links with the terro...\"?",
+      "qHi": "[03 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"The Special Task Force (STF) of Odisha Police has arrested an air-conditioner mechanic from Bihar for alleged links with the terro...\"?",
+      "qMr": "[03 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"The Special Task Force (STF) of Odisha Police has arrested an air-conditioner mechanic from Bihar for alleged links with the terro...\"?",
+      "optsEn": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel",
+        "Odisha Police arrest Bihar man over alleged Al-Qaeda links"
+      ],
+      "optsHi": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel",
+        "Odisha Police arrest Bihar man over alleged Al-Qaeda links"
+      ],
+      "optsMr": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel",
+        "Odisha Police arrest Bihar man over alleged Al-Qaeda links"
+      ],
+      "ans": 3,
+      "explanation": "<strong>1. Core Context & Background:</strong> The Special Task Force (STF) of Odisha Police has arrested an air-conditioner mechanic from Bihar for alleged links with the terror outfit Al-Qaeda.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> He was suspected to be plotting terrorist activities in Odisha. The mechanic identified as Habibur Rahman, a native of Darbhanga district in Bihar, was picked up from Khandagiri area of Bhubaneswar on Tuesday (December 1, 2026).<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Lal, similar modules were tracked in Bihar and Uttar Pradesh where terrorist groups had recruited a skilled labourer."
+    },
+    {
+      "id": "gk_03 Dec 2026_3",
+      "cat": "🏛️ National & Polity",
+      "date": "03 Dec 2026",
       "qEn": "[03 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"The West Bengal government will create more than five lakh government jobs in five years, said the Chief Minister Suvendu Adhikari...\"?",
       "qHi": "[03 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"The West Bengal government will create more than five lakh government jobs in five years, said the Chief Minister Suvendu Adhikari...\"?",
       "qMr": "[03 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"The West Bengal government will create more than five lakh government jobs in five years, said the Chief Minister Suvendu Adhikari...\"?",
       "optsEn": [
-        "Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Ad...",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
+        "Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Ad...",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsHi": [
-        "Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Ad...",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
+        "Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Ad...",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsMr": [
-        "Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Ad...",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
+        "Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Ad...",
         "Inter-State Council Constitutional Review Panel"
       ],
-      "ans": 0,
+      "ans": 2,
       "explanation": "<strong>1. Core Context & Background:</strong> The West Bengal government will create more than five lakh government jobs in five years, said the Chief Minister Suvendu Adhikari on Wednesday (December 2, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> He also asserted that the they are looking to expand several alternative job avenues to bring migrant workers back to the State. “We will run at a bullet train’s speed in a few years.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Notably, the BJP had promised one crore jobs and self-employment opportunities in five years, and also ₹3,000 monthly financial assistance to every unemployed youth in its manifesto ahead of the State Assembly Election earlier this year."
     },
     {
-      "id": "gk_03 Dec 2026_2",
+      "id": "gk_03 Dec 2026_4",
       "cat": "🏛️ National & Polity",
       "date": "03 Dec 2026",
       "qEn": "[03 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Aam Aadmi Party (AAP) on Wednesday (December 2, 2026) said it would approach the Lok Sabha Speaker with a formal petition seeking ...\"?",
@@ -3862,55 +3970,55 @@
       "qMr": "[03 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Aam Aadmi Party (AAP) on Wednesday (December 2, 2026) said it would approach the Lok Sabha Speaker with a formal petition seeking ...\"?",
       "optsEn": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Delimitation Bills: AAP seeks its Punjab MP Malvinder Kang’s removal from Lok Sabh...",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Delimitation Bills: AAP seeks its Punjab MP Malvinder Kang’s removal from Lok Sabh..."
       ],
       "optsHi": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Delimitation Bills: AAP seeks its Punjab MP Malvinder Kang’s removal from Lok Sabh...",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Delimitation Bills: AAP seeks its Punjab MP Malvinder Kang’s removal from Lok Sabh..."
       ],
       "optsMr": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Delimitation Bills: AAP seeks its Punjab MP Malvinder Kang’s removal from Lok Sabh...",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Delimitation Bills: AAP seeks its Punjab MP Malvinder Kang’s removal from Lok Sabh..."
       ],
-      "ans": 1,
+      "ans": 3,
       "explanation": "<strong>1. Core Context & Background:</strong> Aam Aadmi Party (AAP) on Wednesday (December 2, 2026) said it would approach the Lok Sabha Speaker with a formal petition seeking its Punjab MP Malvinder Singh Kang’s disqualification under the anti-defection law for violating the party’s parliamentary directions, as he defied the party whip and voted in favour of the delimitation Bills.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Kang’s move a betrayal of Punjab’s interests and the people’s mandate, senior AAP leader and Cabinet Minister Harpal Singh Cheema said the AAP would approach the Lok Sabha Speaker with a formal petition seeking Mr. Kang’s disqualification under the anti-defection law for violating the party’s parliamentary directions.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> India / parliament / Parliament proceedings / Delimitation / politics / government"
     },
     {
-      "id": "gk_03 Dec 2026_3",
+      "id": "gk_03 Dec 2026_5",
       "cat": "🏛️ National & Polity",
       "date": "03 Dec 2026",
       "qEn": "[03 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Jubilant scenes unfolded outside the BJP offices in Kolkata on Wednesday (December 2, 2026) as women leaders of the party came tog...\"?",
       "qHi": "[03 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Jubilant scenes unfolded outside the BJP offices in Kolkata on Wednesday (December 2, 2026) as women leaders of the party came tog...\"?",
       "qMr": "[03 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Jubilant scenes unfolded outside the BJP offices in Kolkata on Wednesday (December 2, 2026) as women leaders of the party came tog...\"?",
       "optsEn": [
-        "Delimitation Bills: Women BJP leaders celebrate in Kolkata",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
+        "Delimitation Bills: Women BJP leaders celebrate in Kolkata",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsHi": [
-        "Delimitation Bills: Women BJP leaders celebrate in Kolkata",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
+        "Delimitation Bills: Women BJP leaders celebrate in Kolkata",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsMr": [
-        "Delimitation Bills: Women BJP leaders celebrate in Kolkata",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
+        "Delimitation Bills: Women BJP leaders celebrate in Kolkata",
         "Inter-State Council Constitutional Review Panel"
       ],
-      "ans": 0,
+      "ans": 2,
       "explanation": "<strong>1. Core Context & Background:</strong> Jubilant scenes unfolded outside the BJP offices in Kolkata on Wednesday (December 2, 2026) as women leaders of the party came together to celebrate the passage of the delimitation Bills, paving the way for operationalising 33% women’s reservation in the Lok Sabha and State Assemblies.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Many women leaders of the BJP raised slogans, danced and celebrated with colours outside their Salt Lake office after the BJP-led National Democratic Alliance (NDA) crossed the required two-thirds mark needed to clear the Bill. “Thank you Modiji,” the women BJP workers and leaders were heard saing.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The Bill expands the Lok Sabha from 543 to 850 seats, also paving the way for nationwide redrawing of constituencies."
     },
     {
-      "id": "gk_03 Dec 2026_4",
+      "id": "gk_03 Dec 2026_6",
       "cat": "🏛️ National & Polity",
       "date": "03 Dec 2026",
       "qEn": "[03 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Civic rights groups and political leaders across party lines in Kolkata demanded that the voters wrongfully deleted in the SIR exe...\"?",
@@ -3918,80 +4026,24 @@
       "qMr": "[03 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Civic rights groups and political leaders across party lines in Kolkata demanded that the voters wrongfully deleted in the SIR exe...\"?",
       "optsEn": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Bengal SIR: Activists, leaders demand wrongfully deleted voters be restored to ele...",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsHi": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Bengal SIR: Activists, leaders demand wrongfully deleted voters be restored to ele...",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsMr": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Bengal SIR: Activists, leaders demand wrongfully deleted voters be restored to ele...",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "ans": 1,
-      "explanation": "<strong>1. Core Context & Background:</strong> Civic rights groups and political leaders across party lines in Kolkata demanded that the voters wrongfully deleted in the SIR exercise be restored back into the West Bengal electoral rolls.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Activists said that people from across party lines and different ideologies have come together under one platform to “save the democracy” of the nation. “If the elected MPs are stopped from voting (referencing delimitation vote in Lok Sabha), imagine what happens to the vote of the common people of the country,” activist Yogendra Yadav said from the mass convention stage on Tuesday (December 1, 2026).<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Meanwhile, multiple tribunal judges have resigned citing various personal issues, slowing down the process even further."
-    },
-    {
-      "id": "gk_03 Dec 2026_5",
-      "cat": "🏛️ National & Polity",
-      "date": "03 Dec 2026",
-      "qEn": "[03 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"All-India Kisan Sabha national vice-president Inderjit Singh told The Hindu that an agreement had been reached between the farmers...\"?",
-      "qHi": "[03 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"All-India Kisan Sabha national vice-president Inderjit Singh told The Hindu that an agreement had been reached between the farmers...\"?",
-      "qMr": "[03 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"All-India Kisan Sabha national vice-president Inderjit Singh told The Hindu that an agreement had been reached between the farmers...\"?",
-      "optsEn": [
-        "Farmers set up protest camp outside Haryana CM’s office, seek higher sugarcane price",
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsHi": [
-        "Farmers set up protest camp outside Haryana CM’s office, seek higher sugarcane price",
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsMr": [
-        "Farmers set up protest camp outside Haryana CM’s office, seek higher sugarcane price",
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "ans": 0,
-      "explanation": "<strong>Detailed Analysis:</strong> All-India Kisan Sabha national vice-president Inderjit Singh told The Hindu that an agreement had been reached between the farmers and the district administration to arrange a meeting with Chief Minister Nayab Saini on December 7, after his return from a visit abroad"
-    },
-    {
-      "id": "gk_03 Dec 2026_6",
-      "cat": "🏛️ National & Polity",
-      "date": "03 Dec 2026",
-      "qEn": "[03 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Anant Singh, the expelled bahubali (strongman) MLA of the Janata Dal-United (JD-U), an ally of the ruling National Democratic Alli...\"?",
-      "qHi": "[03 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Anant Singh, the expelled bahubali (strongman) MLA of the Janata Dal-United (JD-U), an ally of the ruling National Democratic Alli...\"?",
-      "qMr": "[03 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Anant Singh, the expelled bahubali (strongman) MLA of the Janata Dal-United (JD-U), an ally of the ruling National Democratic Alli...\"?",
-      "optsEn": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel",
-        "It’s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills"
+        "Bengal SIR: Activists, leaders demand wrongfully deleted voters be restored to ele..."
       ],
       "optsHi": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel",
-        "It’s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills"
+        "Bengal SIR: Activists, leaders demand wrongfully deleted voters be restored to ele..."
       ],
       "optsMr": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel",
-        "It’s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills"
+        "Bengal SIR: Activists, leaders demand wrongfully deleted voters be restored to ele..."
       ],
       "ans": 3,
-      "explanation": "<strong>1. Core Context & Background:</strong> Anant Singh, the expelled bahubali (strongman) MLA of the Janata Dal-United (JD-U), an ally of the ruling National Democratic Alliance (NDA), on Wednesday (December 2, 2026) reached the Bihar Assembly to participate in the ongoing five-day winter session.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Describing Prime Minister Narendra Modi as a “fit man”, Mr. Singh appreciated the passage of the Delimitation Bills in the Lok Sabha on Tuesday (December 1, 2026).<br><br><strong>3. Way Forward & Exam Conclusion:</strong> But Nitish ji will remain my leader.”"
+      "explanation": "<strong>1. Core Context & Background:</strong> Civic rights groups and political leaders across party lines in Kolkata demanded that the voters wrongfully deleted in the SIR exercise be restored back into the West Bengal electoral rolls.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Activists said that people from across party lines and different ideologies have come together under one platform to “save the democracy” of the nation. “If the elected MPs are stopped from voting (referencing delimitation vote in Lok Sabha), imagine what happens to the vote of the common people of the country,” activist Yogendra Yadav said from the mass convention stage on Tuesday (December 1, 2026).<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Meanwhile, multiple tribunal judges have resigned citing various personal issues, slowing down the process even further."
     },
     {
       "id": "gk_03 Dec 2026_7",
