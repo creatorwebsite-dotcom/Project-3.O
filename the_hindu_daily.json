@@ -1,12 +1,12 @@
 {
-  "updatedAt": "04 Dec 2026, 07:26 AM IST",
+  "updatedAt": "04 Dec 2026, 08:36 AM IST",
   "currentDateIso": "2026-12-04",
   "currentDateDisplay": "04 Dec 2026",
   "availableDates": [
     {
       "dateIso": "2026-12-04",
       "dateDisplay": "04 Dec 2026",
-      "updatedAt": "04 Dec 2026, 07:26 AM IST",
+      "updatedAt": "04 Dec 2026, 08:36 AM IST",
       "articleCount": 30
     },
     {
@@ -23,9 +23,38 @@
     }
   ],
   "hookLine1": "The Hindu Printed Broadsheet & Editorial Digest (04 Dec 2026)",
-  "hookLine2": "100% In-App Full Newspaper Pages & Deep Editorial Analysis • Updated: 04 Dec 2026, 07:26 AM IST",
+  "hookLine2": "100% In-App Full Newspaper Pages & Deep Editorial Analysis • Updated: 04 Dec 2026, 08:36 AM IST",
   "totalArticles": 30,
   "articles": [
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "When human eggs become big business",
+      "link": "https://www.thehindu.com/news/national/telangana/when-human-eggs-become-big-business/article71774626.ece",
+      "pubDate": "Fri, 04 Dec 2026 07:27:34 +0530",
+      "dateIso": "2026-12-04",
+      "dateDisplay": "04 Dec 2026",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/hv1wp7/article71774627.ece/alternates/LANDSCAPE_1200/_DSC1954.JPG",
+      "fullParagraphs": [
+        "In the bylanes of Prakash Nagar Extension in Begumpet, about 500 metres from Hyderabad’s old airport road, stands a three-storey building with a white-and-grey facade. Arched balconies and window openings break up its exterior, while patches of paint have peeled away in places. Behind the entrance are four cramped flats on each of its three floors. There was little to distinguish the building from others in the neighbourhood until health officials and Malkajgiri police raided it on the afternoon of October 30.",
+        "What they found there — women from different States accommodated in the building and their reasons for being in Hyderabad — opened up an investigation into an alleged oocyte donation racket involving recruiters and fertility establishments.",
+        "Families continue to live in the building, but say they know little about the people occupying the flats or the purpose of their visits. “A lot of bachelors and women move in and out of these rooms. It is difficult to keep track of who stays here and why,” says a resident, who lives with his wife and children on the first floor.",
+        "The women, too, gave differing accounts. Some said they had come to Hyderabad looking for work while others maintained that they were in the city for legitimate reproductive procedures.",
+        "Police are examining the role of recruiters and fertility centre employees, alleging that they brought women to Hyderabad by offering them money for each oocyte donation cycle. Health officials, meanwhile, have questioned the absence of authorised medical supervision at the premises and are examining donor records and procurement practices at fertility clinics and ART (assisted reproductive technology) banks."
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> In the bylanes of Prakash Nagar Extension in Begumpet, about 500 metres from Hyderabad’s old airport road, stands a three-storey building with a white-and-grey facade.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Arched balconies and window openings break up its exterior, while patches of paint have peeled away in places. Behind the entrance are four cramped flats on each of its three floors.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Health officials, meanwhile, have questioned the absence of authorised medical supervision at the premises and are examining donor records and procurement practices at fertility clinics and ART (assisted reproductive technology) banks.",
+      "vocabList": [
+        "Extension",
+        "Begumpet",
+        "Hyderabad",
+        "Building",
+        "Balconies",
+        "Openings"
+      ],
+      "summary": "In the bylanes of Prakash Nagar Extension in Begumpet, about 500 metres from Hyderabad’s old airport road, stands a three-storey building with a white-and-grey facade. Arched balconies and window openings break up its exterior, while patches of paint have peeled away in places. Behind the entrance are four cramped flats on each of its three floors. There was little to distinguish the building from others in the neighbourhood until health officials and Malkajgiri police raided it on the afternoon of October 30.",
+      "keyPoints": "• In the bylanes of Prakash Nagar Extension in Begumpet, about 500 metres from Hyderabad’s old airport road, stands a three-storey building with a white-and-grey facade. Arched balconies and window openings break up its exterior, while patches of paint have peeled away in places. Behind the entrance are four cramped flats on each of its three floors. There was little to distinguish the building from others in the neighbourhood until health officials and Malkajgiri police raided it on the afternoon of October 30.<br>• What they found there — women from different States accommodated in the building and their reasons for being in Hyderabad — opened up an investigation into an alleged oocyte donation racket involving recruiters and fertility establishments.<br>• Families continue to live in the building, but say they know little about the people occupying the flats or the purpose of their visits. “A lot of bachelors and women move in and out of these rooms. It is difficult to keep track of who stays here and why,” says a resident, who lives with his wife and children on the first floor."
+    },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
@@ -192,35 +221,6 @@
       ],
       "summary": "The Rajya Sabha passed the Delimitation Bill on Thursday (December 3, 2026), with 177 of the 242 members supporting it, paving the way for redrawing Lok Sabha and Assembly constituency boundaries and implementing a 33% reservation for women in the Lok Sabha and State and Union Territory Assemblies. While 65 MPs voted against the bill, no abstentions were recorded in the Upper House of the Parliament.",
       "keyPoints": "• The Rajya Sabha passed the Delimitation Bill on Thursday (December 3, 2026), with 177 of the 242 members supporting it, paving the way for redrawing Lok Sabha and Assembly constituency boundaries and implementing a 33% reservation for women in the Lok Sabha and State and Union Territory Assemblies. While 65 MPs voted against the bill, no abstentions were recorded in the Upper House of the Parliament.<br>• During the debate on the bill, Union Minister Kiren Rijiju took a swipe at independent member Kapil Sibal by referring to him as a ‘fake man’ as the latter expressed a desire to take up the matter before the court. Soon, a heated exchange erupted between senior Congress and BJP MPs, with Congress president Mallikarjun Kharge demanding an apology from Mr. Rijiju.<br>• During the ensuing debate, senior Congress leader P. Chidambaram said the bill was not a “women’s reservation bill”. In response, Home Minister Amit Shah said, “Congress cannot judge us if we are fair; that is the public’s duty. We don’t need Congress to trust us”."
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Adoption, merger or privatisation?: Karnataka’s plans for government schools spark questions",
-      "link": "https://www.thehindu.com/news/national/karnataka/adoption-merger-or-privatisation-karnatakas-plans-for-government-schools-sparks-questions/article71768753.ece",
-      "pubDate": "Fri, 04 Dec 2026 06:58:00 +0530",
-      "dateIso": "2026-12-04",
-      "dateDisplay": "04 Dec 2026",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/rqcqrn/article71773748.ece/alternates/LANDSCAPE_1200/DSC_9714A.JPG",
-      "fullParagraphs": [
-        "“If schools are adopted, does that mean the children studying in them are being adopted too?” A bunch of children asking this question in a social media post has gone viral in Karnataka. “If these schools are taken away from us, where will we go? If government schools shut down, who will provide us with uniforms, midday meals, shoes, and socks? Children of the wealthy go to private schools. If government schools are taken away, where will the children of the poor go?” they ask.",
-        "The students were participating in an indefinite protest organised by the Government School Development Forum, Karnataka, at Freedom Park in Bengaluru. The protest, which began on November 26, 2026, is against the Karnataka government’s School Adoption/Mentor Scheme.",
-        "Around 12 organisations, including School Development and Monitoring Committees (SDMCs), have joined the protest, demanding the withdrawal of the scheme and implementation of the Right to Education (RTE) Act, 2009. Separately, several student organisations have been protesting for months against the proposed merger of several government schools with Karnataka Public Schools (KPSs).",
-        "The Karnataka government’s twin initiatives — encouraging private participation in government schools and consolidating existing schools under the KPS model — have triggered opposition from educationists, teachers, and student groups.",
-        "This is not the first time that the Karnataka government has brought in a government school adoption programme."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> “If schools are adopted, does that mean the children studying in them are being adopted too?” A bunch of children asking this question in a social media post has gone viral in Karnataka.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> “If these schools are taken away from us, where will we go? If government schools shut down, who will provide us with uniforms, midday meals, shoes, and socks?<br><br><strong>3. Way Forward & Exam Conclusion:</strong> This is not the first time that the Karnataka government has brought in a government school adoption programme.",
-      "vocabList": [
-        "Children",
-        "Studying",
-        "Question",
-        "Karnataka",
-        "Uniforms",
-        "Students"
-      ],
-      "summary": "“If schools are adopted, does that mean the children studying in them are being adopted too?” A bunch of children asking this question in a social media post has gone viral in Karnataka. “If these schools are taken away from us, where will we go? If government schools shut down, who will provide us with uniforms, midday meals, shoes, and socks? Children of the wealthy go to private schools. If government schools are taken away, where will the children of the poor go?” they ask.",
-      "keyPoints": "• “If schools are adopted, does that mean the children studying in them are being adopted too?” A bunch of children asking this question in a social media post has gone viral in Karnataka. “If these schools are taken away from us, where will we go? If government schools shut down, who will provide us with uniforms, midday meals, shoes, and socks? Children of the wealthy go to private schools. If government schools are taken away, where will the children of the poor go?” they ask.<br>• The students were participating in an indefinite protest organised by the Government School Development Forum, Karnataka, at Freedom Park in Bengaluru. The protest, which began on November 26, 2026, is against the Karnataka government’s School Adoption/Mentor Scheme.<br>• Around 12 organisations, including School Development and Monitoring Committees (SDMCs), have joined the protest, demanding the withdrawal of the scheme and implementation of the Right to Education (RTE) Act, 2009. Separately, several student organisations have been protesting for months against the proposed merger of several government schools with Karnataka Public Schools (KPSs)."
     },
     {
       "category": "economy",
@@ -421,6 +421,150 @@
     {
       "category": "ir",
       "categoryLabel": "🌐 International Relations",
+      "title": "Edmundo Gonzalez, widely recognised as Venezuela’s presidential election winner, returns from exile",
+      "link": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
+      "pubDate": "Fri, 04 Dec 2026 08:28:02 +0530",
+      "dateIso": "2026-12-04",
+      "dateDisplay": "04 Dec 2026",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/4djich/article71775713.ece/alternates/LANDSCAPE_1200/Venezuela_Opposition_Gonzalez__9432.jpg",
+      "fullParagraphs": [
+        "Edmundo Gonzalez, the retired Ambassador widely recognised as the winner of Venezuela's last presidential election, returned from exile on Thursday (December 3, 2026), more than two years after he left the troubled country to avoid arrest during a brutal government repression campaign.",
+        "Mr. Gonzalez arrived at an airport outside Venezuela's capital, Caracas, on a flight from Spain, where he went into exile in September 2024. He was greeted by one of his daughters and Opposition powerhouse María Corina Machado along with a throng of exuberant supporters.",
+        "“I am the custodian of a mandate that belongs to the Venezuelan people,” he said in a video posted on social media before departing on Thursday (December 3, 2026). “Under the present circumstances, that responsibility means contributing to Venezuela's progress toward a democracy that is both consolidated and enduring.”",
+        "Mr. Gonzalez, who had never run for office, faced off against then-President Nicolas Maduro after ruling-party loyalists banned Machado from appearing on the July 2024 presidential ballot.",
+        "The Opposition gathered and published online ample credible evidence showing that Mr. Gonzalez defeated Maduro by a landslide, but electoral authorities declared the incumbent victorious.",
+        "Countries around the world, including the United States, recognised Mr. Gonzalez as the actual winner. Venezuelan authorities, however, issued a warrant for his arrest over the publishing of the results.",
+        "Months later, the government announced a $100,000 reward for information on his whereabouts, plastering a wanted-like bulletin with Mr. Gonzalez's photo across airports, government offices and other public buildings.",
+        "Mr. Maduro was sworn in to a third six-year term in January 2025. A year later, U.S. forces captured Mr. Maduro at his home in Venezuela's capital, Caracas, and spirited him to New York to face drug-related charges.",
+        "But the administration of U.S. President Donald Trump stunned Venezuelans with the decision to sideline Ms. Machado and work with Delcy Rodriguez, Mr. Maduro's ally and Venezuela's acting President .",
+        "Ms. Rodriguez hasn't commented on Mr. Gonzalez's return, but she announced on Tuesday (December 1., 2026) that she intended to issues pardons later this month, without referring to anyone in particular.",
+        "The government's repression against Mr. Gonzalez extended to his family. Security forces detained his son-in-law, Rafael Tudares, days before Maduro was sworn in. He was held incommunicado for more than a year and sentenced to 30 years in prison in a sham trial. He was released in the days after Maduro was captured.",
+        "“He is returning to our homeland following a cruel and ruthless persecution directed at him and his family,” Machado, who also went into exile, posted on X on Thursday. She added that he and his family “have faced the historic moment we are currently living through with courage and a strong sense of responsibility.”"
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> Edmundo Gonzalez, the retired Ambassador widely recognised as the winner of Venezuela's last presidential election, returned from exile on Thursday (December 3, 2026), more than two years after he left the troubled country to avoid arrest during a brutal government repression campaign.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Gonzalez arrived at an airport outside Venezuela's capital, Caracas, on a flight from Spain, where he went into exile in September 2024. He was greeted by one of his daughters and Opposition powerhouse María Corina Machado along with a throng of exuberant supporters.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> She added that he and his family “have faced the historic moment we are currently living through with courage and a strong sense of responsibility.”",
+      "vocabList": [
+        "Gonzalez",
+        "Ambassador",
+        "Recognised",
+        "Venezuela",
+        "Presidential",
+        "Election"
+      ],
+      "summary": "Edmundo Gonzalez, the retired Ambassador widely recognised as the winner of Venezuela's last presidential election, returned from exile on Thursday (December 3, 2026), more than two years after he left the troubled country to avoid arrest during a brutal government repression campaign.",
+      "keyPoints": "• Edmundo Gonzalez, the retired Ambassador widely recognised as the winner of Venezuela's last presidential election, returned from exile on Thursday (December 3, 2026), more than two years after he left the troubled country to avoid arrest during a brutal government repression campaign.<br>• Mr. Gonzalez arrived at an airport outside Venezuela's capital, Caracas, on a flight from Spain, where he went into exile in September 2024. He was greeted by one of his daughters and Opposition powerhouse María Corina Machado along with a throng of exuberant supporters.<br>• “I am the custodian of a mandate that belongs to the Venezuelan people,” he said in a video posted on social media before departing on Thursday (December 3, 2026). “Under the present circumstances, that responsibility means contributing to Venezuela's progress toward a democracy that is both consolidated and enduring.”"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
+      "title": "Clock ticking, U.S. senators see path to deal to avoid government shutdown",
+      "link": "https://www.thehindu.com/news/international/clock-ticking-us-senators-see-path-to-deal-to-avoid-government-shutdown/article71775695.ece",
+      "pubDate": "Fri, 04 Dec 2026 08:06:02 +0530",
+      "dateIso": "2026-12-04",
+      "dateDisplay": "04 Dec 2026",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/5qkbyn/article71775699.ece/alternates/LANDSCAPE_1200/Congress_82884.jpg",
+      "fullParagraphs": [
+        "Republicans and Democrats in the U.S. Senate expressed optimism on Thursday (December 3, 2026) ‌about the possibility of reaching a funding deal to avert a partial government shutdown next ​week, even if the agreement includes language to restrict President Donald Trump’s war ⁠on Iran.",
+        "Funding for federal agencies is due to expire on December 11, raising the prospect of shuttering the government including the Federal Aviation Administration, ahead of the year-end U.S. holidays. Congressional gridlock over Mr. Trump’s policies, including his mass deportation ‌campaign has already caused three shutdowns since he reentered the White House last year.",
+        "From 2025: Shutdown showdown: On the U.S. federal government shutdown",
+        "Early this week, members of each party were still accusing the other of failing to ‌engage in serious funding negotiations. Republicans sought to paint Democrats as willing to shut the government ‌over ⁠funding for Mr. Trump’s Iran war, while Democrats accused Republicans of wanting to rubber-stamp ⁠Trump’s priorities. But by Thursday, the prospects brightened for a deal that could not only fund the government but also address longstanding policy needs in the agriculture and defense sectors.",
+        "“I’m optimistic,” Senator Chris Coons, a ​Delaware Democrat who sits on the Senate ‌Appropriations Committee, told reporters after a closed-door party conference meeting to chart Democratic strategy for the remainder of the year. “There’s unanimity in my caucus that we don’t need to shut the government down - that is just not a good idea.”",
+        "Republicans also showed signs of optimism. Senate Majority Leader John ‌Thune teed up a procedural vote for early next week on a House bill that ​would serve as the legislative vehicle for a bipartisan agreement, and told reporters that the legislative text of a deal would need to emerge before Monday ⁠in order to meet next week’s deadline.",
+        "“We’re proceeding in a way that we think could get an outcome that would not only keep the government open but accomplish a number of other things that we ‌need to get done,” Thune, a South Dakota Republican, told reporters. “There are some elements that could come together here.”",
+        "Thune and other Republicans have also expressed new openness to demands from Democrats to restrict Trump’s conflict with Iran, which the United States and Israel began earlier this year. The war is widely blamed for soaring prices for fuel and other goods that helped Democrats deliver a humiliating blow to Republicans in last month’s midterm elections by capturing majorities in both the Senate and House ‌of Representatives.",
+        "“We would like to have a vote on ending offensive operations. That’s one of the options that’s being ​actively discussed,” Coons said.",
+        "He said Democrats are also looking at the possibility of restricting funding for munitions to defensive weapons such as interceptors and counter-drone systems.",
+        "Republicans say their aim ⁠is to agree on a funding package that strengthens the US military. But they also say that ⁠war restrictions could be acceptable if a government shutdown is the alternative. Some also predict that restrictive language would still give Trump room to maneuver in the Middle East.",
+        "“I think ‌it’s Republicans reading the room and measuring that versus a government shutdown. It’s worth keeping the government open. I certainly feel that way. I don’t know that the president doesn’t feel that ​way to be honest,” said Senator Kevin Cramer, a North Dakota Republican. “Presidents have a lot of loopholes.”"
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> Republicans and Democrats in the U.S.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Senate expressed optimism on Thursday (December 3, 2026) ‌about the possibility of reaching a funding deal to avert a partial government shutdown next ​week, even if the agreement includes language to restrict President Donald Trump’s war ⁠on Iran. Funding for federal agencies is due to expire on December 11, raising the prospect of shuttering the government including the Federal Aviation Administration, ahead of the year-end U.S.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> “Presidents have a lot of loopholes.”",
+      "vocabList": [
+        "Republicans",
+        "Democrats",
+        "Expressed",
+        "Optimism",
+        "Thursday",
+        "December"
+      ],
+      "summary": "Republicans and Democrats in the U.S. Senate expressed optimism on Thursday (December 3, 2026) ‌about the possibility of reaching a funding deal to avert a partial government shutdown next ​week, even if the agreement includes language to restrict President Donald Trump’s war ⁠on Iran.",
+      "keyPoints": "• Republicans and Democrats in the U.S. Senate expressed optimism on Thursday (December 3, 2026) ‌about the possibility of reaching a funding deal to avert a partial government shutdown next ​week, even if the agreement includes language to restrict President Donald Trump’s war ⁠on Iran.<br>• Funding for federal agencies is due to expire on December 11, raising the prospect of shuttering the government including the Federal Aviation Administration, ahead of the year-end U.S. holidays. Congressional gridlock over Mr. Trump’s policies, including his mass deportation ‌campaign has already caused three shutdowns since he reentered the White House last year.<br>• From 2025: Shutdown showdown: On the U.S. federal government shutdown"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
+      "title": "Strongest El Nino ever recorded set to peak December-January: UN",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
+      "pubDate": "Fri, 04 Dec 2026 07:48:06 +0530",
+      "dateIso": "2026-12-04",
+      "dateDisplay": "04 Dec 2026",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/wlufej/article71772236.ece/alternates/LANDSCAPE_1200/2026-12-01T143524Z_2086441773_RC22ZOAJKVKT_RTRMADP_3_REUTERS-NEXT.JPG",
+      "fullParagraphs": [
+        "The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).",
+        "The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens.",
+        "The WMO weather and climate agency said there was a near-100% likelihood of El Nino conditions persisting through March, 90% through April and 80% through May.",
+        "“The strongest El Nino on record is turning an already overheated world into a planetary pressure cooker,” UN chief Antonio Guterres said in a statement.",
+        "“Its impacts will be felt long after it peaks, bringing more extreme heat and shifts in rainfall.",
+        "“We must stop fuelling the climate crisis with fossil fuels and start matching the warnings of science with the action and investment needed to protect lives.”",
+        "El Nino brings higher temperatures to much of the planet, with its impact compounding the effects of man-made climate change.",
+        "While El Nino typically peaks between November and February, the resulting spike in temperatures typically comes later.",
+        "The last El Nino contributed to making 2023 the second-hottest year on record and 2024 the all-time high.",
+        "This year is on track to be one of the hottest on record, with El Nino set to turn up the heat even more in 2027.",
+        "Global temperatures exceeded pre-industrial levels by more than 2C in November for the first time on record, according to data from Europe’s Copernicus climate monitoring programme analysed by AFP.",
+        "“The 2026/2027 El Nino has broken away from the rest of the pack. It is the strongest El Nino since the start of modern datasets in 1950,” WMO chief Celeste Saulo said."
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens. The WMO weather and climate agency said there was a near-100% likelihood of El Nino conditions persisting through March, 90% through April and 80% through May.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> It is the strongest El Nino since the start of modern datasets in 1950,” WMO chief Celeste Saulo said.",
+      "vocabList": [
+        "Strongest",
+        "Recorded",
+        "December",
+        "Thursday",
+        "Naturally",
+        "Occurring"
+      ],
+      "summary": "The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).",
+      "keyPoints": "• The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).<br>• The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens.<br>• The WMO weather and climate agency said there was a near-100% likelihood of El Nino conditions persisting through March, 90% through April and 80% through May."
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
+      "title": "Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan burial in Oman",
+      "link": "https://www.thehindu.com/news/international/attack-on-vessel-near-hormuz-strait-deceased-sailor-hailed-from-gujarat-kin-plan-burial-in-oman/article71665279.ece",
+      "pubDate": "Fri, 04 Dec 2026 07:05:22 +0530",
+      "dateIso": "2026-12-04",
+      "dateDisplay": "04 Dec 2026",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/wyd6zk/article71665329.ece/alternates/LANDSCAPE_1200/2026-11-03T153056Z_1152644980_RC23GOANNFNH_RTRMADP_3_IRAN-CRISIS-GULF-OIL.JPG",
+      "fullParagraphs": [
+        "A 25-year-old sailor who died after a suspected drone attack on an Indian-flagged cargo vessel off the Oman coast near the Strait of Hormuz hailed from Gujarat’s Devbhumi Dwarka district, a relative of the vessel owner said on Wednesday (November 4, 2026).",
+        "Nahim Ajij Gandhar was among the 14 crew members on board the vessel, which was registered at Bedi port in Gujarat’s Jamnagar district. He said all the crew members were residents of Salaya.",
+        "The sailor’s family has decided to conduct Gandhar’s burial in Oman, citing delays in completing formalities, he said.",
+        "The projectile hit, which triggered strong condemnation from India, destroyed the mechanised sailing vessel (MSV) and the consignment of dates it was carrying, said Akbar Ahmed Sumbhaniya, whose younger brother Jusab owns the vessel.",
+        "No commercial vessels should be a battlefield: In a first, Indian seafarer addresses UNSC, flags security threats",
+        "An MSV is a hybrid watercraft that retains traditional sailing rigs and hull designs (such as wooden cargo dhows or kotias) while also being fitted with a mechanical propulsion engine (typically a diesel engine) and a propeller.",
+        "The vessel, Al Jusufi, was carrying nearly 900 metric tonnes of dates from Hamriyah port in the United Arab Emirates to Porbandar when it was struck on November 2 off the Oman coast near Limah, said Mr. Sumbhaniya.",
+        "“Gandhar was at the steering wheel inside the cabin when the attack took place. One side of his leg was completely fractured, and his left hand was also badly injured,” Mr. Sumbhaniya told PTI over the phone from Salaya.",
+        "Mr. Sumbhaniya said he received a call from the MSV’s captain at around 4.45 p.m. on November 2, informing him that the vessel had come under a drone attack and caught fire. “Within five minutes of the attack, the crew members boarded a lifeboat,” he said.",
+        "The vessel was sailing close to the Omani coastline, around 2 km from the shore and a few nautical miles after crossing the port of Limah, when the suspected drone attack took place, according to Mr. Sumbhaniya.",
+        "He said the attack destroyed the vessel, causing a loss of ₹2-3 crore, and the consignment of dates.",
+        "Mr. Sumbhaniya said the MSV operated from Salaya, where he and his brother live."
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> A 25-year-old sailor who died after a suspected drone attack on an Indian-flagged cargo vessel off the Oman coast near the Strait of Hormuz hailed from Gujarat’s Devbhumi Dwarka district, a relative of the vessel owner said on Wednesday (November 4, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Nahim Ajij Gandhar was among the 14 crew members on board the vessel, which was registered at Bedi port in Gujarat’s Jamnagar district. He said all the crew members were residents of Salaya.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Sumbhaniya said the MSV operated from Salaya, where he and his brother live.",
+      "vocabList": [
+        "Suspected",
+        "Devbhumi",
+        "District",
+        "Relative",
+        "Wednesday",
+        "November"
+      ],
+      "summary": "A 25-year-old sailor who died after a suspected drone attack on an Indian-flagged cargo vessel off the Oman coast near the Strait of Hormuz hailed from Gujarat’s Devbhumi Dwarka district, a relative of the vessel owner said on Wednesday (November 4, 2026).",
+      "keyPoints": "• A 25-year-old sailor who died after a suspected drone attack on an Indian-flagged cargo vessel off the Oman coast near the Strait of Hormuz hailed from Gujarat’s Devbhumi Dwarka district, a relative of the vessel owner said on Wednesday (November 4, 2026).<br>• Nahim Ajij Gandhar was among the 14 crew members on board the vessel, which was registered at Bedi port in Gujarat’s Jamnagar district. He said all the crew members were residents of Salaya.<br>• The sailor’s family has decided to conduct Gandhar’s burial in Oman, citing delays in completing formalities, he said."
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
       "title": "Should lower interest rates: Trump after Fed Chair Warsh spoke to him about strong U.S. economy",
       "link": "https://www.thehindu.com/news/international/should-lower-interest-rates-trump-after-fed-chairwarsh-spoke-to-him-about-strong-us-economy/article71774801.ece",
       "pubDate": "Fri, 04 Dec 2026 04:42:19 +0530",
@@ -487,142 +631,40 @@
       "keyPoints": "• Bangladesh on Thursday (December 3, 2026) urged India to begin formal negotiations on the sharing of Ganges waters ahead of the expiry of the 30-year treaty on December 12 amid strained bilateral ties.<br>• Signed in 1996, the treaty governs the sharing of the Ganges waters between India and Bangladesh at the Farakka Barrage in West Bengal during the lean season from January to May.<br>• \"We want to sit at the negotiating table. Our negotiating table is open, and we are inviting them to join us,\" Bangladesh's State Minister for Foreign Affairs Humayun Kobir told reporters."
     },
     {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Supersized El Niño to persist into 2027, prolonging extreme weather risk: WMO",
-      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/article71774650.ece",
-      "pubDate": "Fri, 04 Dec 2026 03:02:42 +0530",
+      "category": "scitech",
+      "categoryLabel": "🚀 Science, Tech & Environment",
+      "title": "Strongest El Nino ever recorded set to peak December-January: UN",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
+      "pubDate": "Fri, 04 Dec 2026 07:48:06 +0530",
       "dateIso": "2026-12-04",
       "dateDisplay": "04 Dec 2026",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/7bxf2i/article71774714.ece/alternates/LANDSCAPE_1200/2026-12-03T070037Z_1499048957_RC2YQOAFECFP_RTRMADP_3_GLOBAL-WEATHER-ELNINO-UN.JPG",
+      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/wlufej/article71772236.ece/alternates/LANDSCAPE_1200/2026-12-01T143524Z_2086441773_RC22ZOAJKVKT_RTRMADP_3_REUTERS-NEXT.JPG",
       "fullParagraphs": [
-        "The strongest El Niño event since modern records began in ​1950 is expected to persist well into next year, prolonging the risk of ⁠extreme heat, floods and droughts around the world, the World Meteorological Organisation (WMO) said on Thursday (December 3, 2026).",
-        "The UN weather agency said there was a near-100% chance that the supersized El Niño conditions would continue through March 2027, with the ‌probability remaining at 90% for February-April and 80% for March-May.",
-        "The naturally occurring weather phenomenon, linked to warming sea surface temperatures in the central and eastern Pacific Ocean which disrupt ‌rainfall and temperature patterns, is nearing its peak in December this year and January ‌2027, ⁠the WMO said.",
-        "However, its effects on global temperatures, rainfall patterns and marine ecosystems are expected ⁠to continue long after it begins to weaken — which WMO Secretary-General Celeste Saulo compared to a stone being dropped into a pond.",
-        "“The splash is over in a moment, but the ripples reach the shore much later. For El Niño, ​those ripples are drought in some regions ‌and floods in others, coupled with extreme heat in many parts of the world,” she said in a statement.",
-        "The agency said early action would be critical, warning that El Niño could push an additional 49 million people ‌into acute food insecurity by the end of 2027.",
-        "The phenomenon has already contributed to ​destructive floods and droughts that have damaged infrastructure, disrupted supply chains and strained economies in multiple regions, it said.",
-        "In South America, floods forced Peru and Ecuador ⁠to declare a state of emergency in hundreds of districts. Countries such as Fiji and Colombia have taken emergency measures and issued disaster declarations due to water shortages.",
-        "Water shortages were of particular concern, the ‌WMO’s chief of climate prediction services Wilfran Moufouma Okia said.",
-        "“If we take Fiji as an example, water shortages are already disrupting daily life. By the 20th of November, nearly 55,000 people were reported to be affected. Similar concerns have been reported in Papua New Guinea, Solomon Islands, Vanuatu, and Tonga,” he stated.",
-        "Sea surface temperatures in the central and eastern equatorial Pacific are forecast to average a record 3.6 degrees Celsius (6.5 degrees Fahrenheit) above normal between December and February next year. Subsurface waters ‌in parts of the equatorial Pacific are more than 8 C warmer than average.",
-        "Kamal Kishore, Special Representative of the ​UN Secretary-General for Disaster Risk Reduction, said that while there were encouraging signs that countries were better prepared than before for managing risks associated with El Niño, they needed ⁠to continue to react to its impact until the end of the year. “This is not a sprint; ⁠it’s a marathon,” he told reporters in Geneva."
+        "The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).",
+        "The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens.",
+        "The WMO weather and climate agency said there was a near-100% likelihood of El Nino conditions persisting through March, 90% through April and 80% through May.",
+        "“The strongest El Nino on record is turning an already overheated world into a planetary pressure cooker,” UN chief Antonio Guterres said in a statement.",
+        "“Its impacts will be felt long after it peaks, bringing more extreme heat and shifts in rainfall.",
+        "“We must stop fuelling the climate crisis with fossil fuels and start matching the warnings of science with the action and investment needed to protect lives.”",
+        "El Nino brings higher temperatures to much of the planet, with its impact compounding the effects of man-made climate change.",
+        "While El Nino typically peaks between November and February, the resulting spike in temperatures typically comes later.",
+        "The last El Nino contributed to making 2023 the second-hottest year on record and 2024 the all-time high.",
+        "This year is on track to be one of the hottest on record, with El Nino set to turn up the heat even more in 2027.",
+        "Global temperatures exceeded pre-industrial levels by more than 2C in November for the first time on record, according to data from Europe’s Copernicus climate monitoring programme analysed by AFP.",
+        "“The 2026/2027 El Nino has broken away from the rest of the pack. It is the strongest El Nino since the start of modern datasets in 1950,” WMO chief Celeste Saulo said."
       ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> The strongest El Niño event since modern records began in ​1950 is expected to persist well into next year, prolonging the risk of ⁠extreme heat, floods and droughts around the world, the World Meteorological Organisation (WMO) said on Thursday (December 3, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The UN weather agency said there was a near-100% chance that the supersized El Niño conditions would continue through March 2027, with the ‌probability remaining at 90% for February-April and 80% for March-May. The naturally occurring weather phenomenon, linked to warming sea surface temperatures in the central and eastern Pacific Ocean which disrupt ‌rainfall and temperature patterns, is nearing its peak in December this year and January ‌2027, ⁠the WMO said.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> “This is not a sprint; ⁠it’s a marathon,” he told reporters in Geneva.",
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens. The WMO weather and climate agency said there was a near-100% likelihood of El Nino conditions persisting through March, 90% through April and 80% through May.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> It is the strongest El Nino since the start of modern datasets in 1950,” WMO chief Celeste Saulo said.",
       "vocabList": [
         "Strongest",
-        "Expected",
-        "Prolonging",
-        "Droughts",
-        "Meteorological",
-        "Organisation"
-      ],
-      "summary": "The strongest El Niño event since modern records began in ​1950 is expected to persist well into next year, prolonging the risk of ⁠extreme heat, floods and droughts around the world, the World Meteorological Organisation (WMO) said on Thursday (December 3, 2026).",
-      "keyPoints": "• The strongest El Niño event since modern records began in ​1950 is expected to persist well into next year, prolonging the risk of ⁠extreme heat, floods and droughts around the world, the World Meteorological Organisation (WMO) said on Thursday (December 3, 2026).<br>• The UN weather agency said there was a near-100% chance that the supersized El Niño conditions would continue through March 2027, with the ‌probability remaining at 90% for February-April and 80% for March-May.<br>• The naturally occurring weather phenomenon, linked to warming sea surface temperatures in the central and eastern Pacific Ocean which disrupt ‌rainfall and temperature patterns, is nearing its peak in December this year and January ‌2027, ⁠the WMO said."
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Trump signs energy and infrastructure permitting Bill into law",
-      "link": "https://www.thehindu.com/news/international/trump-signs-energy-and-infrastructure-permitting-bill-into-law/article71774640.ece",
-      "pubDate": "Fri, 04 Dec 2026 01:54:10 +0530",
-      "dateIso": "2026-12-04",
-      "dateDisplay": "04 Dec 2026",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/h9rx35/article71774641.ece/alternates/LANDSCAPE_1200/Trump_83162.jpg",
-      "fullParagraphs": [
-        "U.S. President Donald Trump signed a sweeping infrastructure permitting bill into law ​on Thursday (December 3, 2026), a measure meant to speed construction of energy ‌projects but which critics say weakens protections for the ​environment and sacred Native American sites.",
-        "The legislation would ⁠overhaul federal permitting by setting a two-year target for major environmental reviews, requiring agencies to coordinate approvals and imposing new deadlines ‌on government decisions.",
-        "The House of Representatives passed the legislation this week after Senate passage last week. This ‌capped a four-year effort to speed approvals for power ‌plants, ⁠transmission lines, data centers and other infrastructure projects ⁠to ease bottlenecks blamed for rising energy costs.",
-        "Mr. Trump, appearing at the Interior Department for the signing ceremony, said the new law represents the ​most significant regulatory overhaul in ‌years. He predicted, without providing evidence, that it will generate trillions of dollars in economic growth.",
-        "He said that the U.S. has been held back by regulatory red tape and ‌endless litigation. “All of that ends with the ​stroke of my pen,” he said.",
-        "The legislation would also expand transmission planning and development, require large ⁠data centers to pay more of the costs associated with the grid upgrades needed to serve them, and establish new “permit ‌certainty” provisions that limit circumstances under which approvals can be revoked or challenged in court.",
-        "The law could be one of the last major pieces of legislation passed by the Republican-controlled Congress before Democrats take over early in 2027.",
-        "House Democrats were split on the permitting legislation, with 46 ‌siding with a majority of Republicans to support final passage. The chamber’s ​Democratic leaders had urged members to vote against the Bill, arguing it weakened environmental review and ⁠tribal sovereignty while failing to guarantee approval of clean-energy projects.",
-        "Democrats were ⁠divided over two core constituencies: labor unions, which backed the bill as a source of jobs ‌and infrastructure investment, and environmental and tribal groups that opposed provisions they said would weaken longstanding safeguards for public ​lands, wildlife and cultural resources."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> President Donald Trump signed a sweeping infrastructure permitting bill into law ​on Thursday (December 3, 2026), a measure meant to speed construction of energy ‌projects but which critics say weakens protections for the ​environment and sacred Native American sites.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The legislation would ⁠overhaul federal permitting by setting a two-year target for major environmental reviews, requiring agencies to coordinate approvals and imposing new deadlines ‌on government decisions. The House of Representatives passed the legislation this week after Senate passage last week.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Democrats were ⁠divided over two core constituencies: labor unions, which backed the bill as a source of jobs ‌and infrastructure investment, and environmental and tribal groups that opposed provisions they said would weaken longstanding safeguards for public ​lands, wildlife and cultural resources.",
-      "vocabList": [
-        "President",
-        "Sweeping",
-        "Infrastructure",
-        "Permitting",
-        "Thursday",
-        "December"
-      ],
-      "summary": "U.S. President Donald Trump signed a sweeping infrastructure permitting bill into law ​on Thursday (December 3, 2026), a measure meant to speed construction of energy ‌projects but which critics say weakens protections for the ​environment and sacred Native American sites.",
-      "keyPoints": "• U.S. President Donald Trump signed a sweeping infrastructure permitting bill into law ​on Thursday (December 3, 2026), a measure meant to speed construction of energy ‌projects but which critics say weakens protections for the ​environment and sacred Native American sites.<br>• The legislation would ⁠overhaul federal permitting by setting a two-year target for major environmental reviews, requiring agencies to coordinate approvals and imposing new deadlines ‌on government decisions.<br>• The House of Representatives passed the legislation this week after Senate passage last week. This ‌capped a four-year effort to speed approvals for power ‌plants, ⁠transmission lines, data centers and other infrastructure projects ⁠to ease bottlenecks blamed for rising energy costs."
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
-      "link": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
-      "pubDate": "Fri, 04 Dec 2026 00:51:22 +0530",
-      "dateIso": "2026-12-04",
-      "dateDisplay": "04 Dec 2026",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/43wxgw/article71774609.ece/alternates/LANDSCAPE_1200/2026-01-20T114637Z_745721807_RC2Z4JA8TQS0_RTRMADP_3_RUSSIA-LAVROV.JPG",
-      "fullParagraphs": [
-        "Russia ​summoned the envoys of Britain and France ‌on Thursday (December 3, 2026) over the transcript of ​an alleged phone call between British ⁠Prime Minister Andy Burnham and French President Emmanuel Macron about the war in Ukraine which London ‌and Paris said was a fake.",
-        "The Kremlin said the transcript ‌of the purported call was genuine ‌and ⁠showed that Paris and London ⁠wanted to keep Ukraine fighting for years and were planning for a nuclear clash with Russia.",
-        "The details ​of the alleged ‌call, which the Kremlin said took place on October 16, were widely reported in Russian state media.",
-        "The document appears to ‌have first been published in Japanese by ​an anonymous user on a U.S. online publishing platform called Medium, ⁠who offered no explanation as to how they had got the transcript or ‌why readers should believe it is authentic.",
-        "Reuters could not verify the authenticity or provenance of the transcript.",
-        "Maria Zakharova, a spokesperson for the Russian Foreign Ministry, was cited by the TASS state news ‌agency as saying Moscow would respond to the ​transcript with unspecified “practical decisions.”",
-        "An Elysee official said: “This is obviously a crude ⁠fake. Russian propaganda doesn’t deserve to be given ⁠publicity.”",
-        "A spokesperson for Mr. Burnham said the transcript was a fake and ‌said the British leader’s calls with international leaders were posted on the ​government’s website.",
-        "World / United Kingdom / France / Russia-Ukraine Crisis / Russia"
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> Russia ​summoned the envoys of Britain and France ‌on Thursday (December 3, 2026) over the transcript of ​an alleged phone call between British ⁠Prime Minister Andy Burnham and French President Emmanuel Macron about the war in Ukraine which London ‌and Paris said was a fake.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The Kremlin said the transcript ‌of the purported call was genuine ‌and ⁠showed that Paris and London ⁠wanted to keep Ukraine fighting for years and were planning for a nuclear clash with Russia. The details ​of the alleged ‌call, which the Kremlin said took place on October 16, were widely reported in Russian state media.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> World / United Kingdom / France / Russia-Ukraine Crisis / Russia",
-      "vocabList": [
-        "Summoned",
-        "Thursday",
+        "Recorded",
         "December",
-        "Transcript",
-        "President",
-        "Emmanuel"
-      ],
-      "summary": "Russia ​summoned the envoys of Britain and France ‌on Thursday (December 3, 2026) over the transcript of ​an alleged phone call between British ⁠Prime Minister Andy Burnham and French President Emmanuel Macron about the war in Ukraine which London ‌and Paris said was a fake.",
-      "keyPoints": "• Russia ​summoned the envoys of Britain and France ‌on Thursday (December 3, 2026) over the transcript of ​an alleged phone call between British ⁠Prime Minister Andy Burnham and French President Emmanuel Macron about the war in Ukraine which London ‌and Paris said was a fake.<br>• The Kremlin said the transcript ‌of the purported call was genuine ‌and ⁠showed that Paris and London ⁠wanted to keep Ukraine fighting for years and were planning for a nuclear clash with Russia.<br>• The details ​of the alleged ‌call, which the Kremlin said took place on October 16, were widely reported in Russian state media."
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
-      "link": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
-      "pubDate": "Thu, 03 Dec 2026 23:18:16 +0530",
-      "dateIso": "2026-12-04",
-      "dateDisplay": "04 Dec 2026",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/shm671/article71774517.ece/alternates/LANDSCAPE_1200/2026-12-03T173906Z_1813827766_RC2H0PA2KOTY_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG",
-      "fullParagraphs": [
-        "Reinstated Nvidia CEO Jensen Huang conceded the likelihood on Thursday (December 3, 2026) that his company’s chips have been improperly smuggled but attributed the problem to a supply chain that is too complicated to track and insisted that the artificial intelligence giant never intentionally diverted its technology.",
-        "But he also said he had no evidence that a company tied to a Chinese woman with whom he had an extramarital affair had illegally smuggled Nvidia’s AI chips into China.",
-        "Mr. Huang’s testimony before the Senate Banking Committee was the latest development in an saga that, with its converging storylines of espionage, commerce and technology, has reverberated across Washington, Wall Street and Silicon Valley. It followed an earlier marathon closed-door interview that frustrated lawmakers and came one day after his company’s general counsel gave separate and contradictory testimony.",
-        "Senators of both parties forcefully pressed Mr. Huang on his close relationship with President Donald Trump, his acknowledged affair with Alice Huang, a businesswoman reported to be linked to Chinese intelligence, and the potential that the company’s high-powered AI chips have been illegally diverted to China.",
-        "Sen. Tim Scott, a South Carolina Republican and the committee’s chairman, set an aggressive tone early, saying, “We are here today because our national security was jeopardised.” Added Sen. Elizabeth Warren of Massachusetts, the panel’s top Democrat, “If it turns out that you have committed one or more crimes, including based on the testimony today, you should be prosecuted to the full extent of the law.”",
-        "Mr. Huang insisted to lawmakers that his company has complied with all U.S. export control laws and did not knowingly divert Nvidia’s high-powered computer chips to China. But he also acknowledged that computers with Nvidia chips have being smuggled into China as part of what he said was a complicated supply chain in which technology from multiple companies was ultimately sold to clouds or data centres.",
-        "ALSO WATCH Nvidia’s China chip row: Trump backs CEO, lawmakers raise alarm",
-        "“It’s somewhere down the road, from our customers’ customers’ customer,” Mr. Huang said.",
-        "He said the company had not found evidence that Megaspeed, where Alice Huang was a top executive, had smuggled Nvidia chips to China, but he said Nvidia was investigating. The Justice Department is also investigating.",
-        "He revealed on Thursday (December 3, 2026) that the chip giant had investigated shipments of its chips to Megaspeed, but the company blocked some of its efforts. Huang said its chips were typically included in computers shipped to data centers that were often kept in boxes for weeks or months before being set up.",
-        "“At some point — we got the impression they didn’t want us to look at all the boxes,” Mr. Huang said. The company’s top lawyer, Tim Teter, then put Megaspeed on a no-sale list, Huang said.",
-        "Jensen Huang acknowledged a relationship with Alice Huang but said that he did not believe her to be a spy or an intelligence asset and never provided sensitive information about Nvidia."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> Reinstated Nvidia CEO Jensen Huang conceded the likelihood on Thursday (December 3, 2026) that his company’s chips have been improperly smuggled but attributed the problem to a supply chain that is too complicated to track and insisted that the artificial intelligence giant never intentionally diverted its technology.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> But he also said he had no evidence that a company tied to a Chinese woman with whom he had an extramarital affair had illegally smuggled Nvidia’s AI chips into China. Huang’s testimony before the Senate Banking Committee was the latest development in an saga that, with its converging storylines of espionage, commerce and technology, has reverberated across Washington, Wall Street and Silicon Valley.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Jensen Huang acknowledged a relationship with Alice Huang but said that he did not believe her to be a spy or an intelligence asset and never provided sensitive information about Nvidia.",
-      "vocabList": [
-        "Reinstated",
-        "Conceded",
-        "Likelihood",
         "Thursday",
-        "December",
-        "Improperly"
+        "Naturally",
+        "Occurring"
       ],
-      "summary": "Reinstated Nvidia CEO Jensen Huang conceded the likelihood on Thursday (December 3, 2026) that his company’s chips have been improperly smuggled but attributed the problem to a supply chain that is too complicated to track and insisted that the artificial intelligence giant never intentionally diverted its technology.",
-      "keyPoints": "• Reinstated Nvidia CEO Jensen Huang conceded the likelihood on Thursday (December 3, 2026) that his company’s chips have been improperly smuggled but attributed the problem to a supply chain that is too complicated to track and insisted that the artificial intelligence giant never intentionally diverted its technology.<br>• But he also said he had no evidence that a company tied to a Chinese woman with whom he had an extramarital affair had illegally smuggled Nvidia’s AI chips into China.<br>• Mr. Huang’s testimony before the Senate Banking Committee was the latest development in an saga that, with its converging storylines of espionage, commerce and technology, has reverberated across Washington, Wall Street and Silicon Valley. It followed an earlier marathon closed-door interview that frustrated lawmakers and came one day after his company’s general counsel gave separate and contradictory testimony."
+      "summary": "The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).",
+      "keyPoints": "• The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).<br>• The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens.<br>• The WMO weather and climate agency said there was a near-100% likelihood of El Nino conditions persisting through March, 90% through April and 80% through May."
     },
     {
       "category": "scitech",
@@ -688,6 +730,33 @@
     {
       "category": "scitech",
       "categoryLabel": "🚀 Science, Tech & Environment",
+      "title": "Bastar rocks suggest earth’s earliest crust survived by melting anew",
+      "link": "https://www.thehindu.com/sci-tech/science/bastar-rocks-suggest-earth-earliest-crust-survived-melting-anew/article71772927.ece",
+      "pubDate": "Thu, 03 Dec 2026 17:28:09 +0530",
+      "dateIso": "2026-12-04",
+      "dateDisplay": "04 Dec 2026",
+      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
+      "imageUrl": "https://th-i.thgim.com/public/sci-tech/science/2pkhqk/article71772922.ece/alternates/LANDSCAPE_1200/granite_1.jpg",
+      "fullParagraphs": [
+        "Researchers investigating the evolution of the earth’s early continental crust in Central Bastar, Chhattisgarh, have reported finding a type of granite that is likely to be around 3.6 billion years old — the oldest documented of its kind — as well as mineral grains about 3.86 billion years old. The discovery bolsters the view that the ancient rock may have melted, stabilised, and melted again to form newer rock rather than, as a competing view holds, being destroyed by a flood of new magma.",
+        "The study paper was published in the peer-reviewed journal Precambrian Research and involved scientists from the Indian Institute of Science Education and Research (IISER) in Kolkata, the University of Oslo in Norway, and the University of Johannesburg in South Africa.",
+        "The team reached its conclusions by analysing the chemistry of four rock bodies in the Central Bastar craton. An ancient, stable block of continental crust is called a craton and, in the case of Central Bastar, the researchers studied the Dalli, Kapsi, Bhanupratappur, and Kanker rock bodies. They separated zircon crystals from the bodies and dated them by uranium-lead decay. Zircon is a hardy mineral that locks in radioactive uranium, and can be used to estimate the age of a rock based on the principle that uranium turns into lead at a known rate. The ratio of the concentration of the two elements points to the crystal’s age."
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> Researchers investigating the evolution of the earth’s early continental crust in Central Bastar, Chhattisgarh, have reported finding a type of granite that is likely to be around 3.6 billion years old — the oldest documented of its kind — as well as mineral grains about 3.86 billion years old.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The discovery bolsters the view that the ancient rock may have melted, stabilised, and melted again to form newer rock rather than, as a competing view holds, being destroyed by a flood of new magma. The study paper was published in the peer-reviewed journal Precambrian Research and involved scientists from the Indian Institute of Science Education and Research (IISER) in Kolkata, the University of Oslo in Norway, and the University of Johannesburg in South Africa.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The ratio of the concentration of the two elements points to the crystal’s age.",
+      "vocabList": [
+        "Researchers",
+        "Investigating",
+        "Evolution",
+        "Continental",
+        "Chhattisgarh",
+        "Reported"
+      ],
+      "summary": "Researchers investigating the evolution of the earth’s early continental crust in Central Bastar, Chhattisgarh, have reported finding a type of granite that is likely to be around 3.6 billion years old — the oldest documented of its kind — as well as mineral grains about 3.86 billion years old. The discovery bolsters the view that the ancient rock may have melted, stabilised, and melted again to form newer rock rather than, as a competing view holds, being destroyed by a flood of new magma.",
+      "keyPoints": "• Researchers investigating the evolution of the earth’s early continental crust in Central Bastar, Chhattisgarh, have reported finding a type of granite that is likely to be around 3.6 billion years old — the oldest documented of its kind — as well as mineral grains about 3.86 billion years old. The discovery bolsters the view that the ancient rock may have melted, stabilised, and melted again to form newer rock rather than, as a competing view holds, being destroyed by a flood of new magma.<br>• The study paper was published in the peer-reviewed journal Precambrian Research and involved scientists from the Indian Institute of Science Education and Research (IISER) in Kolkata, the University of Oslo in Norway, and the University of Johannesburg in South Africa.<br>• The team reached its conclusions by analysing the chemistry of four rock bodies in the Central Bastar craton. An ancient, stable block of continental crust is called a craton and, in the case of Central Bastar, the researchers studied the Dalli, Kapsi, Bhanupratappur, and Kanker rock bodies. They separated zircon crystals from the bodies and dated them by uranium-lead decay. Zircon is a hardy mineral that locks in radioactive uranium, and can be used to estimate the age of a rock based on the principle that uranium turns into lead at a known rate. The ratio of the concentration of the two elements points to the crystal’s age."
+    },
+    {
+      "category": "scitech",
+      "categoryLabel": "🚀 Science, Tech & Environment",
       "title": "Chip Age Review: The hidden cost of the chip that runs our world",
       "link": "https://www.thehindu.com/sci-tech/technology/chip-age-review-the-hidden-cost-of-the-chip-that-runs-our-world/article71771764.ece",
       "pubDate": "Thu, 03 Dec 2026 15:46:07 +0530",
@@ -748,69 +817,6 @@
       ],
       "summary": "India’s eleventh round of National Health Accounts (NHA), covering 2023–24, records a decade of real achievement. Total health expenditure (THE) is estimated at ₹9,52,122 crore, or 3.29% of GDP and ₹6,801 per person. Government health expenditure rose from 28.6% of THE in 2013–14 to 43.5%, while out-of-pocket expenditure (OOPE) fell from 64.2% to 42.7%. These gains reflect sustained public investment. The report draws no policy conclusions and invites researchers to do so within the System of Health Accounts (SHA 2011) framework. This article takes up that invitation by looking at what the provider and financing matrices show about private hospitals, and at how financing might evolve to match the way Indians actually use hospital care.",
       "keyPoints": "• India’s eleventh round of National Health Accounts (NHA), covering 2023–24, records a decade of real achievement. Total health expenditure (THE) is estimated at ₹9,52,122 crore, or 3.29% of GDP and ₹6,801 per person. Government health expenditure rose from 28.6% of THE in 2013–14 to 43.5%, while out-of-pocket expenditure (OOPE) fell from 64.2% to 42.7%. These gains reflect sustained public investment. The report draws no policy conclusions and invites researchers to do so within the System of Health Accounts (SHA 2011) framework. This article takes up that invitation by looking at what the provider and financing matrices show about private hospitals, and at how financing might evolve to match the way Indians actually use hospital care.<br>• Current health expenditure (CHE) at private hospitals is ₹2,67,186 crore, or 31.9% of CHE, against ₹1,40,431 crore (16.8%) at government hospitals. Private hospitals account for about 65% of all hospital spending. The function-by-provider matrix adds detail: private general hospitals account for roughly 71% of inpatient curative spending and about 72% of specialised inpatient care, the closest NHA proxy for complex and tertiary treatment. Household surveys point the same way, with private facilities treating about 55% of hospitalisations other than childbirth.<br>• Spending is not the same as volume. Higher prices and a costlier mix of cases explain part of the private share, while government hospitals deliver a large share of childbirths, emergency care and free treatment at lower cost per patient. Both systems are indispensable. The accounts nonetheless make clear that a large part of India’s complex inpatient care now takes place in private hospitals."
-    },
-    {
-      "category": "scitech",
-      "categoryLabel": "🚀 Science, Tech & Environment",
-      "title": "U.S. tech giants release rare joint statement, support call for transition to higher digital security standards",
-      "link": "https://www.thehindu.com/sci-tech/technology/anthropic-others-support-us-post-quantum-encryption-guidance/article71771892.ece",
-      "pubDate": "Thu, 03 Dec 2026 14:58:57 +0530",
-      "dateIso": "2026-12-04",
-      "dateDisplay": "04 Dec 2026",
-      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/7oq7mp/article71772470.ece/alternates/LANDSCAPE_1200/2026-12-03T062719Z_1205622257_RC264EALH0GU_RTRMADP_3_USA-AI-ENCRYPTION.JPG",
-      "fullParagraphs": [
-        "Anthropic, along with seven other American technology companies including Amazon, OpenAI, Google and Microsoft, made a rare joint statement, supporting the U.S. government’s call for federal operators to migrate to systems that can secure against attacks from future quantum computers.",
-        "The U.S. National Security Agency (NSA) issued an advisory on Wednesday (December 2, 2026) urging owners, operators and vendors of national security systems to immediately accelerate their transition to “quantum-resistant cryptography” following recent advances in cryptographic and mathematical research.",
-        "“We strongly support the guidance issued by the US government urging organisations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible,” the tech giants said in the statement on Wednesday (December 2, 2026).",
-        "Post-quantum cryptography refers to encryption and signature algorithms designed to stay secure against attacks from future quantum computers.",
-        "“We are working to support organisations and governments in implementing this change across the internet,” the statement said.",
-        "The statement came just a day after Anthropic released a set of theoretical papers on their work on lattice cryptography — a method of protecting data with complex encryption that uses mathematical problems considered to be unsolvable even by quantum computers – which raised questions on the future of post-quantum cryptography.",
-        "In its December 1 statement, Anthropic underscored that the results found in its papers have no “real-world consequences” for today’s security systems, but theoretically, the result from one paper is an algorithm that could solve some of the mathematical problems behind at least two “post-quantum” cryptographic standards published by the National Institute of Standards Technology (NIST).",
-        "“Frontier SI (artificial intelligence) companies have engaged with the US government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information,” the NSA statement said.",
-        "Three American government agencies, including the NSA, the Office of the National Cyber Director (ONCD) and the Cybersecurity and Infrastructure Security Agency (CISA), released a joint statement on December 2 warning that the latest AI frontier models are capable of solving “previously unsolved problems in the field of mathematics” and that this has a direct impact on digital security systems.",
-        "“Our current assessment, in consultation with these technology companies, is that recent SI (AI) advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI (AI) and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people in mind,” the statement added.",
-        "The U.S. government statement highlighted its ongoing “partnership and collaboration” with the leading American AI companies and its efforts to ensure that its digital ecosystems “are hardened and modernised to address the inevitable widespread use of” AI capabilities.",
-        "Anthropic’s theoretical papers points to a new approach which could potentially attack mathematical equations that are the basis for two post-quantum cryptography standards – ML-KEM (Module-Lattice-Based Key-Encapsulation Mechanism) and ML-DSA (Module-Lattice-Based Digital Signature Algorithm)."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> Anthropic, along with seven other American technology companies including Amazon, OpenAI, Google and Microsoft, made a rare joint statement, supporting the U.S.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> government’s call for federal operators to migrate to systems that can secure against attacks from future quantum computers. National Security Agency (NSA) issued an advisory on Wednesday (December 2, 2026) urging owners, operators and vendors of national security systems to immediately accelerate their transition to “quantum-resistant cryptography” following recent advances in cryptographic and mathematical research.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Anthropic’s theoretical papers points to a new approach which could potentially attack mathematical equations that are the basis for two post-quantum cryptography standards – ML-KEM (Module-Lattice-Based Key-Encapsulation Mechanism) and ML-DSA (Module-Lattice-Based Digital Signature Algorithm).",
-      "vocabList": [
-        "Anthropic",
-        "American",
-        "Technology",
-        "Companies",
-        "Microsoft",
-        "Supporting"
-      ],
-      "summary": "Anthropic, along with seven other American technology companies including Amazon, OpenAI, Google and Microsoft, made a rare joint statement, supporting the U.S. government’s call for federal operators to migrate to systems that can secure against attacks from future quantum computers.",
-      "keyPoints": "• Anthropic, along with seven other American technology companies including Amazon, OpenAI, Google and Microsoft, made a rare joint statement, supporting the U.S. government’s call for federal operators to migrate to systems that can secure against attacks from future quantum computers.<br>• The U.S. National Security Agency (NSA) issued an advisory on Wednesday (December 2, 2026) urging owners, operators and vendors of national security systems to immediately accelerate their transition to “quantum-resistant cryptography” following recent advances in cryptographic and mathematical research.<br>• “We strongly support the guidance issued by the US government urging organisations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible,” the tech giants said in the statement on Wednesday (December 2, 2026)."
-    },
-    {
-      "category": "scitech",
-      "categoryLabel": "🚀 Science, Tech & Environment",
-      "title": "The overstated buzz for Bandipur’s melanistic leopard cubs",
-      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/the-overstated-buzz-for-bandipurs-melanistic-leopard-cubs/article71771948.ece",
-      "pubDate": "Thu, 03 Dec 2026 14:04:10 +0530",
-      "dateIso": "2026-12-04",
-      "dateDisplay": "04 Dec 2026",
-      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/1di19f/article71771961.ece/alternates/LANDSCAPE_1200/istockphoto-2291382219-612x612.jpg",
-      "fullParagraphs": [
-        "For several weeks now, tourists to Karnataka’s Bandipur National Park have been sighting a trio of leopards — a mother and two cubs — with unusually dark rosette coats. One cub was distinct, with a glistening, uniformly black coat.",
-        "Melanistic leopards, a.k.a. black panthers, make headlines whenever they are sighted in India, but they are less rare than believed. According to the National Tiger Conservation Authority , they represent more than a tenth of the leopard population in India, per camera trap data.",
-        "National Centre for Biological Sciences, Bengaluru, molecular ecologist Uma Ramakrishnan said melanism is the result of a mutation in the “Agouti-signalling protein gene”. “So, when a leopard gets two misspelt copies of the gene, one from its mother and another from its father, he or she will be melanistic,” she told The Hindu ."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> For several weeks now, tourists to Karnataka’s Bandipur National Park have been sighting a trio of leopards — a mother and two cubs — with unusually dark rosette coats.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> One cub was distinct, with a glistening, uniformly black coat. black panthers, make headlines whenever they are sighted in India, but they are less rare than believed.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> “So, when a leopard gets two misspelt copies of the gene, one from its mother and another from its father, he or she will be melanistic,” she told The Hindu .",
-      "vocabList": [
-        "Tourists",
-        "Karnataka",
-        "Bandipur",
-        "Sighting",
-        "Leopards",
-        "Unusually"
-      ],
-      "summary": "For several weeks now, tourists to Karnataka’s Bandipur National Park have been sighting a trio of leopards — a mother and two cubs — with unusually dark rosette coats. One cub was distinct, with a glistening, uniformly black coat.",
-      "keyPoints": "• For several weeks now, tourists to Karnataka’s Bandipur National Park have been sighting a trio of leopards — a mother and two cubs — with unusually dark rosette coats. One cub was distinct, with a glistening, uniformly black coat.<br>• Melanistic leopards, a.k.a. black panthers, make headlines whenever they are sighted in India, but they are less rare than believed. According to the National Tiger Conservation Authority , they represent more than a tenth of the leopard population in India, per camera trap data.<br>• National Centre for Biological Sciences, Bengaluru, molecular ecologist Uma Ramakrishnan said melanism is the result of a mutation in the “Agouti-signalling protein gene”. “So, when a leopard gets two misspelt copies of the gene, one from its mother and another from its father, he or she will be melanistic,” she told The Hindu ."
     },
     {
       "category": "editorial",
@@ -979,8 +985,37 @@
     "2026-12-04": {
       "dateIso": "2026-12-04",
       "dateDisplay": "04 Dec 2026",
-      "updatedAt": "04 Dec 2026, 07:26 AM IST",
+      "updatedAt": "04 Dec 2026, 08:36 AM IST",
       "articles": [
+        {
+          "category": "national",
+          "categoryLabel": "🏛️ National & Polity",
+          "title": "When human eggs become big business",
+          "link": "https://www.thehindu.com/news/national/telangana/when-human-eggs-become-big-business/article71774626.ece",
+          "pubDate": "Fri, 04 Dec 2026 07:27:34 +0530",
+          "dateIso": "2026-12-04",
+          "dateDisplay": "04 Dec 2026",
+          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/hv1wp7/article71774627.ece/alternates/LANDSCAPE_1200/_DSC1954.JPG",
+          "fullParagraphs": [
+            "In the bylanes of Prakash Nagar Extension in Begumpet, about 500 metres from Hyderabad’s old airport road, stands a three-storey building with a white-and-grey facade. Arched balconies and window openings break up its exterior, while patches of paint have peeled away in places. Behind the entrance are four cramped flats on each of its three floors. There was little to distinguish the building from others in the neighbourhood until health officials and Malkajgiri police raided it on the afternoon of October 30.",
+            "What they found there — women from different States accommodated in the building and their reasons for being in Hyderabad — opened up an investigation into an alleged oocyte donation racket involving recruiters and fertility establishments.",
+            "Families continue to live in the building, but say they know little about the people occupying the flats or the purpose of their visits. “A lot of bachelors and women move in and out of these rooms. It is difficult to keep track of who stays here and why,” says a resident, who lives with his wife and children on the first floor.",
+            "The women, too, gave differing accounts. Some said they had come to Hyderabad looking for work while others maintained that they were in the city for legitimate reproductive procedures.",
+            "Police are examining the role of recruiters and fertility centre employees, alleging that they brought women to Hyderabad by offering them money for each oocyte donation cycle. Health officials, meanwhile, have questioned the absence of authorised medical supervision at the premises and are examining donor records and procurement practices at fertility clinics and ART (assisted reproductive technology) banks."
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> In the bylanes of Prakash Nagar Extension in Begumpet, about 500 metres from Hyderabad’s old airport road, stands a three-storey building with a white-and-grey facade.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Arched balconies and window openings break up its exterior, while patches of paint have peeled away in places. Behind the entrance are four cramped flats on each of its three floors.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Health officials, meanwhile, have questioned the absence of authorised medical supervision at the premises and are examining donor records and procurement practices at fertility clinics and ART (assisted reproductive technology) banks.",
+          "vocabList": [
+            "Extension",
+            "Begumpet",
+            "Hyderabad",
+            "Building",
+            "Balconies",
+            "Openings"
+          ],
+          "summary": "In the bylanes of Prakash Nagar Extension in Begumpet, about 500 metres from Hyderabad’s old airport road, stands a three-storey building with a white-and-grey facade. Arched balconies and window openings break up its exterior, while patches of paint have peeled away in places. Behind the entrance are four cramped flats on each of its three floors. There was little to distinguish the building from others in the neighbourhood until health officials and Malkajgiri police raided it on the afternoon of October 30.",
+          "keyPoints": "• In the bylanes of Prakash Nagar Extension in Begumpet, about 500 metres from Hyderabad’s old airport road, stands a three-storey building with a white-and-grey facade. Arched balconies and window openings break up its exterior, while patches of paint have peeled away in places. Behind the entrance are four cramped flats on each of its three floors. There was little to distinguish the building from others in the neighbourhood until health officials and Malkajgiri police raided it on the afternoon of October 30.<br>• What they found there — women from different States accommodated in the building and their reasons for being in Hyderabad — opened up an investigation into an alleged oocyte donation racket involving recruiters and fertility establishments.<br>• Families continue to live in the building, but say they know little about the people occupying the flats or the purpose of their visits. “A lot of bachelors and women move in and out of these rooms. It is difficult to keep track of who stays here and why,” says a resident, who lives with his wife and children on the first floor."
+        },
         {
           "category": "national",
           "categoryLabel": "🏛️ National & Polity",
@@ -1147,35 +1182,6 @@
           ],
           "summary": "The Rajya Sabha passed the Delimitation Bill on Thursday (December 3, 2026), with 177 of the 242 members supporting it, paving the way for redrawing Lok Sabha and Assembly constituency boundaries and implementing a 33% reservation for women in the Lok Sabha and State and Union Territory Assemblies. While 65 MPs voted against the bill, no abstentions were recorded in the Upper House of the Parliament.",
           "keyPoints": "• The Rajya Sabha passed the Delimitation Bill on Thursday (December 3, 2026), with 177 of the 242 members supporting it, paving the way for redrawing Lok Sabha and Assembly constituency boundaries and implementing a 33% reservation for women in the Lok Sabha and State and Union Territory Assemblies. While 65 MPs voted against the bill, no abstentions were recorded in the Upper House of the Parliament.<br>• During the debate on the bill, Union Minister Kiren Rijiju took a swipe at independent member Kapil Sibal by referring to him as a ‘fake man’ as the latter expressed a desire to take up the matter before the court. Soon, a heated exchange erupted between senior Congress and BJP MPs, with Congress president Mallikarjun Kharge demanding an apology from Mr. Rijiju.<br>• During the ensuing debate, senior Congress leader P. Chidambaram said the bill was not a “women’s reservation bill”. In response, Home Minister Amit Shah said, “Congress cannot judge us if we are fair; that is the public’s duty. We don’t need Congress to trust us”."
-        },
-        {
-          "category": "national",
-          "categoryLabel": "🏛️ National & Polity",
-          "title": "Adoption, merger or privatisation?: Karnataka’s plans for government schools spark questions",
-          "link": "https://www.thehindu.com/news/national/karnataka/adoption-merger-or-privatisation-karnatakas-plans-for-government-schools-sparks-questions/article71768753.ece",
-          "pubDate": "Fri, 04 Dec 2026 06:58:00 +0530",
-          "dateIso": "2026-12-04",
-          "dateDisplay": "04 Dec 2026",
-          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/rqcqrn/article71773748.ece/alternates/LANDSCAPE_1200/DSC_9714A.JPG",
-          "fullParagraphs": [
-            "“If schools are adopted, does that mean the children studying in them are being adopted too?” A bunch of children asking this question in a social media post has gone viral in Karnataka. “If these schools are taken away from us, where will we go? If government schools shut down, who will provide us with uniforms, midday meals, shoes, and socks? Children of the wealthy go to private schools. If government schools are taken away, where will the children of the poor go?” they ask.",
-            "The students were participating in an indefinite protest organised by the Government School Development Forum, Karnataka, at Freedom Park in Bengaluru. The protest, which began on November 26, 2026, is against the Karnataka government’s School Adoption/Mentor Scheme.",
-            "Around 12 organisations, including School Development and Monitoring Committees (SDMCs), have joined the protest, demanding the withdrawal of the scheme and implementation of the Right to Education (RTE) Act, 2009. Separately, several student organisations have been protesting for months against the proposed merger of several government schools with Karnataka Public Schools (KPSs).",
-            "The Karnataka government’s twin initiatives — encouraging private participation in government schools and consolidating existing schools under the KPS model — have triggered opposition from educationists, teachers, and student groups.",
-            "This is not the first time that the Karnataka government has brought in a government school adoption programme."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> “If schools are adopted, does that mean the children studying in them are being adopted too?” A bunch of children asking this question in a social media post has gone viral in Karnataka.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> “If these schools are taken away from us, where will we go? If government schools shut down, who will provide us with uniforms, midday meals, shoes, and socks?<br><br><strong>3. Way Forward & Exam Conclusion:</strong> This is not the first time that the Karnataka government has brought in a government school adoption programme.",
-          "vocabList": [
-            "Children",
-            "Studying",
-            "Question",
-            "Karnataka",
-            "Uniforms",
-            "Students"
-          ],
-          "summary": "“If schools are adopted, does that mean the children studying in them are being adopted too?” A bunch of children asking this question in a social media post has gone viral in Karnataka. “If these schools are taken away from us, where will we go? If government schools shut down, who will provide us with uniforms, midday meals, shoes, and socks? Children of the wealthy go to private schools. If government schools are taken away, where will the children of the poor go?” they ask.",
-          "keyPoints": "• “If schools are adopted, does that mean the children studying in them are being adopted too?” A bunch of children asking this question in a social media post has gone viral in Karnataka. “If these schools are taken away from us, where will we go? If government schools shut down, who will provide us with uniforms, midday meals, shoes, and socks? Children of the wealthy go to private schools. If government schools are taken away, where will the children of the poor go?” they ask.<br>• The students were participating in an indefinite protest organised by the Government School Development Forum, Karnataka, at Freedom Park in Bengaluru. The protest, which began on November 26, 2026, is against the Karnataka government’s School Adoption/Mentor Scheme.<br>• Around 12 organisations, including School Development and Monitoring Committees (SDMCs), have joined the protest, demanding the withdrawal of the scheme and implementation of the Right to Education (RTE) Act, 2009. Separately, several student organisations have been protesting for months against the proposed merger of several government schools with Karnataka Public Schools (KPSs)."
         },
         {
           "category": "economy",
@@ -1376,6 +1382,150 @@
         {
           "category": "ir",
           "categoryLabel": "🌐 International Relations",
+          "title": "Edmundo Gonzalez, widely recognised as Venezuela’s presidential election winner, returns from exile",
+          "link": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
+          "pubDate": "Fri, 04 Dec 2026 08:28:02 +0530",
+          "dateIso": "2026-12-04",
+          "dateDisplay": "04 Dec 2026",
+          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/4djich/article71775713.ece/alternates/LANDSCAPE_1200/Venezuela_Opposition_Gonzalez__9432.jpg",
+          "fullParagraphs": [
+            "Edmundo Gonzalez, the retired Ambassador widely recognised as the winner of Venezuela's last presidential election, returned from exile on Thursday (December 3, 2026), more than two years after he left the troubled country to avoid arrest during a brutal government repression campaign.",
+            "Mr. Gonzalez arrived at an airport outside Venezuela's capital, Caracas, on a flight from Spain, where he went into exile in September 2024. He was greeted by one of his daughters and Opposition powerhouse María Corina Machado along with a throng of exuberant supporters.",
+            "“I am the custodian of a mandate that belongs to the Venezuelan people,” he said in a video posted on social media before departing on Thursday (December 3, 2026). “Under the present circumstances, that responsibility means contributing to Venezuela's progress toward a democracy that is both consolidated and enduring.”",
+            "Mr. Gonzalez, who had never run for office, faced off against then-President Nicolas Maduro after ruling-party loyalists banned Machado from appearing on the July 2024 presidential ballot.",
+            "The Opposition gathered and published online ample credible evidence showing that Mr. Gonzalez defeated Maduro by a landslide, but electoral authorities declared the incumbent victorious.",
+            "Countries around the world, including the United States, recognised Mr. Gonzalez as the actual winner. Venezuelan authorities, however, issued a warrant for his arrest over the publishing of the results.",
+            "Months later, the government announced a $100,000 reward for information on his whereabouts, plastering a wanted-like bulletin with Mr. Gonzalez's photo across airports, government offices and other public buildings.",
+            "Mr. Maduro was sworn in to a third six-year term in January 2025. A year later, U.S. forces captured Mr. Maduro at his home in Venezuela's capital, Caracas, and spirited him to New York to face drug-related charges.",
+            "But the administration of U.S. President Donald Trump stunned Venezuelans with the decision to sideline Ms. Machado and work with Delcy Rodriguez, Mr. Maduro's ally and Venezuela's acting President .",
+            "Ms. Rodriguez hasn't commented on Mr. Gonzalez's return, but she announced on Tuesday (December 1., 2026) that she intended to issues pardons later this month, without referring to anyone in particular.",
+            "The government's repression against Mr. Gonzalez extended to his family. Security forces detained his son-in-law, Rafael Tudares, days before Maduro was sworn in. He was held incommunicado for more than a year and sentenced to 30 years in prison in a sham trial. He was released in the days after Maduro was captured.",
+            "“He is returning to our homeland following a cruel and ruthless persecution directed at him and his family,” Machado, who also went into exile, posted on X on Thursday. She added that he and his family “have faced the historic moment we are currently living through with courage and a strong sense of responsibility.”"
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> Edmundo Gonzalez, the retired Ambassador widely recognised as the winner of Venezuela's last presidential election, returned from exile on Thursday (December 3, 2026), more than two years after he left the troubled country to avoid arrest during a brutal government repression campaign.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Gonzalez arrived at an airport outside Venezuela's capital, Caracas, on a flight from Spain, where he went into exile in September 2024. He was greeted by one of his daughters and Opposition powerhouse María Corina Machado along with a throng of exuberant supporters.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> She added that he and his family “have faced the historic moment we are currently living through with courage and a strong sense of responsibility.”",
+          "vocabList": [
+            "Gonzalez",
+            "Ambassador",
+            "Recognised",
+            "Venezuela",
+            "Presidential",
+            "Election"
+          ],
+          "summary": "Edmundo Gonzalez, the retired Ambassador widely recognised as the winner of Venezuela's last presidential election, returned from exile on Thursday (December 3, 2026), more than two years after he left the troubled country to avoid arrest during a brutal government repression campaign.",
+          "keyPoints": "• Edmundo Gonzalez, the retired Ambassador widely recognised as the winner of Venezuela's last presidential election, returned from exile on Thursday (December 3, 2026), more than two years after he left the troubled country to avoid arrest during a brutal government repression campaign.<br>• Mr. Gonzalez arrived at an airport outside Venezuela's capital, Caracas, on a flight from Spain, where he went into exile in September 2024. He was greeted by one of his daughters and Opposition powerhouse María Corina Machado along with a throng of exuberant supporters.<br>• “I am the custodian of a mandate that belongs to the Venezuelan people,” he said in a video posted on social media before departing on Thursday (December 3, 2026). “Under the present circumstances, that responsibility means contributing to Venezuela's progress toward a democracy that is both consolidated and enduring.”"
+        },
+        {
+          "category": "ir",
+          "categoryLabel": "🌐 International Relations",
+          "title": "Clock ticking, U.S. senators see path to deal to avoid government shutdown",
+          "link": "https://www.thehindu.com/news/international/clock-ticking-us-senators-see-path-to-deal-to-avoid-government-shutdown/article71775695.ece",
+          "pubDate": "Fri, 04 Dec 2026 08:06:02 +0530",
+          "dateIso": "2026-12-04",
+          "dateDisplay": "04 Dec 2026",
+          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/5qkbyn/article71775699.ece/alternates/LANDSCAPE_1200/Congress_82884.jpg",
+          "fullParagraphs": [
+            "Republicans and Democrats in the U.S. Senate expressed optimism on Thursday (December 3, 2026) ‌about the possibility of reaching a funding deal to avert a partial government shutdown next ​week, even if the agreement includes language to restrict President Donald Trump’s war ⁠on Iran.",
+            "Funding for federal agencies is due to expire on December 11, raising the prospect of shuttering the government including the Federal Aviation Administration, ahead of the year-end U.S. holidays. Congressional gridlock over Mr. Trump’s policies, including his mass deportation ‌campaign has already caused three shutdowns since he reentered the White House last year.",
+            "From 2025: Shutdown showdown: On the U.S. federal government shutdown",
+            "Early this week, members of each party were still accusing the other of failing to ‌engage in serious funding negotiations. Republicans sought to paint Democrats as willing to shut the government ‌over ⁠funding for Mr. Trump’s Iran war, while Democrats accused Republicans of wanting to rubber-stamp ⁠Trump’s priorities. But by Thursday, the prospects brightened for a deal that could not only fund the government but also address longstanding policy needs in the agriculture and defense sectors.",
+            "“I’m optimistic,” Senator Chris Coons, a ​Delaware Democrat who sits on the Senate ‌Appropriations Committee, told reporters after a closed-door party conference meeting to chart Democratic strategy for the remainder of the year. “There’s unanimity in my caucus that we don’t need to shut the government down - that is just not a good idea.”",
+            "Republicans also showed signs of optimism. Senate Majority Leader John ‌Thune teed up a procedural vote for early next week on a House bill that ​would serve as the legislative vehicle for a bipartisan agreement, and told reporters that the legislative text of a deal would need to emerge before Monday ⁠in order to meet next week’s deadline.",
+            "“We’re proceeding in a way that we think could get an outcome that would not only keep the government open but accomplish a number of other things that we ‌need to get done,” Thune, a South Dakota Republican, told reporters. “There are some elements that could come together here.”",
+            "Thune and other Republicans have also expressed new openness to demands from Democrats to restrict Trump’s conflict with Iran, which the United States and Israel began earlier this year. The war is widely blamed for soaring prices for fuel and other goods that helped Democrats deliver a humiliating blow to Republicans in last month’s midterm elections by capturing majorities in both the Senate and House ‌of Representatives.",
+            "“We would like to have a vote on ending offensive operations. That’s one of the options that’s being ​actively discussed,” Coons said.",
+            "He said Democrats are also looking at the possibility of restricting funding for munitions to defensive weapons such as interceptors and counter-drone systems.",
+            "Republicans say their aim ⁠is to agree on a funding package that strengthens the US military. But they also say that ⁠war restrictions could be acceptable if a government shutdown is the alternative. Some also predict that restrictive language would still give Trump room to maneuver in the Middle East.",
+            "“I think ‌it’s Republicans reading the room and measuring that versus a government shutdown. It’s worth keeping the government open. I certainly feel that way. I don’t know that the president doesn’t feel that ​way to be honest,” said Senator Kevin Cramer, a North Dakota Republican. “Presidents have a lot of loopholes.”"
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> Republicans and Democrats in the U.S.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Senate expressed optimism on Thursday (December 3, 2026) ‌about the possibility of reaching a funding deal to avert a partial government shutdown next ​week, even if the agreement includes language to restrict President Donald Trump’s war ⁠on Iran. Funding for federal agencies is due to expire on December 11, raising the prospect of shuttering the government including the Federal Aviation Administration, ahead of the year-end U.S.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> “Presidents have a lot of loopholes.”",
+          "vocabList": [
+            "Republicans",
+            "Democrats",
+            "Expressed",
+            "Optimism",
+            "Thursday",
+            "December"
+          ],
+          "summary": "Republicans and Democrats in the U.S. Senate expressed optimism on Thursday (December 3, 2026) ‌about the possibility of reaching a funding deal to avert a partial government shutdown next ​week, even if the agreement includes language to restrict President Donald Trump’s war ⁠on Iran.",
+          "keyPoints": "• Republicans and Democrats in the U.S. Senate expressed optimism on Thursday (December 3, 2026) ‌about the possibility of reaching a funding deal to avert a partial government shutdown next ​week, even if the agreement includes language to restrict President Donald Trump’s war ⁠on Iran.<br>• Funding for federal agencies is due to expire on December 11, raising the prospect of shuttering the government including the Federal Aviation Administration, ahead of the year-end U.S. holidays. Congressional gridlock over Mr. Trump’s policies, including his mass deportation ‌campaign has already caused three shutdowns since he reentered the White House last year.<br>• From 2025: Shutdown showdown: On the U.S. federal government shutdown"
+        },
+        {
+          "category": "ir",
+          "categoryLabel": "🌐 International Relations",
+          "title": "Strongest El Nino ever recorded set to peak December-January: UN",
+          "link": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
+          "pubDate": "Fri, 04 Dec 2026 07:48:06 +0530",
+          "dateIso": "2026-12-04",
+          "dateDisplay": "04 Dec 2026",
+          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/wlufej/article71772236.ece/alternates/LANDSCAPE_1200/2026-12-01T143524Z_2086441773_RC22ZOAJKVKT_RTRMADP_3_REUTERS-NEXT.JPG",
+          "fullParagraphs": [
+            "The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).",
+            "The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens.",
+            "The WMO weather and climate agency said there was a near-100% likelihood of El Nino conditions persisting through March, 90% through April and 80% through May.",
+            "“The strongest El Nino on record is turning an already overheated world into a planetary pressure cooker,” UN chief Antonio Guterres said in a statement.",
+            "“Its impacts will be felt long after it peaks, bringing more extreme heat and shifts in rainfall.",
+            "“We must stop fuelling the climate crisis with fossil fuels and start matching the warnings of science with the action and investment needed to protect lives.”",
+            "El Nino brings higher temperatures to much of the planet, with its impact compounding the effects of man-made climate change.",
+            "While El Nino typically peaks between November and February, the resulting spike in temperatures typically comes later.",
+            "The last El Nino contributed to making 2023 the second-hottest year on record and 2024 the all-time high.",
+            "This year is on track to be one of the hottest on record, with El Nino set to turn up the heat even more in 2027.",
+            "Global temperatures exceeded pre-industrial levels by more than 2C in November for the first time on record, according to data from Europe’s Copernicus climate monitoring programme analysed by AFP.",
+            "“The 2026/2027 El Nino has broken away from the rest of the pack. It is the strongest El Nino since the start of modern datasets in 1950,” WMO chief Celeste Saulo said."
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens. The WMO weather and climate agency said there was a near-100% likelihood of El Nino conditions persisting through March, 90% through April and 80% through May.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> It is the strongest El Nino since the start of modern datasets in 1950,” WMO chief Celeste Saulo said.",
+          "vocabList": [
+            "Strongest",
+            "Recorded",
+            "December",
+            "Thursday",
+            "Naturally",
+            "Occurring"
+          ],
+          "summary": "The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).",
+          "keyPoints": "• The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).<br>• The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens.<br>• The WMO weather and climate agency said there was a near-100% likelihood of El Nino conditions persisting through March, 90% through April and 80% through May."
+        },
+        {
+          "category": "ir",
+          "categoryLabel": "🌐 International Relations",
+          "title": "Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan burial in Oman",
+          "link": "https://www.thehindu.com/news/international/attack-on-vessel-near-hormuz-strait-deceased-sailor-hailed-from-gujarat-kin-plan-burial-in-oman/article71665279.ece",
+          "pubDate": "Fri, 04 Dec 2026 07:05:22 +0530",
+          "dateIso": "2026-12-04",
+          "dateDisplay": "04 Dec 2026",
+          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/wyd6zk/article71665329.ece/alternates/LANDSCAPE_1200/2026-11-03T153056Z_1152644980_RC23GOANNFNH_RTRMADP_3_IRAN-CRISIS-GULF-OIL.JPG",
+          "fullParagraphs": [
+            "A 25-year-old sailor who died after a suspected drone attack on an Indian-flagged cargo vessel off the Oman coast near the Strait of Hormuz hailed from Gujarat’s Devbhumi Dwarka district, a relative of the vessel owner said on Wednesday (November 4, 2026).",
+            "Nahim Ajij Gandhar was among the 14 crew members on board the vessel, which was registered at Bedi port in Gujarat’s Jamnagar district. He said all the crew members were residents of Salaya.",
+            "The sailor’s family has decided to conduct Gandhar’s burial in Oman, citing delays in completing formalities, he said.",
+            "The projectile hit, which triggered strong condemnation from India, destroyed the mechanised sailing vessel (MSV) and the consignment of dates it was carrying, said Akbar Ahmed Sumbhaniya, whose younger brother Jusab owns the vessel.",
+            "No commercial vessels should be a battlefield: In a first, Indian seafarer addresses UNSC, flags security threats",
+            "An MSV is a hybrid watercraft that retains traditional sailing rigs and hull designs (such as wooden cargo dhows or kotias) while also being fitted with a mechanical propulsion engine (typically a diesel engine) and a propeller.",
+            "The vessel, Al Jusufi, was carrying nearly 900 metric tonnes of dates from Hamriyah port in the United Arab Emirates to Porbandar when it was struck on November 2 off the Oman coast near Limah, said Mr. Sumbhaniya.",
+            "“Gandhar was at the steering wheel inside the cabin when the attack took place. One side of his leg was completely fractured, and his left hand was also badly injured,” Mr. Sumbhaniya told PTI over the phone from Salaya.",
+            "Mr. Sumbhaniya said he received a call from the MSV’s captain at around 4.45 p.m. on November 2, informing him that the vessel had come under a drone attack and caught fire. “Within five minutes of the attack, the crew members boarded a lifeboat,” he said.",
+            "The vessel was sailing close to the Omani coastline, around 2 km from the shore and a few nautical miles after crossing the port of Limah, when the suspected drone attack took place, according to Mr. Sumbhaniya.",
+            "He said the attack destroyed the vessel, causing a loss of ₹2-3 crore, and the consignment of dates.",
+            "Mr. Sumbhaniya said the MSV operated from Salaya, where he and his brother live."
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> A 25-year-old sailor who died after a suspected drone attack on an Indian-flagged cargo vessel off the Oman coast near the Strait of Hormuz hailed from Gujarat’s Devbhumi Dwarka district, a relative of the vessel owner said on Wednesday (November 4, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Nahim Ajij Gandhar was among the 14 crew members on board the vessel, which was registered at Bedi port in Gujarat’s Jamnagar district. He said all the crew members were residents of Salaya.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Sumbhaniya said the MSV operated from Salaya, where he and his brother live.",
+          "vocabList": [
+            "Suspected",
+            "Devbhumi",
+            "District",
+            "Relative",
+            "Wednesday",
+            "November"
+          ],
+          "summary": "A 25-year-old sailor who died after a suspected drone attack on an Indian-flagged cargo vessel off the Oman coast near the Strait of Hormuz hailed from Gujarat’s Devbhumi Dwarka district, a relative of the vessel owner said on Wednesday (November 4, 2026).",
+          "keyPoints": "• A 25-year-old sailor who died after a suspected drone attack on an Indian-flagged cargo vessel off the Oman coast near the Strait of Hormuz hailed from Gujarat’s Devbhumi Dwarka district, a relative of the vessel owner said on Wednesday (November 4, 2026).<br>• Nahim Ajij Gandhar was among the 14 crew members on board the vessel, which was registered at Bedi port in Gujarat’s Jamnagar district. He said all the crew members were residents of Salaya.<br>• The sailor’s family has decided to conduct Gandhar’s burial in Oman, citing delays in completing formalities, he said."
+        },
+        {
+          "category": "ir",
+          "categoryLabel": "🌐 International Relations",
           "title": "Should lower interest rates: Trump after Fed Chair Warsh spoke to him about strong U.S. economy",
           "link": "https://www.thehindu.com/news/international/should-lower-interest-rates-trump-after-fed-chairwarsh-spoke-to-him-about-strong-us-economy/article71774801.ece",
           "pubDate": "Fri, 04 Dec 2026 04:42:19 +0530",
@@ -1442,142 +1592,40 @@
           "keyPoints": "• Bangladesh on Thursday (December 3, 2026) urged India to begin formal negotiations on the sharing of Ganges waters ahead of the expiry of the 30-year treaty on December 12 amid strained bilateral ties.<br>• Signed in 1996, the treaty governs the sharing of the Ganges waters between India and Bangladesh at the Farakka Barrage in West Bengal during the lean season from January to May.<br>• \"We want to sit at the negotiating table. Our negotiating table is open, and we are inviting them to join us,\" Bangladesh's State Minister for Foreign Affairs Humayun Kobir told reporters."
         },
         {
-          "category": "ir",
-          "categoryLabel": "🌐 International Relations",
-          "title": "Supersized El Niño to persist into 2027, prolonging extreme weather risk: WMO",
-          "link": "https://www.thehindu.com/sci-tech/energy-and-environment/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/article71774650.ece",
-          "pubDate": "Fri, 04 Dec 2026 03:02:42 +0530",
+          "category": "scitech",
+          "categoryLabel": "🚀 Science, Tech & Environment",
+          "title": "Strongest El Nino ever recorded set to peak December-January: UN",
+          "link": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
+          "pubDate": "Fri, 04 Dec 2026 07:48:06 +0530",
           "dateIso": "2026-12-04",
           "dateDisplay": "04 Dec 2026",
-          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/7bxf2i/article71774714.ece/alternates/LANDSCAPE_1200/2026-12-03T070037Z_1499048957_RC2YQOAFECFP_RTRMADP_3_GLOBAL-WEATHER-ELNINO-UN.JPG",
+          "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/wlufej/article71772236.ece/alternates/LANDSCAPE_1200/2026-12-01T143524Z_2086441773_RC22ZOAJKVKT_RTRMADP_3_REUTERS-NEXT.JPG",
           "fullParagraphs": [
-            "The strongest El Niño event since modern records began in ​1950 is expected to persist well into next year, prolonging the risk of ⁠extreme heat, floods and droughts around the world, the World Meteorological Organisation (WMO) said on Thursday (December 3, 2026).",
-            "The UN weather agency said there was a near-100% chance that the supersized El Niño conditions would continue through March 2027, with the ‌probability remaining at 90% for February-April and 80% for March-May.",
-            "The naturally occurring weather phenomenon, linked to warming sea surface temperatures in the central and eastern Pacific Ocean which disrupt ‌rainfall and temperature patterns, is nearing its peak in December this year and January ‌2027, ⁠the WMO said.",
-            "However, its effects on global temperatures, rainfall patterns and marine ecosystems are expected ⁠to continue long after it begins to weaken — which WMO Secretary-General Celeste Saulo compared to a stone being dropped into a pond.",
-            "“The splash is over in a moment, but the ripples reach the shore much later. For El Niño, ​those ripples are drought in some regions ‌and floods in others, coupled with extreme heat in many parts of the world,” she said in a statement.",
-            "The agency said early action would be critical, warning that El Niño could push an additional 49 million people ‌into acute food insecurity by the end of 2027.",
-            "The phenomenon has already contributed to ​destructive floods and droughts that have damaged infrastructure, disrupted supply chains and strained economies in multiple regions, it said.",
-            "In South America, floods forced Peru and Ecuador ⁠to declare a state of emergency in hundreds of districts. Countries such as Fiji and Colombia have taken emergency measures and issued disaster declarations due to water shortages.",
-            "Water shortages were of particular concern, the ‌WMO’s chief of climate prediction services Wilfran Moufouma Okia said.",
-            "“If we take Fiji as an example, water shortages are already disrupting daily life. By the 20th of November, nearly 55,000 people were reported to be affected. Similar concerns have been reported in Papua New Guinea, Solomon Islands, Vanuatu, and Tonga,” he stated.",
-            "Sea surface temperatures in the central and eastern equatorial Pacific are forecast to average a record 3.6 degrees Celsius (6.5 degrees Fahrenheit) above normal between December and February next year. Subsurface waters ‌in parts of the equatorial Pacific are more than 8 C warmer than average.",
-            "Kamal Kishore, Special Representative of the ​UN Secretary-General for Disaster Risk Reduction, said that while there were encouraging signs that countries were better prepared than before for managing risks associated with El Niño, they needed ⁠to continue to react to its impact until the end of the year. “This is not a sprint; ⁠it’s a marathon,” he told reporters in Geneva."
+            "The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).",
+            "The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens.",
+            "The WMO weather and climate agency said there was a near-100% likelihood of El Nino conditions persisting through March, 90% through April and 80% through May.",
+            "“The strongest El Nino on record is turning an already overheated world into a planetary pressure cooker,” UN chief Antonio Guterres said in a statement.",
+            "“Its impacts will be felt long after it peaks, bringing more extreme heat and shifts in rainfall.",
+            "“We must stop fuelling the climate crisis with fossil fuels and start matching the warnings of science with the action and investment needed to protect lives.”",
+            "El Nino brings higher temperatures to much of the planet, with its impact compounding the effects of man-made climate change.",
+            "While El Nino typically peaks between November and February, the resulting spike in temperatures typically comes later.",
+            "The last El Nino contributed to making 2023 the second-hottest year on record and 2024 the all-time high.",
+            "This year is on track to be one of the hottest on record, with El Nino set to turn up the heat even more in 2027.",
+            "Global temperatures exceeded pre-industrial levels by more than 2C in November for the first time on record, according to data from Europe’s Copernicus climate monitoring programme analysed by AFP.",
+            "“The 2026/2027 El Nino has broken away from the rest of the pack. It is the strongest El Nino since the start of modern datasets in 1950,” WMO chief Celeste Saulo said."
           ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> The strongest El Niño event since modern records began in ​1950 is expected to persist well into next year, prolonging the risk of ⁠extreme heat, floods and droughts around the world, the World Meteorological Organisation (WMO) said on Thursday (December 3, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The UN weather agency said there was a near-100% chance that the supersized El Niño conditions would continue through March 2027, with the ‌probability remaining at 90% for February-April and 80% for March-May. The naturally occurring weather phenomenon, linked to warming sea surface temperatures in the central and eastern Pacific Ocean which disrupt ‌rainfall and temperature patterns, is nearing its peak in December this year and January ‌2027, ⁠the WMO said.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> “This is not a sprint; ⁠it’s a marathon,” he told reporters in Geneva.",
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens. The WMO weather and climate agency said there was a near-100% likelihood of El Nino conditions persisting through March, 90% through April and 80% through May.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> It is the strongest El Nino since the start of modern datasets in 1950,” WMO chief Celeste Saulo said.",
           "vocabList": [
             "Strongest",
-            "Expected",
-            "Prolonging",
-            "Droughts",
-            "Meteorological",
-            "Organisation"
-          ],
-          "summary": "The strongest El Niño event since modern records began in ​1950 is expected to persist well into next year, prolonging the risk of ⁠extreme heat, floods and droughts around the world, the World Meteorological Organisation (WMO) said on Thursday (December 3, 2026).",
-          "keyPoints": "• The strongest El Niño event since modern records began in ​1950 is expected to persist well into next year, prolonging the risk of ⁠extreme heat, floods and droughts around the world, the World Meteorological Organisation (WMO) said on Thursday (December 3, 2026).<br>• The UN weather agency said there was a near-100% chance that the supersized El Niño conditions would continue through March 2027, with the ‌probability remaining at 90% for February-April and 80% for March-May.<br>• The naturally occurring weather phenomenon, linked to warming sea surface temperatures in the central and eastern Pacific Ocean which disrupt ‌rainfall and temperature patterns, is nearing its peak in December this year and January ‌2027, ⁠the WMO said."
-        },
-        {
-          "category": "ir",
-          "categoryLabel": "🌐 International Relations",
-          "title": "Trump signs energy and infrastructure permitting Bill into law",
-          "link": "https://www.thehindu.com/news/international/trump-signs-energy-and-infrastructure-permitting-bill-into-law/article71774640.ece",
-          "pubDate": "Fri, 04 Dec 2026 01:54:10 +0530",
-          "dateIso": "2026-12-04",
-          "dateDisplay": "04 Dec 2026",
-          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/h9rx35/article71774641.ece/alternates/LANDSCAPE_1200/Trump_83162.jpg",
-          "fullParagraphs": [
-            "U.S. President Donald Trump signed a sweeping infrastructure permitting bill into law ​on Thursday (December 3, 2026), a measure meant to speed construction of energy ‌projects but which critics say weakens protections for the ​environment and sacred Native American sites.",
-            "The legislation would ⁠overhaul federal permitting by setting a two-year target for major environmental reviews, requiring agencies to coordinate approvals and imposing new deadlines ‌on government decisions.",
-            "The House of Representatives passed the legislation this week after Senate passage last week. This ‌capped a four-year effort to speed approvals for power ‌plants, ⁠transmission lines, data centers and other infrastructure projects ⁠to ease bottlenecks blamed for rising energy costs.",
-            "Mr. Trump, appearing at the Interior Department for the signing ceremony, said the new law represents the ​most significant regulatory overhaul in ‌years. He predicted, without providing evidence, that it will generate trillions of dollars in economic growth.",
-            "He said that the U.S. has been held back by regulatory red tape and ‌endless litigation. “All of that ends with the ​stroke of my pen,” he said.",
-            "The legislation would also expand transmission planning and development, require large ⁠data centers to pay more of the costs associated with the grid upgrades needed to serve them, and establish new “permit ‌certainty” provisions that limit circumstances under which approvals can be revoked or challenged in court.",
-            "The law could be one of the last major pieces of legislation passed by the Republican-controlled Congress before Democrats take over early in 2027.",
-            "House Democrats were split on the permitting legislation, with 46 ‌siding with a majority of Republicans to support final passage. The chamber’s ​Democratic leaders had urged members to vote against the Bill, arguing it weakened environmental review and ⁠tribal sovereignty while failing to guarantee approval of clean-energy projects.",
-            "Democrats were ⁠divided over two core constituencies: labor unions, which backed the bill as a source of jobs ‌and infrastructure investment, and environmental and tribal groups that opposed provisions they said would weaken longstanding safeguards for public ​lands, wildlife and cultural resources."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> President Donald Trump signed a sweeping infrastructure permitting bill into law ​on Thursday (December 3, 2026), a measure meant to speed construction of energy ‌projects but which critics say weakens protections for the ​environment and sacred Native American sites.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The legislation would ⁠overhaul federal permitting by setting a two-year target for major environmental reviews, requiring agencies to coordinate approvals and imposing new deadlines ‌on government decisions. The House of Representatives passed the legislation this week after Senate passage last week.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Democrats were ⁠divided over two core constituencies: labor unions, which backed the bill as a source of jobs ‌and infrastructure investment, and environmental and tribal groups that opposed provisions they said would weaken longstanding safeguards for public ​lands, wildlife and cultural resources.",
-          "vocabList": [
-            "President",
-            "Sweeping",
-            "Infrastructure",
-            "Permitting",
-            "Thursday",
-            "December"
-          ],
-          "summary": "U.S. President Donald Trump signed a sweeping infrastructure permitting bill into law ​on Thursday (December 3, 2026), a measure meant to speed construction of energy ‌projects but which critics say weakens protections for the ​environment and sacred Native American sites.",
-          "keyPoints": "• U.S. President Donald Trump signed a sweeping infrastructure permitting bill into law ​on Thursday (December 3, 2026), a measure meant to speed construction of energy ‌projects but which critics say weakens protections for the ​environment and sacred Native American sites.<br>• The legislation would ⁠overhaul federal permitting by setting a two-year target for major environmental reviews, requiring agencies to coordinate approvals and imposing new deadlines ‌on government decisions.<br>• The House of Representatives passed the legislation this week after Senate passage last week. This ‌capped a four-year effort to speed approvals for power ‌plants, ⁠transmission lines, data centers and other infrastructure projects ⁠to ease bottlenecks blamed for rising energy costs."
-        },
-        {
-          "category": "ir",
-          "categoryLabel": "🌐 International Relations",
-          "title": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
-          "link": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
-          "pubDate": "Fri, 04 Dec 2026 00:51:22 +0530",
-          "dateIso": "2026-12-04",
-          "dateDisplay": "04 Dec 2026",
-          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/43wxgw/article71774609.ece/alternates/LANDSCAPE_1200/2026-01-20T114637Z_745721807_RC2Z4JA8TQS0_RTRMADP_3_RUSSIA-LAVROV.JPG",
-          "fullParagraphs": [
-            "Russia ​summoned the envoys of Britain and France ‌on Thursday (December 3, 2026) over the transcript of ​an alleged phone call between British ⁠Prime Minister Andy Burnham and French President Emmanuel Macron about the war in Ukraine which London ‌and Paris said was a fake.",
-            "The Kremlin said the transcript ‌of the purported call was genuine ‌and ⁠showed that Paris and London ⁠wanted to keep Ukraine fighting for years and were planning for a nuclear clash with Russia.",
-            "The details ​of the alleged ‌call, which the Kremlin said took place on October 16, were widely reported in Russian state media.",
-            "The document appears to ‌have first been published in Japanese by ​an anonymous user on a U.S. online publishing platform called Medium, ⁠who offered no explanation as to how they had got the transcript or ‌why readers should believe it is authentic.",
-            "Reuters could not verify the authenticity or provenance of the transcript.",
-            "Maria Zakharova, a spokesperson for the Russian Foreign Ministry, was cited by the TASS state news ‌agency as saying Moscow would respond to the ​transcript with unspecified “practical decisions.”",
-            "An Elysee official said: “This is obviously a crude ⁠fake. Russian propaganda doesn’t deserve to be given ⁠publicity.”",
-            "A spokesperson for Mr. Burnham said the transcript was a fake and ‌said the British leader’s calls with international leaders were posted on the ​government’s website.",
-            "World / United Kingdom / France / Russia-Ukraine Crisis / Russia"
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> Russia ​summoned the envoys of Britain and France ‌on Thursday (December 3, 2026) over the transcript of ​an alleged phone call between British ⁠Prime Minister Andy Burnham and French President Emmanuel Macron about the war in Ukraine which London ‌and Paris said was a fake.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The Kremlin said the transcript ‌of the purported call was genuine ‌and ⁠showed that Paris and London ⁠wanted to keep Ukraine fighting for years and were planning for a nuclear clash with Russia. The details ​of the alleged ‌call, which the Kremlin said took place on October 16, were widely reported in Russian state media.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> World / United Kingdom / France / Russia-Ukraine Crisis / Russia",
-          "vocabList": [
-            "Summoned",
-            "Thursday",
+            "Recorded",
             "December",
-            "Transcript",
-            "President",
-            "Emmanuel"
-          ],
-          "summary": "Russia ​summoned the envoys of Britain and France ‌on Thursday (December 3, 2026) over the transcript of ​an alleged phone call between British ⁠Prime Minister Andy Burnham and French President Emmanuel Macron about the war in Ukraine which London ‌and Paris said was a fake.",
-          "keyPoints": "• Russia ​summoned the envoys of Britain and France ‌on Thursday (December 3, 2026) over the transcript of ​an alleged phone call between British ⁠Prime Minister Andy Burnham and French President Emmanuel Macron about the war in Ukraine which London ‌and Paris said was a fake.<br>• The Kremlin said the transcript ‌of the purported call was genuine ‌and ⁠showed that Paris and London ⁠wanted to keep Ukraine fighting for years and were planning for a nuclear clash with Russia.<br>• The details ​of the alleged ‌call, which the Kremlin said took place on October 16, were widely reported in Russian state media."
-        },
-        {
-          "category": "ir",
-          "categoryLabel": "🌐 International Relations",
-          "title": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
-          "link": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
-          "pubDate": "Thu, 03 Dec 2026 23:18:16 +0530",
-          "dateIso": "2026-12-04",
-          "dateDisplay": "04 Dec 2026",
-          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/shm671/article71774517.ece/alternates/LANDSCAPE_1200/2026-12-03T173906Z_1813827766_RC2H0PA2KOTY_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG",
-          "fullParagraphs": [
-            "Reinstated Nvidia CEO Jensen Huang conceded the likelihood on Thursday (December 3, 2026) that his company’s chips have been improperly smuggled but attributed the problem to a supply chain that is too complicated to track and insisted that the artificial intelligence giant never intentionally diverted its technology.",
-            "But he also said he had no evidence that a company tied to a Chinese woman with whom he had an extramarital affair had illegally smuggled Nvidia’s AI chips into China.",
-            "Mr. Huang’s testimony before the Senate Banking Committee was the latest development in an saga that, with its converging storylines of espionage, commerce and technology, has reverberated across Washington, Wall Street and Silicon Valley. It followed an earlier marathon closed-door interview that frustrated lawmakers and came one day after his company’s general counsel gave separate and contradictory testimony.",
-            "Senators of both parties forcefully pressed Mr. Huang on his close relationship with President Donald Trump, his acknowledged affair with Alice Huang, a businesswoman reported to be linked to Chinese intelligence, and the potential that the company’s high-powered AI chips have been illegally diverted to China.",
-            "Sen. Tim Scott, a South Carolina Republican and the committee’s chairman, set an aggressive tone early, saying, “We are here today because our national security was jeopardised.” Added Sen. Elizabeth Warren of Massachusetts, the panel’s top Democrat, “If it turns out that you have committed one or more crimes, including based on the testimony today, you should be prosecuted to the full extent of the law.”",
-            "Mr. Huang insisted to lawmakers that his company has complied with all U.S. export control laws and did not knowingly divert Nvidia’s high-powered computer chips to China. But he also acknowledged that computers with Nvidia chips have being smuggled into China as part of what he said was a complicated supply chain in which technology from multiple companies was ultimately sold to clouds or data centres.",
-            "ALSO WATCH Nvidia’s China chip row: Trump backs CEO, lawmakers raise alarm",
-            "“It’s somewhere down the road, from our customers’ customers’ customer,” Mr. Huang said.",
-            "He said the company had not found evidence that Megaspeed, where Alice Huang was a top executive, had smuggled Nvidia chips to China, but he said Nvidia was investigating. The Justice Department is also investigating.",
-            "He revealed on Thursday (December 3, 2026) that the chip giant had investigated shipments of its chips to Megaspeed, but the company blocked some of its efforts. Huang said its chips were typically included in computers shipped to data centers that were often kept in boxes for weeks or months before being set up.",
-            "“At some point — we got the impression they didn’t want us to look at all the boxes,” Mr. Huang said. The company’s top lawyer, Tim Teter, then put Megaspeed on a no-sale list, Huang said.",
-            "Jensen Huang acknowledged a relationship with Alice Huang but said that he did not believe her to be a spy or an intelligence asset and never provided sensitive information about Nvidia."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> Reinstated Nvidia CEO Jensen Huang conceded the likelihood on Thursday (December 3, 2026) that his company’s chips have been improperly smuggled but attributed the problem to a supply chain that is too complicated to track and insisted that the artificial intelligence giant never intentionally diverted its technology.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> But he also said he had no evidence that a company tied to a Chinese woman with whom he had an extramarital affair had illegally smuggled Nvidia’s AI chips into China. Huang’s testimony before the Senate Banking Committee was the latest development in an saga that, with its converging storylines of espionage, commerce and technology, has reverberated across Washington, Wall Street and Silicon Valley.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Jensen Huang acknowledged a relationship with Alice Huang but said that he did not believe her to be a spy or an intelligence asset and never provided sensitive information about Nvidia.",
-          "vocabList": [
-            "Reinstated",
-            "Conceded",
-            "Likelihood",
             "Thursday",
-            "December",
-            "Improperly"
+            "Naturally",
+            "Occurring"
           ],
-          "summary": "Reinstated Nvidia CEO Jensen Huang conceded the likelihood on Thursday (December 3, 2026) that his company’s chips have been improperly smuggled but attributed the problem to a supply chain that is too complicated to track and insisted that the artificial intelligence giant never intentionally diverted its technology.",
-          "keyPoints": "• Reinstated Nvidia CEO Jensen Huang conceded the likelihood on Thursday (December 3, 2026) that his company’s chips have been improperly smuggled but attributed the problem to a supply chain that is too complicated to track and insisted that the artificial intelligence giant never intentionally diverted its technology.<br>• But he also said he had no evidence that a company tied to a Chinese woman with whom he had an extramarital affair had illegally smuggled Nvidia’s AI chips into China.<br>• Mr. Huang’s testimony before the Senate Banking Committee was the latest development in an saga that, with its converging storylines of espionage, commerce and technology, has reverberated across Washington, Wall Street and Silicon Valley. It followed an earlier marathon closed-door interview that frustrated lawmakers and came one day after his company’s general counsel gave separate and contradictory testimony."
+          "summary": "The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).",
+          "keyPoints": "• The current El Nino, the strongest ever recorded, is set to peak in December-January and then run on well into 2027, the United Nations warned on Thursday (December 3, 2026).<br>• The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens.<br>• The WMO weather and climate agency said there was a near-100% likelihood of El Nino conditions persisting through March, 90% through April and 80% through May."
         },
         {
           "category": "scitech",
@@ -1643,6 +1691,33 @@
         {
           "category": "scitech",
           "categoryLabel": "🚀 Science, Tech & Environment",
+          "title": "Bastar rocks suggest earth’s earliest crust survived by melting anew",
+          "link": "https://www.thehindu.com/sci-tech/science/bastar-rocks-suggest-earth-earliest-crust-survived-melting-anew/article71772927.ece",
+          "pubDate": "Thu, 03 Dec 2026 17:28:09 +0530",
+          "dateIso": "2026-12-04",
+          "dateDisplay": "04 Dec 2026",
+          "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
+          "imageUrl": "https://th-i.thgim.com/public/sci-tech/science/2pkhqk/article71772922.ece/alternates/LANDSCAPE_1200/granite_1.jpg",
+          "fullParagraphs": [
+            "Researchers investigating the evolution of the earth’s early continental crust in Central Bastar, Chhattisgarh, have reported finding a type of granite that is likely to be around 3.6 billion years old — the oldest documented of its kind — as well as mineral grains about 3.86 billion years old. The discovery bolsters the view that the ancient rock may have melted, stabilised, and melted again to form newer rock rather than, as a competing view holds, being destroyed by a flood of new magma.",
+            "The study paper was published in the peer-reviewed journal Precambrian Research and involved scientists from the Indian Institute of Science Education and Research (IISER) in Kolkata, the University of Oslo in Norway, and the University of Johannesburg in South Africa.",
+            "The team reached its conclusions by analysing the chemistry of four rock bodies in the Central Bastar craton. An ancient, stable block of continental crust is called a craton and, in the case of Central Bastar, the researchers studied the Dalli, Kapsi, Bhanupratappur, and Kanker rock bodies. They separated zircon crystals from the bodies and dated them by uranium-lead decay. Zircon is a hardy mineral that locks in radioactive uranium, and can be used to estimate the age of a rock based on the principle that uranium turns into lead at a known rate. The ratio of the concentration of the two elements points to the crystal’s age."
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> Researchers investigating the evolution of the earth’s early continental crust in Central Bastar, Chhattisgarh, have reported finding a type of granite that is likely to be around 3.6 billion years old — the oldest documented of its kind — as well as mineral grains about 3.86 billion years old.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The discovery bolsters the view that the ancient rock may have melted, stabilised, and melted again to form newer rock rather than, as a competing view holds, being destroyed by a flood of new magma. The study paper was published in the peer-reviewed journal Precambrian Research and involved scientists from the Indian Institute of Science Education and Research (IISER) in Kolkata, the University of Oslo in Norway, and the University of Johannesburg in South Africa.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The ratio of the concentration of the two elements points to the crystal’s age.",
+          "vocabList": [
+            "Researchers",
+            "Investigating",
+            "Evolution",
+            "Continental",
+            "Chhattisgarh",
+            "Reported"
+          ],
+          "summary": "Researchers investigating the evolution of the earth’s early continental crust in Central Bastar, Chhattisgarh, have reported finding a type of granite that is likely to be around 3.6 billion years old — the oldest documented of its kind — as well as mineral grains about 3.86 billion years old. The discovery bolsters the view that the ancient rock may have melted, stabilised, and melted again to form newer rock rather than, as a competing view holds, being destroyed by a flood of new magma.",
+          "keyPoints": "• Researchers investigating the evolution of the earth’s early continental crust in Central Bastar, Chhattisgarh, have reported finding a type of granite that is likely to be around 3.6 billion years old — the oldest documented of its kind — as well as mineral grains about 3.86 billion years old. The discovery bolsters the view that the ancient rock may have melted, stabilised, and melted again to form newer rock rather than, as a competing view holds, being destroyed by a flood of new magma.<br>• The study paper was published in the peer-reviewed journal Precambrian Research and involved scientists from the Indian Institute of Science Education and Research (IISER) in Kolkata, the University of Oslo in Norway, and the University of Johannesburg in South Africa.<br>• The team reached its conclusions by analysing the chemistry of four rock bodies in the Central Bastar craton. An ancient, stable block of continental crust is called a craton and, in the case of Central Bastar, the researchers studied the Dalli, Kapsi, Bhanupratappur, and Kanker rock bodies. They separated zircon crystals from the bodies and dated them by uranium-lead decay. Zircon is a hardy mineral that locks in radioactive uranium, and can be used to estimate the age of a rock based on the principle that uranium turns into lead at a known rate. The ratio of the concentration of the two elements points to the crystal’s age."
+        },
+        {
+          "category": "scitech",
+          "categoryLabel": "🚀 Science, Tech & Environment",
           "title": "Chip Age Review: The hidden cost of the chip that runs our world",
           "link": "https://www.thehindu.com/sci-tech/technology/chip-age-review-the-hidden-cost-of-the-chip-that-runs-our-world/article71771764.ece",
           "pubDate": "Thu, 03 Dec 2026 15:46:07 +0530",
@@ -1703,69 +1778,6 @@
           ],
           "summary": "India’s eleventh round of National Health Accounts (NHA), covering 2023–24, records a decade of real achievement. Total health expenditure (THE) is estimated at ₹9,52,122 crore, or 3.29% of GDP and ₹6,801 per person. Government health expenditure rose from 28.6% of THE in 2013–14 to 43.5%, while out-of-pocket expenditure (OOPE) fell from 64.2% to 42.7%. These gains reflect sustained public investment. The report draws no policy conclusions and invites researchers to do so within the System of Health Accounts (SHA 2011) framework. This article takes up that invitation by looking at what the provider and financing matrices show about private hospitals, and at how financing might evolve to match the way Indians actually use hospital care.",
           "keyPoints": "• India’s eleventh round of National Health Accounts (NHA), covering 2023–24, records a decade of real achievement. Total health expenditure (THE) is estimated at ₹9,52,122 crore, or 3.29% of GDP and ₹6,801 per person. Government health expenditure rose from 28.6% of THE in 2013–14 to 43.5%, while out-of-pocket expenditure (OOPE) fell from 64.2% to 42.7%. These gains reflect sustained public investment. The report draws no policy conclusions and invites researchers to do so within the System of Health Accounts (SHA 2011) framework. This article takes up that invitation by looking at what the provider and financing matrices show about private hospitals, and at how financing might evolve to match the way Indians actually use hospital care.<br>• Current health expenditure (CHE) at private hospitals is ₹2,67,186 crore, or 31.9% of CHE, against ₹1,40,431 crore (16.8%) at government hospitals. Private hospitals account for about 65% of all hospital spending. The function-by-provider matrix adds detail: private general hospitals account for roughly 71% of inpatient curative spending and about 72% of specialised inpatient care, the closest NHA proxy for complex and tertiary treatment. Household surveys point the same way, with private facilities treating about 55% of hospitalisations other than childbirth.<br>• Spending is not the same as volume. Higher prices and a costlier mix of cases explain part of the private share, while government hospitals deliver a large share of childbirths, emergency care and free treatment at lower cost per patient. Both systems are indispensable. The accounts nonetheless make clear that a large part of India’s complex inpatient care now takes place in private hospitals."
-        },
-        {
-          "category": "scitech",
-          "categoryLabel": "🚀 Science, Tech & Environment",
-          "title": "U.S. tech giants release rare joint statement, support call for transition to higher digital security standards",
-          "link": "https://www.thehindu.com/sci-tech/technology/anthropic-others-support-us-post-quantum-encryption-guidance/article71771892.ece",
-          "pubDate": "Thu, 03 Dec 2026 14:58:57 +0530",
-          "dateIso": "2026-12-04",
-          "dateDisplay": "04 Dec 2026",
-          "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/7oq7mp/article71772470.ece/alternates/LANDSCAPE_1200/2026-12-03T062719Z_1205622257_RC264EALH0GU_RTRMADP_3_USA-AI-ENCRYPTION.JPG",
-          "fullParagraphs": [
-            "Anthropic, along with seven other American technology companies including Amazon, OpenAI, Google and Microsoft, made a rare joint statement, supporting the U.S. government’s call for federal operators to migrate to systems that can secure against attacks from future quantum computers.",
-            "The U.S. National Security Agency (NSA) issued an advisory on Wednesday (December 2, 2026) urging owners, operators and vendors of national security systems to immediately accelerate their transition to “quantum-resistant cryptography” following recent advances in cryptographic and mathematical research.",
-            "“We strongly support the guidance issued by the US government urging organisations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible,” the tech giants said in the statement on Wednesday (December 2, 2026).",
-            "Post-quantum cryptography refers to encryption and signature algorithms designed to stay secure against attacks from future quantum computers.",
-            "“We are working to support organisations and governments in implementing this change across the internet,” the statement said.",
-            "The statement came just a day after Anthropic released a set of theoretical papers on their work on lattice cryptography — a method of protecting data with complex encryption that uses mathematical problems considered to be unsolvable even by quantum computers – which raised questions on the future of post-quantum cryptography.",
-            "In its December 1 statement, Anthropic underscored that the results found in its papers have no “real-world consequences” for today’s security systems, but theoretically, the result from one paper is an algorithm that could solve some of the mathematical problems behind at least two “post-quantum” cryptographic standards published by the National Institute of Standards Technology (NIST).",
-            "“Frontier SI (artificial intelligence) companies have engaged with the US government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information,” the NSA statement said.",
-            "Three American government agencies, including the NSA, the Office of the National Cyber Director (ONCD) and the Cybersecurity and Infrastructure Security Agency (CISA), released a joint statement on December 2 warning that the latest AI frontier models are capable of solving “previously unsolved problems in the field of mathematics” and that this has a direct impact on digital security systems.",
-            "“Our current assessment, in consultation with these technology companies, is that recent SI (AI) advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI (AI) and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people in mind,” the statement added.",
-            "The U.S. government statement highlighted its ongoing “partnership and collaboration” with the leading American AI companies and its efforts to ensure that its digital ecosystems “are hardened and modernised to address the inevitable widespread use of” AI capabilities.",
-            "Anthropic’s theoretical papers points to a new approach which could potentially attack mathematical equations that are the basis for two post-quantum cryptography standards – ML-KEM (Module-Lattice-Based Key-Encapsulation Mechanism) and ML-DSA (Module-Lattice-Based Digital Signature Algorithm)."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> Anthropic, along with seven other American technology companies including Amazon, OpenAI, Google and Microsoft, made a rare joint statement, supporting the U.S.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> government’s call for federal operators to migrate to systems that can secure against attacks from future quantum computers. National Security Agency (NSA) issued an advisory on Wednesday (December 2, 2026) urging owners, operators and vendors of national security systems to immediately accelerate their transition to “quantum-resistant cryptography” following recent advances in cryptographic and mathematical research.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Anthropic’s theoretical papers points to a new approach which could potentially attack mathematical equations that are the basis for two post-quantum cryptography standards – ML-KEM (Module-Lattice-Based Key-Encapsulation Mechanism) and ML-DSA (Module-Lattice-Based Digital Signature Algorithm).",
-          "vocabList": [
-            "Anthropic",
-            "American",
-            "Technology",
-            "Companies",
-            "Microsoft",
-            "Supporting"
-          ],
-          "summary": "Anthropic, along with seven other American technology companies including Amazon, OpenAI, Google and Microsoft, made a rare joint statement, supporting the U.S. government’s call for federal operators to migrate to systems that can secure against attacks from future quantum computers.",
-          "keyPoints": "• Anthropic, along with seven other American technology companies including Amazon, OpenAI, Google and Microsoft, made a rare joint statement, supporting the U.S. government’s call for federal operators to migrate to systems that can secure against attacks from future quantum computers.<br>• The U.S. National Security Agency (NSA) issued an advisory on Wednesday (December 2, 2026) urging owners, operators and vendors of national security systems to immediately accelerate their transition to “quantum-resistant cryptography” following recent advances in cryptographic and mathematical research.<br>• “We strongly support the guidance issued by the US government urging organisations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible,” the tech giants said in the statement on Wednesday (December 2, 2026)."
-        },
-        {
-          "category": "scitech",
-          "categoryLabel": "🚀 Science, Tech & Environment",
-          "title": "The overstated buzz for Bandipur’s melanistic leopard cubs",
-          "link": "https://www.thehindu.com/sci-tech/energy-and-environment/the-overstated-buzz-for-bandipurs-melanistic-leopard-cubs/article71771948.ece",
-          "pubDate": "Thu, 03 Dec 2026 14:04:10 +0530",
-          "dateIso": "2026-12-04",
-          "dateDisplay": "04 Dec 2026",
-          "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/1di19f/article71771961.ece/alternates/LANDSCAPE_1200/istockphoto-2291382219-612x612.jpg",
-          "fullParagraphs": [
-            "For several weeks now, tourists to Karnataka’s Bandipur National Park have been sighting a trio of leopards — a mother and two cubs — with unusually dark rosette coats. One cub was distinct, with a glistening, uniformly black coat.",
-            "Melanistic leopards, a.k.a. black panthers, make headlines whenever they are sighted in India, but they are less rare than believed. According to the National Tiger Conservation Authority , they represent more than a tenth of the leopard population in India, per camera trap data.",
-            "National Centre for Biological Sciences, Bengaluru, molecular ecologist Uma Ramakrishnan said melanism is the result of a mutation in the “Agouti-signalling protein gene”. “So, when a leopard gets two misspelt copies of the gene, one from its mother and another from its father, he or she will be melanistic,” she told The Hindu ."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> For several weeks now, tourists to Karnataka’s Bandipur National Park have been sighting a trio of leopards — a mother and two cubs — with unusually dark rosette coats.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> One cub was distinct, with a glistening, uniformly black coat. black panthers, make headlines whenever they are sighted in India, but they are less rare than believed.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> “So, when a leopard gets two misspelt copies of the gene, one from its mother and another from its father, he or she will be melanistic,” she told The Hindu .",
-          "vocabList": [
-            "Tourists",
-            "Karnataka",
-            "Bandipur",
-            "Sighting",
-            "Leopards",
-            "Unusually"
-          ],
-          "summary": "For several weeks now, tourists to Karnataka’s Bandipur National Park have been sighting a trio of leopards — a mother and two cubs — with unusually dark rosette coats. One cub was distinct, with a glistening, uniformly black coat.",
-          "keyPoints": "• For several weeks now, tourists to Karnataka’s Bandipur National Park have been sighting a trio of leopards — a mother and two cubs — with unusually dark rosette coats. One cub was distinct, with a glistening, uniformly black coat.<br>• Melanistic leopards, a.k.a. black panthers, make headlines whenever they are sighted in India, but they are less rare than believed. According to the National Tiger Conservation Authority , they represent more than a tenth of the leopard population in India, per camera trap data.<br>• National Centre for Biological Sciences, Bengaluru, molecular ecologist Uma Ramakrishnan said melanism is the result of a mutation in the “Agouti-signalling protein gene”. “So, when a leopard gets two misspelt copies of the gene, one from its mother and another from its father, he or she will be melanistic,” she told The Hindu ."
         },
         {
           "category": "editorial",
@@ -3869,32 +3881,60 @@
       "id": "gk_04 Dec 2026_1",
       "cat": "🏛️ National & Polity",
       "date": "04 Dec 2026",
+      "qEn": "[04 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"In the bylanes of Prakash Nagar Extension in Begumpet, about 500 metres from Hyderabad’s old airport road, stands a three-storey b...\"?",
+      "qHi": "[04 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"In the bylanes of Prakash Nagar Extension in Begumpet, about 500 metres from Hyderabad’s old airport road, stands a three-storey b...\"?",
+      "qMr": "[04 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"In the bylanes of Prakash Nagar Extension in Begumpet, about 500 metres from Hyderabad’s old airport road, stands a three-storey b...\"?",
+      "optsEn": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel",
+        "When human eggs become big business"
+      ],
+      "optsHi": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel",
+        "When human eggs become big business"
+      ],
+      "optsMr": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel",
+        "When human eggs become big business"
+      ],
+      "ans": 3,
+      "explanation": "<strong>1. Core Context & Background:</strong> In the bylanes of Prakash Nagar Extension in Begumpet, about 500 metres from Hyderabad’s old airport road, stands a three-storey building with a white-and-grey facade.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Arched balconies and window openings break up its exterior, while patches of paint have peeled away in places. Behind the entrance are four cramped flats on each of its three floors.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Health officials, meanwhile, have questioned the absence of authorised medical supervision at the premises and are examining donor records and procurement practices at fertility clinics and ART (assisted reproductive technology) banks."
+    },
+    {
+      "id": "gk_04 Dec 2026_2",
+      "cat": "🏛️ National & Polity",
+      "date": "04 Dec 2026",
       "qEn": "[04 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Every morning, Musagalla Chinnimmi takes her two grandsons to school, brings them home, drops them off at tuition, and picks them ...\"?",
       "qHi": "[04 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Every morning, Musagalla Chinnimmi takes her two grandsons to school, brings them home, drops them off at tuition, and picks them ...\"?",
       "qMr": "[04 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Every morning, Musagalla Chinnimmi takes her two grandsons to school, brings them home, drops them off at tuition, and picks them ...\"?",
       "optsEn": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Andhra SRTC’s outsourced workers battle odds to keep the wheels moving",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Andhra SRTC’s outsourced workers battle odds to keep the wheels moving"
       ],
       "optsHi": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Andhra SRTC’s outsourced workers battle odds to keep the wheels moving",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Andhra SRTC’s outsourced workers battle odds to keep the wheels moving"
       ],
       "optsMr": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Andhra SRTC’s outsourced workers battle odds to keep the wheels moving",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Andhra SRTC’s outsourced workers battle odds to keep the wheels moving"
       ],
-      "ans": 2,
+      "ans": 3,
       "explanation": "<strong>1. Core Context & Background:</strong> Every morning, Musagalla Chinnimmi takes her two grandsons to school, brings them home, drops them off at tuition, and picks them up later—moving through everyday motions in near silence.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> More than 10 days after 34-year-old outsourced worker Yerradoddi Bharati was killed in an accident at the Rayachoti bus depot in Kadapa district, Chinnimmi is still struggling to come to terms with the loss of her daughter. “Since then, she has barely spoken to anyone.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> It was only after reaching the hospital that she realised that the accident had claimed her daughter’s life."
     },
     {
-      "id": "gk_04 Dec 2026_2",
+      "id": "gk_04 Dec 2026_3",
       "cat": "🏛️ National & Polity",
       "date": "04 Dec 2026",
       "qEn": "[04 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Captain Avhilash Rawat and his crew of an oil tanker have been named among the winners of the International Maritime Organisation ...\"?",
@@ -3903,135 +3943,107 @@
       "optsEn": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Indian ship captain, crew win ‘exceptional bravery’ awards for Red Sea rescue",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Indian ship captain, crew win ‘exceptional bravery’ awards for Red Sea rescue"
       ],
       "optsHi": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Indian ship captain, crew win ‘exceptional bravery’ awards for Red Sea rescue",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Indian ship captain, crew win ‘exceptional bravery’ awards for Red Sea rescue"
       ],
       "optsMr": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Indian ship captain, crew win ‘exceptional bravery’ awards for Red Sea rescue",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Indian ship captain, crew win ‘exceptional bravery’ awards for Red Sea rescue"
       ],
-      "ans": 2,
+      "ans": 3,
       "explanation": "<strong>1. Core Context & Background:</strong> Captain Avhilash Rawat and his crew of an oil tanker have been named among the winners of the International Maritime Organisation (IMO) 2024 Award for Exceptional Bravery at Sea for their “extraordinary courage” shown in a Red Sea rescue mission.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Captain Rawat and his crew were declared winners by the IMO on July 10 for the \"determination and endurance\" demonstrated while coordinating firefighting and damage control efforts to combat a fire that broke out after an anti-ship missile reportedly fired by Iranian-backed Houthi rebels struck their vessel 'Marlin Luanda' earlier this year. Captain Brijesh Nambiar and the crew of the Indian Navy ship INS Visakhapatnam have been conferred a Letter of Commendation for their support to the oil tanker when in distress.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Captain Rawat and his crew were nominated for the award by the Marshall Islands and, along with Captain Jorge Fernando Galaviz Fuentes and the crew of the tugboat Pemex Maya, nominated by Mexico, will receive their awards at the annual ceremony to be held at the IMO Headquarters in London on December 2, during the 109th session of the Maritime Security Committee."
     },
     {
-      "id": "gk_04 Dec 2026_3",
+      "id": "gk_04 Dec 2026_4",
       "cat": "🏛️ National & Polity",
       "date": "04 Dec 2026",
       "qEn": "[04 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"A 25-year-old sailor who died after a suspected drone attack on an Indian-flagged cargo vessel off the Oman coast near the Strait ...\"?",
       "qHi": "[04 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"A 25-year-old sailor who died after a suspected drone attack on an Indian-flagged cargo vessel off the Oman coast near the Strait ...\"?",
       "qMr": "[04 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"A 25-year-old sailor who died after a suspected drone attack on an Indian-flagged cargo vessel off the Oman coast near the Strait ...\"?",
       "optsEn": [
+        "Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan...",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel",
-        "Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan..."
+        "Inter-State Council Constitutional Review Panel"
       ],
       "optsHi": [
+        "Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan...",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel",
-        "Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan..."
+        "Inter-State Council Constitutional Review Panel"
       ],
       "optsMr": [
+        "Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan...",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel",
-        "Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan..."
+        "Inter-State Council Constitutional Review Panel"
       ],
-      "ans": 3,
+      "ans": 0,
       "explanation": "<strong>1. Core Context & Background:</strong> A 25-year-old sailor who died after a suspected drone attack on an Indian-flagged cargo vessel off the Oman coast near the Strait of Hormuz hailed from Gujarat’s Devbhumi Dwarka district, a relative of the vessel owner said on Wednesday (November 4, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Nahim Ajij Gandhar was among the 14 crew members on board the vessel, which was registered at Bedi port in Gujarat’s Jamnagar district. He said all the crew members were residents of Salaya.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Sumbhaniya said the MSV operated from Salaya, where he and his brother live."
     },
     {
-      "id": "gk_04 Dec 2026_4",
+      "id": "gk_04 Dec 2026_5",
       "cat": "🏛️ National & Polity",
       "date": "04 Dec 2026",
       "qEn": "[04 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Every few days, a trawler carrying Kumar from Odisha and Manoj from Tamil Nadu returns to Neendakara in Kollam, Keralam, its hold ...\"?",
       "qHi": "[04 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Every few days, a trawler carrying Kumar from Odisha and Manoj from Tamil Nadu returns to Neendakara in Kollam, Keralam, its hold ...\"?",
       "qMr": "[04 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Every few days, a trawler carrying Kumar from Odisha and Manoj from Tamil Nadu returns to Neendakara in Kollam, Keralam, its hold ...\"?",
       "optsEn": [
-        "The Stench of Death: the human and environmental cost of juvenile fishing",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "The Stench of Death: the human and environmental cost of juvenile fishing",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsHi": [
-        "The Stench of Death: the human and environmental cost of juvenile fishing",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "The Stench of Death: the human and environmental cost of juvenile fishing",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsMr": [
-        "The Stench of Death: the human and environmental cost of juvenile fishing",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "The Stench of Death: the human and environmental cost of juvenile fishing",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
-      "ans": 0,
+      "ans": 1,
       "explanation": "<strong>1. Core Context & Background:</strong> Every few days, a trawler carrying Kumar from Odisha and Manoj from Tamil Nadu returns to Neendakara in Kollam, Keralam, its hold heavy with the illicit haul of juvenile fish.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> For the crew, the hardest part of the voyage begins only after the boat docks—when the hatch to the ‘trash-fish’ hold is finally prised open. “When we climb down into the decomposing catch, a suffocating stench hits us first,” says Manoj.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Spotlight / Keralam / fishing industry / environmental issues"
     },
     {
-      "id": "gk_04 Dec 2026_5",
+      "id": "gk_04 Dec 2026_6",
       "cat": "🏛️ National & Polity",
       "date": "04 Dec 2026",
       "qEn": "[04 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"The Rajya Sabha passed the Delimitation Bill on Thursday (December 3, 2026), with 177 of the 242 members supporting it, paving the...\"?",
       "qHi": "[04 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"The Rajya Sabha passed the Delimitation Bill on Thursday (December 3, 2026), with 177 of the 242 members supporting it, paving the...\"?",
       "qMr": "[04 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"The Rajya Sabha passed the Delimitation Bill on Thursday (December 3, 2026), with 177 of the 242 members supporting it, paving the...\"?",
       "optsEn": [
+        "Delimitation Bill Parliament session: Key developments on Day 4",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel",
-        "Delimitation Bill Parliament session: Key developments on Day 4"
+        "Inter-State Council Constitutional Review Panel"
       ],
       "optsHi": [
+        "Delimitation Bill Parliament session: Key developments on Day 4",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel",
-        "Delimitation Bill Parliament session: Key developments on Day 4"
+        "Inter-State Council Constitutional Review Panel"
       ],
       "optsMr": [
+        "Delimitation Bill Parliament session: Key developments on Day 4",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel",
-        "Delimitation Bill Parliament session: Key developments on Day 4"
+        "Inter-State Council Constitutional Review Panel"
       ],
-      "ans": 3,
+      "ans": 0,
       "explanation": "<strong>1. Core Context & Background:</strong> The Rajya Sabha passed the Delimitation Bill on Thursday (December 3, 2026), with 177 of the 242 members supporting it, paving the way for redrawing Lok Sabha and Assembly constituency boundaries and implementing a 33% reservation for women in the Lok Sabha and State and Union Territory Assemblies.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> While 65 MPs voted against the bill, no abstentions were recorded in the Upper House of the Parliament. During the debate on the bill, Union Minister Kiren Rijiju took a swipe at independent member Kapil Sibal by referring to him as a ‘fake man’ as the latter expressed a desire to take up the matter before the court.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Shah also rejected the Opposition’s charge of horse-trading, saying those backing the bills have voted from their hearts in favour of women."
-    },
-    {
-      "id": "gk_04 Dec 2026_6",
-      "cat": "🏛️ National & Polity",
-      "date": "04 Dec 2026",
-      "qEn": "[04 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"“If schools are adopted, does that mean the children studying in them are being adopted too?” A bunch of children asking this ques...\"?",
-      "qHi": "[04 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"“If schools are adopted, does that mean the children studying in them are being adopted too?” A bunch of children asking this ques...\"?",
-      "qMr": "[04 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"“If schools are adopted, does that mean the children studying in them are being adopted too?” A bunch of children asking this ques...\"?",
-      "optsEn": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Adoption, merger or privatisation?: Karnataka’s plans for government schools spark...",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsHi": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Adoption, merger or privatisation?: Karnataka’s plans for government schools spark...",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsMr": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Adoption, merger or privatisation?: Karnataka’s plans for government schools spark...",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "ans": 1,
-      "explanation": "<strong>1. Core Context & Background:</strong> “If schools are adopted, does that mean the children studying in them are being adopted too?” A bunch of children asking this question in a social media post has gone viral in Karnataka.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> “If these schools are taken away from us, where will we go? If government schools shut down, who will provide us with uniforms, midday meals, shoes, and socks?<br><br><strong>3. Way Forward & Exam Conclusion:</strong> This is not the first time that the Karnataka government has brought in a government school adoption programme."
     },
     {
       "id": "gk_04 Dec 2026_7",
