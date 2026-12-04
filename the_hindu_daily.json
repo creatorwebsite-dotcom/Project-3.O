@@ -1,12 +1,12 @@
 {
-  "updatedAt": "05 Dec 2026, 02:58 AM IST",
+  "updatedAt": "05 Dec 2026, 04:14 AM IST",
   "currentDateIso": "2026-12-05",
   "currentDateDisplay": "05 Dec 2026",
   "availableDates": [
     {
       "dateIso": "2026-12-05",
       "dateDisplay": "05 Dec 2026",
-      "updatedAt": "05 Dec 2026, 02:58 AM IST",
+      "updatedAt": "05 Dec 2026, 04:14 AM IST",
       "articleCount": 30
     },
     {
@@ -23,9 +23,105 @@
     }
   ],
   "hookLine1": "The Hindu Printed Broadsheet & Editorial Digest (05 Dec 2026)",
-  "hookLine2": "100% In-App Full Newspaper Pages & Deep Editorial Analysis • Updated: 05 Dec 2026, 02:58 AM IST",
+  "hookLine2": "100% In-App Full Newspaper Pages & Deep Editorial Analysis • Updated: 05 Dec 2026, 04:14 AM IST",
   "totalArticles": 30,
   "articles": [
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Co-ordination between police, prosecution key to ensure justice for poor: Panchkula CP",
+      "link": "https://www.thehindu.com/news/national/haryana/co-ordination-between-police-prosecution-key-to-ensure-justice-for-poor-panchkula-cp/article71777894.ece",
+      "pubDate": "Sat, 05 Dec 2026 04:08:02 +0530",
+      "dateIso": "2026-12-05",
+      "dateDisplay": "05 Dec 2026",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+      "fullParagraphs": [
+        "No power in the world can stop the poor from getting justice if the police and prosecution work in close coordination, Panchkula Police Commissioner Pankaj Nain said on Friday (December 4, 2026). He was speaking at a Police-Prosecution Interaction programme organised by the District Directorate of Prosecution.",
+        "“Our duty is to ensure justice to a victim. And justice cannot be delivered till the time the police and the prosecution want it to be delivered,” he said, adding that while the rich could afford good lawyers and use their resources and influence to secure favourable outcomes, the poor often struggled to get justice.",
+        "The programme was attended by Public Prosecutors posted in the district courts at Panchkula and Kalka, along with Assistant Commissioners of Police, Station House Officers and police post in-charges.",
+        "District Attorney Anurag Hooda said, “the new criminal laws required the police and prosecution to function as a team”.",
+        "He expressed confidence that the interaction would strengthen coordination and help ensure timely filing of well-prepared charge sheets and improve conviction rates. Deputy Commissioner of Police Amrender Singh also emphasised the need for institutional coordination, effective communication and timely sharing of information to ensure that cases were properly investigated and presented before courts.",
+        "Social worker and entrepreneur Inderjeet Aulakh spoke about crimes against women and children and the need for sensitive, victim-centric support. She said assistance to victims should extend beyond legal proceedings to include care, rehabilitation and support. She also shared her vision for a proposed initiative, ‘Victims’ Guide – Rehabilitation & Support Centre’.",
+        "Deputy Director of Prosecution Manjeet Singh stressed the importance of quality investigation, consultation with prosecutors before filing charge sheets, and special care in cases registered under the Narcotic Drugs and Psychotropic Substances (NDPS) Act. He urged investigating officers to “discuss cases with the concerned prosecutors before filing charge sheets so that shortcomings in investigations could be identified and addressed in time”, enabling the prosecution to present “stronger cases” before courts.",
+        "He also underlined the importance of crime prevention and rehabilitation of victims."
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> No power in the world can stop the poor from getting justice if the police and prosecution work in close coordination, Panchkula Police Commissioner Pankaj Nain said on Friday (December 4, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> He was speaking at a Police-Prosecution Interaction programme organised by the District Directorate of Prosecution. “Our duty is to ensure justice to a victim.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> He also underlined the importance of crime prevention and rehabilitation of victims.",
+      "vocabList": [
+        "Prosecution",
+        "Coordination",
+        "Panchkula",
+        "Commissioner",
+        "December",
+        "Speaking"
+      ],
+      "summary": "No power in the world can stop the poor from getting justice if the police and prosecution work in close coordination, Panchkula Police Commissioner Pankaj Nain said on Friday (December 4, 2026). He was speaking at a Police-Prosecution Interaction programme organised by the District Directorate of Prosecution.",
+      "keyPoints": "• No power in the world can stop the poor from getting justice if the police and prosecution work in close coordination, Panchkula Police Commissioner Pankaj Nain said on Friday (December 4, 2026). He was speaking at a Police-Prosecution Interaction programme organised by the District Directorate of Prosecution.<br>• “Our duty is to ensure justice to a victim. And justice cannot be delivered till the time the police and the prosecution want it to be delivered,” he said, adding that while the rich could afford good lawyers and use their resources and influence to secure favourable outcomes, the poor often struggled to get justice.<br>• The programme was attended by Public Prosecutors posted in the district courts at Panchkula and Kalka, along with Assistant Commissioners of Police, Station House Officers and police post in-charges."
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "UPPSC exam row: Aspirants hold candle march as postponement demand goes unheard",
+      "link": "https://www.thehindu.com/news/national/uttar-pradesh/uppsc-exam-row-aspirants-hold-candle-march-as-postponement-demand-goes-unheard/article71778303.ece",
+      "pubDate": "Sat, 05 Dec 2026 03:45:40 +0530",
+      "dateIso": "2026-12-05",
+      "dateDisplay": "05 Dec 2026",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/5hd4oe/article71778953.ece/alternates/LANDSCAPE_1200/candle%20march.jpg",
+      "fullParagraphs": [
+        "Uttar Pradesh Public Service Commission (UPPSC) aspirants on Friday evening (December 4, 2026) held a candle march in Prayagraj to protest against the Commission’s refusal to defer the UPPSC Provincial Civil Service (PCS) Preliminary Examination 2026 scheduled for Sunday (December 6, 2026).",
+        "The Allahabad High Court on Friday (December 4, 2026) refused to stay or postpone the PCS premlims amid protests over the recruitment process. Apiransts have alleged that the exams are being conducted without clarifying reservation rules which could entangle the selection process in future legal disputes.",
+        "“The Uttar Pradesh Public Service Commission (UPPSC) will conduct the PCS Preliminary Examination-2026 on its originally scheduled date of December 6. According to information provided by the Commission, the Allahabad High Court, after hearing Writ Petition No. 20518/2026 (Ashish Chaudhary vs State of UP and Others), filed in connection with the examination scheduled for December 6, declined to stay its conduct,” read an official statement by the State government.",
+        "The examination is scheduled to be held across all 75 districts of Uttar Pradesh. The Commission has already issued admit cards to the candidates, it added, urging candidates to not pay heed to any rumours.",
+        "In a related development, Uttar Pradesh Chief Minister Yogi Adityanath on Friday (December 4, 2026) held a high-level review meeting regarding competitive examinations and law and order. All senior officers including Chief Secretary, DGP, UPPSC Chairman were present.",
+        "The CM clarified that the fairness of the examination is a top priority and that under no circumstances should the faith and dignity of the candidates be compromised. All officials should ensure a peaceful and safe conduct of the examination with constant monitoring and full responsibility, he added.",
+        "ALSO WATCH UPPSC Row Explained: Why Allahabad HC cancelled 3 exam results & why aspirants are protesting"
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> Uttar Pradesh Public Service Commission (UPPSC) aspirants on Friday evening (December 4, 2026) held a candle march in Prayagraj to protest against the Commission’s refusal to defer the UPPSC Provincial Civil Service (PCS) Preliminary Examination 2026 scheduled for Sunday (December 6, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The Allahabad High Court on Friday (December 4, 2026) refused to stay or postpone the PCS premlims amid protests over the recruitment process. Apiransts have alleged that the exams are being conducted without clarifying reservation rules which could entangle the selection process in future legal disputes.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> ALSO WATCH UPPSC Row Explained: Why Allahabad HC cancelled 3 exam results & why aspirants are protesting",
+      "vocabList": [
+        "Commission",
+        "Aspirants",
+        "December",
+        "Prayagraj",
+        "Provincial",
+        "Preliminary"
+      ],
+      "summary": "Uttar Pradesh Public Service Commission (UPPSC) aspirants on Friday evening (December 4, 2026) held a candle march in Prayagraj to protest against the Commission’s refusal to defer the UPPSC Provincial Civil Service (PCS) Preliminary Examination 2026 scheduled for Sunday (December 6, 2026).",
+      "keyPoints": "• Uttar Pradesh Public Service Commission (UPPSC) aspirants on Friday evening (December 4, 2026) held a candle march in Prayagraj to protest against the Commission’s refusal to defer the UPPSC Provincial Civil Service (PCS) Preliminary Examination 2026 scheduled for Sunday (December 6, 2026).<br>• The Allahabad High Court on Friday (December 4, 2026) refused to stay or postpone the PCS premlims amid protests over the recruitment process. Apiransts have alleged that the exams are being conducted without clarifying reservation rules which could entangle the selection process in future legal disputes.<br>• “The Uttar Pradesh Public Service Commission (UPPSC) will conduct the PCS Preliminary Examination-2026 on its originally scheduled date of December 6. According to information provided by the Commission, the Allahabad High Court, after hearing Writ Petition No. 20518/2026 (Ashish Chaudhary vs State of UP and Others), filed in connection with the examination scheduled for December 6, declined to stay its conduct,” read an official statement by the State government."
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Kashmir Times’ YouTube, WhatsApp channels blocked in India, says editor",
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/kashmir-times-youtube-whatsapp-channels-blocked-in-india-says-editor/article71778428.ece",
+      "pubDate": "Sat, 05 Dec 2026 03:06:02 +0530",
+      "dateIso": "2026-12-05",
+      "dateDisplay": "05 Dec 2026",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/mn6u1l/article71778894.ece/alternates/LANDSCAPE_1200/PTI11_20_2025_000041B.jpg",
+      "fullParagraphs": [
+        "Editor of the Kashmir Times Anuradha Bhasin on Friday (December 4, 2026) said the government was “blocking” the news portal on several digital platforms, including YouTube, WhatsApp and its website.",
+        "Ms. Bhasin, who is operating from outside the country since 2022, said YouTube on Wednesday (December 2, 2026) informed the organisation that five of their videos weer blocked in India after “an order from the government related to national security or public order”.",
+        "“It looks like a coordinated attempt to silence us. When they demolish our platforms, we move to the next,” she added.",
+        "Ms. Bhasin also said the readers and audience informed them with screenshots that the Kashmir Times channel on YouTube was blocked. The message on YouTube channel reads: “This content is currently unavailable in this country because of an order from the government related to national security or public order”.",
+        "The WhatsApp channel of the news portal was suspended on Thursday (December 3, 2026), the editor said.",
+        "“We asked for a review, and it was rejected. WhatsApp gave no reason for the suspension or the rejection, and told us ‘no further review request is available’,” Ms. Bhasin said, adding “readers in J&K and across India told us they could not open our website”.",
+        "“The attempts to silence us are a validation of our work. This is not the first time someone has tried to silence us,” she added.",
+        "The Kashmir Times, one of the oldest English newspapers of J&K, was founded by prominent journalist Ved Bhasin in 1954. The newspaper’s print edition was suspended in 2021-2022 after relentless targeting and the organisation switched to digital platforms.",
+        "In 2025, the J&K Police launched an investigation after claiming that arms and ammunition were recovered from the new organisation’s Jammu office. However, the editors rejected the allegations as “designed to intimidate, to delegitimise and ultimately to silence” them."
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> Editor of the Kashmir Times Anuradha Bhasin on Friday (December 4, 2026) said the government was “blocking” the news portal on several digital platforms, including YouTube, WhatsApp and its website.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Bhasin, who is operating from outside the country since 2022, said YouTube on Wednesday (December 2, 2026) informed the organisation that five of their videos weer blocked in India after “an order from the government related to national security or public order”. “It looks like a coordinated attempt to silence us.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> However, the editors rejected the allegations as “designed to intimidate, to delegitimise and ultimately to silence” them.",
+      "vocabList": [
+        "Anuradha",
+        "December",
+        "Blocking",
+        "Platforms",
+        "Whatsapp",
+        "Operating"
+      ],
+      "summary": "Editor of the Kashmir Times Anuradha Bhasin on Friday (December 4, 2026) said the government was “blocking” the news portal on several digital platforms, including YouTube, WhatsApp and its website.",
+      "keyPoints": "• Editor of the Kashmir Times Anuradha Bhasin on Friday (December 4, 2026) said the government was “blocking” the news portal on several digital platforms, including YouTube, WhatsApp and its website.<br>• Ms. Bhasin, who is operating from outside the country since 2022, said YouTube on Wednesday (December 2, 2026) informed the organisation that five of their videos weer blocked in India after “an order from the government related to national security or public order”.<br>• “It looks like a coordinated attempt to silence us. When they demolish our platforms, we move to the next,” she added."
+    },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
@@ -119,100 +215,6 @@
       ],
       "summary": "The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling with the front portion of the train came undone while it was entering the railway yard at Moradabad station in Uttar Pradesh, officials said on Friday (December 4, 2026).",
       "keyPoints": "• The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling with the front portion of the train came undone while it was entering the railway yard at Moradabad station in Uttar Pradesh, officials said on Friday (December 4, 2026).<br>• The incident involving train number 12557, travelling from Anand Vihar Terminal in Delhi to Muzaffarpur Junction in Bihar, occurred near Kapoor Company bridge at around 5.30 p.m. on Thursday (December 3, 2026), leaving passengers stranded for nearly one-and-a-half hours, officials said.<br>• While the engine and the front portion of the train moved ahead, around 12 coaches got detached and remained behind, leaving passengers confused and alarmed."
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Integrate pan-India CCTV network, Amit Shah tells top police officers",
-      "link": "https://www.thehindu.com/news/national/integrate-pan-india-cctv-network-amit-shah-tells-top-police-officers/article71778463.ece",
-      "pubDate": "Sat, 05 Dec 2026 01:23:28 +0530",
-      "dateIso": "2026-12-05",
-      "dateDisplay": "05 Dec 2026",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "imageUrl": "https://th-i.thgim.com/public/news/national/p9oirm/article71778683.ece/alternates/LANDSCAPE_1200/IMG_5624.jpeg",
-      "fullParagraphs": [
-        "Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement of beat policing and strengthening of railway security infrastructure, while inaugurating the 61st annual Directors General of Police (DGPs) conference at Tirupati in Andhra Pradesh. He emphasised on effective beat policing for crime prevention, fight against narcotics and for promoting a people-friendly image of the police.",
-        "Prime Minister Narendra Modi will attend the conference, organised by the Intelligence Bureau (IB) on December 5 and 6 and participate in deliberations on key national security and policing issues. The theme of the conference this year is ‘Atmanirbhar Bharat: Strength, Security and Justice’.",
-        "In a departure from past practice, the conference introduced a new dress code for the country’s top police officers, replacing business suits with the traditional waistcoat-style jacket, commonly known as the Nehru jacket or Modi jacket.",
-        "National Security Adviser Ajit Doval, Ministers of State for Home Niyanand Rai, Bandi Sanjay Kumar, Union Home Secretary Govind Mohan, and Director, IB, Mahesh Dixit were present when the conference was inaugurated by Mr. Shah.",
-        "The conference is being attended by DGPs of States and Union Territories, heads of Central Armed Police Force (CAPF), while 700 officers of various ranks are participating virtually. Heads of the Home Departments of States and Union Territories will also attend some of the sessions.",
-        "In his address, Mr. Shah underscored that over the past years , the conference has evolved into a vital platform for shaping national security policy. He further highlighted implementation of three Naveen Nyay Sanhitas (new criminal laws) as a major step towards strengthening of the criminal justice system, whereby speedy justice is being delivered to citizens. He said the achievements included technological modernisation in policing, setting up of Forensic Science Universities in 16 States, upgradation of Forensic Science Laboratories, extradition of fugitives and formation of uniform Anti Terrorist Squad (ATS) and Anti-Narcotics Task Force (ANTF) in all the States.",
-        "Setting up the agenda for future, Mr. Shah asked the participants to implement Quadrangular Security Grid in border areas, fight against narcotics to make the country drugs-free by 2029 and ensure the percolation of anti-terror policy PRAHAAR up to the police stations.",
-        "Mr. Shah conferred police medals for meritorious service to officers of the Intelligence Bureau and awarded trophies to the three best police stations — Narsingi in Telangana, New Ashok Nagar in Delhi and Bhadran in Gujarat.",
-        "On the first day of the conference, detailed discussions were held on the measures to counter the evolving counter-terrorism challenges and the efforts towards transforming police stations into a SMART citizen-centric hub. Over the next two days, other important issues would be discussed, including Vision Document 2047 for Policing, Vision Document on Narcotics Control (2026-2029), Transition Strategy in Post-Left Wing Extremism (LWE) Landscape, Assessing the Impact of Nyaya Sanhita after two years, Cyber Safe Bharat and Harnessing of Space Technology: Balancing Growth with National Security."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement of beat policing and strengthening of railway security infrastructure, while inaugurating the 61st annual Directors General of Police (DGPs) conference at Tirupati in Andhra Pradesh.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> He emphasised on effective beat policing for crime prevention, fight against narcotics and for promoting a people-friendly image of the police. Prime Minister Narendra Modi will attend the conference, organised by the Intelligence Bureau (IB) on December 5 and 6 and participate in deliberations on key national security and policing issues.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Over the next two days, other important issues would be discussed, including Vision Document 2047 for Policing, Vision Document on Narcotics Control (2026-2029), Transition Strategy in Post-Left Wing Extremism (LWE) Landscape, Assessing the Impact of Nyaya Sanhita after two years, Cyber Safe Bharat and Harnessing of Space Technology: Balancing Growth with National Security.",
-      "vocabList": [
-        "December",
-        "Integration",
-        "Enhancement",
-        "Policing",
-        "Strengthening",
-        "Security"
-      ],
-      "summary": "Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement of beat policing and strengthening of railway security infrastructure, while inaugurating the 61st annual Directors General of Police (DGPs) conference at Tirupati in Andhra Pradesh. He emphasised on effective beat policing for crime prevention, fight against narcotics and for promoting a people-friendly image of the police.",
-      "keyPoints": "• Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement of beat policing and strengthening of railway security infrastructure, while inaugurating the 61st annual Directors General of Police (DGPs) conference at Tirupati in Andhra Pradesh. He emphasised on effective beat policing for crime prevention, fight against narcotics and for promoting a people-friendly image of the police.<br>• Prime Minister Narendra Modi will attend the conference, organised by the Intelligence Bureau (IB) on December 5 and 6 and participate in deliberations on key national security and policing issues. The theme of the conference this year is ‘Atmanirbhar Bharat: Strength, Security and Justice’.<br>• In a departure from past practice, the conference introduced a new dress code for the country’s top police officers, replacing business suits with the traditional waistcoat-style jacket, commonly known as the Nehru jacket or Modi jacket."
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Delimitation Bills unmasked the real face of Congress: PM Modi",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/womens-bill-unmasked-the-real-face-of-congress-says-pm-modi/article71777241.ece",
-      "pubDate": "Sat, 05 Dec 2026 01:15:29 +0530",
-      "dateIso": "2026-12-05",
-      "dateDisplay": "05 Dec 2026",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/z8755z/article71777763.ece/alternates/LANDSCAPE_1200/20261204416L.jpg",
-      "fullParagraphs": [
-        "Accusing the Congress party of pursuing “obstructive politics”, Prime Minister Narendra Modi has said the recent Parliamentary session on the Delimitation Bills linked to operationalising women’s reservation has clearly left the party “unmasked”.",
-        "In his first public meeting after the passing of the Bills and the first public appearance outside of Delhi, Mr. Modi addressed a road show titled ‘Nari Shakti - Harathi’ in Tirupati on December 4, Friday, as a tribute to the women’s success in achieving 33% reservation.",
-        "Addressing a huge gathering comprising only women, he said, ‘’The Congress always stood for all the wrong things and had even taken pride in such acts.’’ He said the entire nation was fuming at the Congress party for being ‘anti-women’, when even the political parties that had opposed the Bill earlier came forward to support the same in the interest of women.",
-        "“(The) Congress is a friend of none. Its leader not only blamed the women parliamentarians for supporting the Bill, but also called them as ‘traitors’ — the political parties that stood by the Congress for two decades. They do not even follow democratic propriety if anyone stands against that family,” he said.",
-        "Attributing the successful passing of the delimitation Bills to the blessings of Lord Venkateswara and Goddess Padmavati, Mr. Modi also thanked the MPs from Andhra Pradesh for extending overwhelming support to the Bill.",
-        "He also recalled that it was the same State led by the Late N.T. Rama Rao that had given 9% political reservation to women in local bodies way back in 1986. “Since 1994, BJP has been demanding the same at every level,” he added.",
-        "“Be it the North, South, East or West, we will work for the entire country and the fruits of our actions will reach all. You know about Modi’s guarantee. Modi does what he says,” he asserted.",
-        "Hailing Chief Minister N. Chandrababu Naidu as a ‘visionary leader’, he appreciated Andhra Pradesh for being in the forefront in terms of developmental projects, welfare schemes and employment creation.",
-        "The Prime Minister promised that the Centre would work in tandem with the State government for taking forward the Visakhapatnam AI and Tech hub, the Polavaram irrigation project, Rayalaseema defence and industrial clusters and the Amaravati State capital project.",
-        "Chief Minister N. Chandrababu Naidu, Deputy Chief Minister K. Pawan Kalyan, Minister for HRD Nara Lokesh and other Union and State Ministers took part."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> Accusing the Congress party of pursuing “obstructive politics”, Prime Minister Narendra Modi has said the recent Parliamentary session on the Delimitation Bills linked to operationalising women’s reservation has clearly left the party “unmasked”.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> In his first public meeting after the passing of the Bills and the first public appearance outside of Delhi, Mr. Modi addressed a road show titled ‘Nari Shakti - Harathi’ in Tirupati on December 4, Friday, as a tribute to the women’s success in achieving 33% reservation.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Pawan Kalyan, Minister for HRD Nara Lokesh and other Union and State Ministers took part.",
-      "vocabList": [
-        "Accusing",
-        "Congress",
-        "Pursuing",
-        "Obstructive",
-        "Politics",
-        "Narendra"
-      ],
-      "summary": "Accusing the Congress party of pursuing “obstructive politics”, Prime Minister Narendra Modi has said the recent Parliamentary session on the Delimitation Bills linked to operationalising women’s reservation has clearly left the party “unmasked”.",
-      "keyPoints": "• Accusing the Congress party of pursuing “obstructive politics”, Prime Minister Narendra Modi has said the recent Parliamentary session on the Delimitation Bills linked to operationalising women’s reservation has clearly left the party “unmasked”.<br>• In his first public meeting after the passing of the Bills and the first public appearance outside of Delhi, Mr. Modi addressed a road show titled ‘Nari Shakti - Harathi’ in Tirupati on December 4, Friday, as a tribute to the women’s success in achieving 33% reservation.<br>• Addressing a huge gathering comprising only women, he said, ‘’The Congress always stood for all the wrong things and had even taken pride in such acts.’’ He said the entire nation was fuming at the Congress party for being ‘anti-women’, when even the political parties that had opposed the Bill earlier came forward to support the same in the interest of women."
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "37 encroachments cleared from Anna Nagar Zone",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/37-encroachments-cleared-from-anna-nagar-zone/article71777492.ece",
-      "pubDate": "Sat, 05 Dec 2026 01:06:55 +0530",
-      "dateIso": "2026-12-05",
-      "dateDisplay": "05 Dec 2026",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "imageUrl": "https://th-i.thgim.com/public/news/national/tamil-nadu/4a0adk/article71777488.ece/alternates/LANDSCAPE_1200/anna%20nagar%20shop%20eviction.jpg",
-      "fullParagraphs": [
-        "The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi. Ka. Park to Kilpauk Garden Road, on Friday.",
-        "The drive was carried out in the Anna Nagar Zone with the assistance of police personnel. Hoarding poles, footpath encroachments and unused street shops were removed from both sides of the road.",
-        "A team of 21 workers, along with two excavators, two small earthmovers, and three lorries, was deployed for the operation. GCC officials, including the Assistant Commissioner, the zonal officer, and the engineering staff, participated in the drive."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Park to Kilpauk Garden Road, on Friday. The drive was carried out in the Anna Nagar Zone with the assistance of police personnel.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> GCC officials, including the Assistant Commissioner, the zonal officer, and the engineering staff, participated in the drive.",
-      "vocabList": [
-        "Corporation",
-        "Encroachments",
-        "Assistance",
-        "Personnel",
-        "Hoarding",
-        "Footpath"
-      ],
-      "summary": "The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi. Ka. Park to Kilpauk Garden Road, on Friday.",
-      "keyPoints": "• The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi. Ka. Park to Kilpauk Garden Road, on Friday.<br>• The drive was carried out in the Anna Nagar Zone with the assistance of police personnel. Hoarding poles, footpath encroachments and unused street shops were removed from both sides of the road.<br>• A team of 21 workers, along with two excavators, two small earthmovers, and three lorries, was deployed for the operation. GCC officials, including the Assistant Commissioner, the zonal officer, and the engineering staff, participated in the drive."
     },
     {
       "category": "economy",
@@ -423,6 +425,32 @@
     {
       "category": "ir",
       "categoryLabel": "🌐 International Relations",
+      "title": "Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC",
+      "link": "https://www.thehindu.com/news/international/tanker-explodes-near-strait-of-hormuz-as-us-strikes-iranian-sea-drone-irgc/article71778821.ece",
+      "pubDate": "Sat, 05 Dec 2026 04:00:22 +0530",
+      "dateIso": "2026-12-05",
+      "dateDisplay": "05 Dec 2026",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/rie7vg/article71778958.ece/alternates/LANDSCAPE_1200/2026-12-04T202015Z_1211091269_RC221PAUS6GT_RTRMADP_3_IRAN-CRISIS-USA-NAVY.JPG",
+      "fullParagraphs": [
+        "Iran’s Revolutionary ​Guards ‌said that a tanker ​exploded ⁠while transferring oil to another ‌vessel in ‌what they described ‌as ⁠an ⁠unauthorized channel near the Strait ​of Hormuz, ‌Iran’s semi-official Mehr news agency reported ‌on Friday (December 4, 2026).",
+        "The U.S. ​military said earlier ⁠in the day that its ‌forces had struck an Iranian sea drone attempting ‌to lay ​mines in the Strait of ⁠Hormuz, the ⁠second such strike ‌in a week."
+      ],
+      "deepExplanation": "<strong>Detailed Editorial Analysis:</strong> Iran’s Revolutionary ​Guards ‌said that a tanker ​exploded ⁠while transferring oil to another ‌vessel in ‌what they described ‌as ⁠an ⁠unauthorized channel near the Strait ​of Hormuz, ‌Iran’s semi-official Mehr news agency reported ‌on Friday (December 4, 2026). The U.S. ​military said earlier ⁠in the day that its ‌forces had struck an Iranian sea drone attempting ‌to lay ​mines in the Strait of ⁠Hormuz, the ⁠second such strike ‌in a week.",
+      "vocabList": [
+        "Revolutionary",
+        "Exploded",
+        "Transferring",
+        "Described",
+        "Unauthorized",
+        "Reported"
+      ],
+      "summary": "Iran’s Revolutionary ​Guards ‌said that a tanker ​exploded ⁠while transferring oil to another ‌vessel in ‌what they described ‌as ⁠an ⁠unauthorized channel near the Strait ​of Hormuz, ‌Iran’s semi-official Mehr news agency reported ‌on Friday (December 4, 2026).",
+      "keyPoints": "• Iran’s Revolutionary ​Guards ‌said that a tanker ​exploded ⁠while transferring oil to another ‌vessel in ‌what they described ‌as ⁠an ⁠unauthorized channel near the Strait ​of Hormuz, ‌Iran’s semi-official Mehr news agency reported ‌on Friday (December 4, 2026).<br>• The U.S. ​military said earlier ⁠in the day that its ‌forces had struck an Iranian sea drone attempting ‌to lay ​mines in the Strait of ⁠Hormuz, the ⁠second such strike ‌in a week."
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
       "title": "At least 23 African migrants die after boat sinks off Tunisia",
       "link": "https://www.thehindu.com/news/international/several-african-migrants-die-after-boat-sinks-off-tunisia-updates/article71778822.ece",
       "pubDate": "Sat, 05 Dec 2026 02:35:16 +0530",
@@ -571,42 +599,6 @@
       ],
       "summary": "Iran's Revolutionary Guards ​navy said on Friday (December 4, 2026) ⁠that three oil tankers had struck naval mines in the Strait ‌of Hormuz since Thursday night (December 3, 2026), causing explosions ‌and fires that prevented them ‌from ⁠continuing their journey, ⁠Iranian state TV reported.",
       "keyPoints": "• Iran's Revolutionary Guards ​navy said on Friday (December 4, 2026) ⁠that three oil tankers had struck naval mines in the Strait ‌of Hormuz since Thursday night (December 3, 2026), causing explosions ‌and fires that prevented them ‌from ⁠continuing their journey, ⁠Iranian state TV reported.<br>• Two of the tankers were hit in waters north ​of Oman's ‌Khasab port and a third in waters off Musandam in the eastern part of the ‌strait, the Guards said, ​adding that two other tankers travelling alongside them ⁠were forced to turn back towards the Gulf.<br>• The statement did ‌not identify the vessels or provide further details. Reuters could not independently verify the report."
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Hezbollah will 'cut off' the hand of anyone who targets group: official",
-      "link": "https://www.thehindu.com/news/international/hezbollah-will-cut-off-the-hand-of-anyone-who-targets-group-official/article71778507.ece",
-      "pubDate": "Fri, 04 Dec 2026 23:22:18 +0530",
-      "dateIso": "2026-12-05",
-      "dateDisplay": "05 Dec 2026",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
-      "fullParagraphs": [
-        "Hezbollah official Wafiq Safa on Friday (December 4, 2026) threatened to \"cut off\" the hand of anyone who targets the party's members or weapons, after the Lebanese government decided to refer a case involving a shipment of explosives to an exceptional criminal court.",
-        "Lebanon's cabinet on Tuesday (December 1, 2026) referred the case, which involves a truck loaded with explosives belonging to Hezbollah that was seized in October while it was transporting them from eastern Lebanon towards Beirut.",
-        "The judiciary has charged 13 people in the case, including two men who were arrested on the scene and remain in custody.",
-        "The referral of the case touched off a showdown with Hezbollah, which has sent its supporters into the streets for four consecutive days to protest against the move, which it says is a capitulation to U.S. and Israeli pressure.",
-        "Speaking at a sit-in near the Prime Minister's office, Safa said \"we will cut off the hand that reaches out to harm the men of Hezbollah and the resistance\".",
-        "Safa, a powerful figure in the Iran-backed movement, criticised the \"unjust authorities that have criminalised the resistance and criminalised Hezbollah\".",
-        "Vowing to continue the confrontation, he said \"we have begun our moves and there is no turning back\".",
-        "Hezbollah had called on its supporters to gather in front of Lebanon's mosques after Friday noon prayers, \"in rejection of the decisions of the authorities, which are run from embassies and target their own people and their resistance\".",
-        "AFP photographers reported hundreds of supporters gathered at meeting points in Beirut and its southern suburbs.",
-        "Some supporters blocked roads, including a lane of the road leading to the airport, amid a heavy deployment of the army and security forces.",
-        "Long a dominant military and political force in Lebanon, Hezbollah emerged weakened from two successive wars with Israel since 2023, and the Lebanese government has approved a plan to disarm it.",
-        "The authorities are currently interrogating seven Hezbollah detainees, including five from a separate case."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> Hezbollah official Wafiq Safa on Friday (December 4, 2026) threatened to \"cut off\" the hand of anyone who targets the party's members or weapons, after the Lebanese government decided to refer a case involving a shipment of explosives to an exceptional criminal court.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Lebanon's cabinet on Tuesday (December 1, 2026) referred the case, which involves a truck loaded with explosives belonging to Hezbollah that was seized in October while it was transporting them from eastern Lebanon towards Beirut. The judiciary has charged 13 people in the case, including two men who were arrested on the scene and remain in custody.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The authorities are currently interrogating seven Hezbollah detainees, including five from a separate case.",
-      "vocabList": [
-        "Hezbollah",
-        "December",
-        "Threatened",
-        "Lebanese",
-        "Involving",
-        "Shipment"
-      ],
-      "summary": "Hezbollah official Wafiq Safa on Friday (December 4, 2026) threatened to \"cut off\" the hand of anyone who targets the party's members or weapons, after the Lebanese government decided to refer a case involving a shipment of explosives to an exceptional criminal court.",
-      "keyPoints": "• Hezbollah official Wafiq Safa on Friday (December 4, 2026) threatened to \"cut off\" the hand of anyone who targets the party's members or weapons, after the Lebanese government decided to refer a case involving a shipment of explosives to an exceptional criminal court.<br>• Lebanon's cabinet on Tuesday (December 1, 2026) referred the case, which involves a truck loaded with explosives belonging to Hezbollah that was seized in October while it was transporting them from eastern Lebanon towards Beirut.<br>• The judiciary has charged 13 people in the case, including two men who were arrested on the scene and remain in custody."
     },
     {
       "category": "scitech",
@@ -949,8 +941,104 @@
     "2026-12-05": {
       "dateIso": "2026-12-05",
       "dateDisplay": "05 Dec 2026",
-      "updatedAt": "05 Dec 2026, 02:58 AM IST",
+      "updatedAt": "05 Dec 2026, 04:14 AM IST",
       "articles": [
+        {
+          "category": "national",
+          "categoryLabel": "🏛️ National & Polity",
+          "title": "Co-ordination between police, prosecution key to ensure justice for poor: Panchkula CP",
+          "link": "https://www.thehindu.com/news/national/haryana/co-ordination-between-police-prosecution-key-to-ensure-justice-for-poor-panchkula-cp/article71777894.ece",
+          "pubDate": "Sat, 05 Dec 2026 04:08:02 +0530",
+          "dateIso": "2026-12-05",
+          "dateDisplay": "05 Dec 2026",
+          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+          "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+          "fullParagraphs": [
+            "No power in the world can stop the poor from getting justice if the police and prosecution work in close coordination, Panchkula Police Commissioner Pankaj Nain said on Friday (December 4, 2026). He was speaking at a Police-Prosecution Interaction programme organised by the District Directorate of Prosecution.",
+            "“Our duty is to ensure justice to a victim. And justice cannot be delivered till the time the police and the prosecution want it to be delivered,” he said, adding that while the rich could afford good lawyers and use their resources and influence to secure favourable outcomes, the poor often struggled to get justice.",
+            "The programme was attended by Public Prosecutors posted in the district courts at Panchkula and Kalka, along with Assistant Commissioners of Police, Station House Officers and police post in-charges.",
+            "District Attorney Anurag Hooda said, “the new criminal laws required the police and prosecution to function as a team”.",
+            "He expressed confidence that the interaction would strengthen coordination and help ensure timely filing of well-prepared charge sheets and improve conviction rates. Deputy Commissioner of Police Amrender Singh also emphasised the need for institutional coordination, effective communication and timely sharing of information to ensure that cases were properly investigated and presented before courts.",
+            "Social worker and entrepreneur Inderjeet Aulakh spoke about crimes against women and children and the need for sensitive, victim-centric support. She said assistance to victims should extend beyond legal proceedings to include care, rehabilitation and support. She also shared her vision for a proposed initiative, ‘Victims’ Guide – Rehabilitation & Support Centre’.",
+            "Deputy Director of Prosecution Manjeet Singh stressed the importance of quality investigation, consultation with prosecutors before filing charge sheets, and special care in cases registered under the Narcotic Drugs and Psychotropic Substances (NDPS) Act. He urged investigating officers to “discuss cases with the concerned prosecutors before filing charge sheets so that shortcomings in investigations could be identified and addressed in time”, enabling the prosecution to present “stronger cases” before courts.",
+            "He also underlined the importance of crime prevention and rehabilitation of victims."
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> No power in the world can stop the poor from getting justice if the police and prosecution work in close coordination, Panchkula Police Commissioner Pankaj Nain said on Friday (December 4, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> He was speaking at a Police-Prosecution Interaction programme organised by the District Directorate of Prosecution. “Our duty is to ensure justice to a victim.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> He also underlined the importance of crime prevention and rehabilitation of victims.",
+          "vocabList": [
+            "Prosecution",
+            "Coordination",
+            "Panchkula",
+            "Commissioner",
+            "December",
+            "Speaking"
+          ],
+          "summary": "No power in the world can stop the poor from getting justice if the police and prosecution work in close coordination, Panchkula Police Commissioner Pankaj Nain said on Friday (December 4, 2026). He was speaking at a Police-Prosecution Interaction programme organised by the District Directorate of Prosecution.",
+          "keyPoints": "• No power in the world can stop the poor from getting justice if the police and prosecution work in close coordination, Panchkula Police Commissioner Pankaj Nain said on Friday (December 4, 2026). He was speaking at a Police-Prosecution Interaction programme organised by the District Directorate of Prosecution.<br>• “Our duty is to ensure justice to a victim. And justice cannot be delivered till the time the police and the prosecution want it to be delivered,” he said, adding that while the rich could afford good lawyers and use their resources and influence to secure favourable outcomes, the poor often struggled to get justice.<br>• The programme was attended by Public Prosecutors posted in the district courts at Panchkula and Kalka, along with Assistant Commissioners of Police, Station House Officers and police post in-charges."
+        },
+        {
+          "category": "national",
+          "categoryLabel": "🏛️ National & Polity",
+          "title": "UPPSC exam row: Aspirants hold candle march as postponement demand goes unheard",
+          "link": "https://www.thehindu.com/news/national/uttar-pradesh/uppsc-exam-row-aspirants-hold-candle-march-as-postponement-demand-goes-unheard/article71778303.ece",
+          "pubDate": "Sat, 05 Dec 2026 03:45:40 +0530",
+          "dateIso": "2026-12-05",
+          "dateDisplay": "05 Dec 2026",
+          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/5hd4oe/article71778953.ece/alternates/LANDSCAPE_1200/candle%20march.jpg",
+          "fullParagraphs": [
+            "Uttar Pradesh Public Service Commission (UPPSC) aspirants on Friday evening (December 4, 2026) held a candle march in Prayagraj to protest against the Commission’s refusal to defer the UPPSC Provincial Civil Service (PCS) Preliminary Examination 2026 scheduled for Sunday (December 6, 2026).",
+            "The Allahabad High Court on Friday (December 4, 2026) refused to stay or postpone the PCS premlims amid protests over the recruitment process. Apiransts have alleged that the exams are being conducted without clarifying reservation rules which could entangle the selection process in future legal disputes.",
+            "“The Uttar Pradesh Public Service Commission (UPPSC) will conduct the PCS Preliminary Examination-2026 on its originally scheduled date of December 6. According to information provided by the Commission, the Allahabad High Court, after hearing Writ Petition No. 20518/2026 (Ashish Chaudhary vs State of UP and Others), filed in connection with the examination scheduled for December 6, declined to stay its conduct,” read an official statement by the State government.",
+            "The examination is scheduled to be held across all 75 districts of Uttar Pradesh. The Commission has already issued admit cards to the candidates, it added, urging candidates to not pay heed to any rumours.",
+            "In a related development, Uttar Pradesh Chief Minister Yogi Adityanath on Friday (December 4, 2026) held a high-level review meeting regarding competitive examinations and law and order. All senior officers including Chief Secretary, DGP, UPPSC Chairman were present.",
+            "The CM clarified that the fairness of the examination is a top priority and that under no circumstances should the faith and dignity of the candidates be compromised. All officials should ensure a peaceful and safe conduct of the examination with constant monitoring and full responsibility, he added.",
+            "ALSO WATCH UPPSC Row Explained: Why Allahabad HC cancelled 3 exam results & why aspirants are protesting"
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> Uttar Pradesh Public Service Commission (UPPSC) aspirants on Friday evening (December 4, 2026) held a candle march in Prayagraj to protest against the Commission’s refusal to defer the UPPSC Provincial Civil Service (PCS) Preliminary Examination 2026 scheduled for Sunday (December 6, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The Allahabad High Court on Friday (December 4, 2026) refused to stay or postpone the PCS premlims amid protests over the recruitment process. Apiransts have alleged that the exams are being conducted without clarifying reservation rules which could entangle the selection process in future legal disputes.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> ALSO WATCH UPPSC Row Explained: Why Allahabad HC cancelled 3 exam results & why aspirants are protesting",
+          "vocabList": [
+            "Commission",
+            "Aspirants",
+            "December",
+            "Prayagraj",
+            "Provincial",
+            "Preliminary"
+          ],
+          "summary": "Uttar Pradesh Public Service Commission (UPPSC) aspirants on Friday evening (December 4, 2026) held a candle march in Prayagraj to protest against the Commission’s refusal to defer the UPPSC Provincial Civil Service (PCS) Preliminary Examination 2026 scheduled for Sunday (December 6, 2026).",
+          "keyPoints": "• Uttar Pradesh Public Service Commission (UPPSC) aspirants on Friday evening (December 4, 2026) held a candle march in Prayagraj to protest against the Commission’s refusal to defer the UPPSC Provincial Civil Service (PCS) Preliminary Examination 2026 scheduled for Sunday (December 6, 2026).<br>• The Allahabad High Court on Friday (December 4, 2026) refused to stay or postpone the PCS premlims amid protests over the recruitment process. Apiransts have alleged that the exams are being conducted without clarifying reservation rules which could entangle the selection process in future legal disputes.<br>• “The Uttar Pradesh Public Service Commission (UPPSC) will conduct the PCS Preliminary Examination-2026 on its originally scheduled date of December 6. According to information provided by the Commission, the Allahabad High Court, after hearing Writ Petition No. 20518/2026 (Ashish Chaudhary vs State of UP and Others), filed in connection with the examination scheduled for December 6, declined to stay its conduct,” read an official statement by the State government."
+        },
+        {
+          "category": "national",
+          "categoryLabel": "🏛️ National & Polity",
+          "title": "Kashmir Times’ YouTube, WhatsApp channels blocked in India, says editor",
+          "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/kashmir-times-youtube-whatsapp-channels-blocked-in-india-says-editor/article71778428.ece",
+          "pubDate": "Sat, 05 Dec 2026 03:06:02 +0530",
+          "dateIso": "2026-12-05",
+          "dateDisplay": "05 Dec 2026",
+          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/mn6u1l/article71778894.ece/alternates/LANDSCAPE_1200/PTI11_20_2025_000041B.jpg",
+          "fullParagraphs": [
+            "Editor of the Kashmir Times Anuradha Bhasin on Friday (December 4, 2026) said the government was “blocking” the news portal on several digital platforms, including YouTube, WhatsApp and its website.",
+            "Ms. Bhasin, who is operating from outside the country since 2022, said YouTube on Wednesday (December 2, 2026) informed the organisation that five of their videos weer blocked in India after “an order from the government related to national security or public order”.",
+            "“It looks like a coordinated attempt to silence us. When they demolish our platforms, we move to the next,” she added.",
+            "Ms. Bhasin also said the readers and audience informed them with screenshots that the Kashmir Times channel on YouTube was blocked. The message on YouTube channel reads: “This content is currently unavailable in this country because of an order from the government related to national security or public order”.",
+            "The WhatsApp channel of the news portal was suspended on Thursday (December 3, 2026), the editor said.",
+            "“We asked for a review, and it was rejected. WhatsApp gave no reason for the suspension or the rejection, and told us ‘no further review request is available’,” Ms. Bhasin said, adding “readers in J&K and across India told us they could not open our website”.",
+            "“The attempts to silence us are a validation of our work. This is not the first time someone has tried to silence us,” she added.",
+            "The Kashmir Times, one of the oldest English newspapers of J&K, was founded by prominent journalist Ved Bhasin in 1954. The newspaper’s print edition was suspended in 2021-2022 after relentless targeting and the organisation switched to digital platforms.",
+            "In 2025, the J&K Police launched an investigation after claiming that arms and ammunition were recovered from the new organisation’s Jammu office. However, the editors rejected the allegations as “designed to intimidate, to delegitimise and ultimately to silence” them."
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> Editor of the Kashmir Times Anuradha Bhasin on Friday (December 4, 2026) said the government was “blocking” the news portal on several digital platforms, including YouTube, WhatsApp and its website.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Bhasin, who is operating from outside the country since 2022, said YouTube on Wednesday (December 2, 2026) informed the organisation that five of their videos weer blocked in India after “an order from the government related to national security or public order”. “It looks like a coordinated attempt to silence us.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> However, the editors rejected the allegations as “designed to intimidate, to delegitimise and ultimately to silence” them.",
+          "vocabList": [
+            "Anuradha",
+            "December",
+            "Blocking",
+            "Platforms",
+            "Whatsapp",
+            "Operating"
+          ],
+          "summary": "Editor of the Kashmir Times Anuradha Bhasin on Friday (December 4, 2026) said the government was “blocking” the news portal on several digital platforms, including YouTube, WhatsApp and its website.",
+          "keyPoints": "• Editor of the Kashmir Times Anuradha Bhasin on Friday (December 4, 2026) said the government was “blocking” the news portal on several digital platforms, including YouTube, WhatsApp and its website.<br>• Ms. Bhasin, who is operating from outside the country since 2022, said YouTube on Wednesday (December 2, 2026) informed the organisation that five of their videos weer blocked in India after “an order from the government related to national security or public order”.<br>• “It looks like a coordinated attempt to silence us. When they demolish our platforms, we move to the next,” she added."
+        },
         {
           "category": "national",
           "categoryLabel": "🏛️ National & Polity",
@@ -1044,100 +1132,6 @@
           ],
           "summary": "The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling with the front portion of the train came undone while it was entering the railway yard at Moradabad station in Uttar Pradesh, officials said on Friday (December 4, 2026).",
           "keyPoints": "• The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling with the front portion of the train came undone while it was entering the railway yard at Moradabad station in Uttar Pradesh, officials said on Friday (December 4, 2026).<br>• The incident involving train number 12557, travelling from Anand Vihar Terminal in Delhi to Muzaffarpur Junction in Bihar, occurred near Kapoor Company bridge at around 5.30 p.m. on Thursday (December 3, 2026), leaving passengers stranded for nearly one-and-a-half hours, officials said.<br>• While the engine and the front portion of the train moved ahead, around 12 coaches got detached and remained behind, leaving passengers confused and alarmed."
-        },
-        {
-          "category": "national",
-          "categoryLabel": "🏛️ National & Polity",
-          "title": "Integrate pan-India CCTV network, Amit Shah tells top police officers",
-          "link": "https://www.thehindu.com/news/national/integrate-pan-india-cctv-network-amit-shah-tells-top-police-officers/article71778463.ece",
-          "pubDate": "Sat, 05 Dec 2026 01:23:28 +0530",
-          "dateIso": "2026-12-05",
-          "dateDisplay": "05 Dec 2026",
-          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-          "imageUrl": "https://th-i.thgim.com/public/news/national/p9oirm/article71778683.ece/alternates/LANDSCAPE_1200/IMG_5624.jpeg",
-          "fullParagraphs": [
-            "Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement of beat policing and strengthening of railway security infrastructure, while inaugurating the 61st annual Directors General of Police (DGPs) conference at Tirupati in Andhra Pradesh. He emphasised on effective beat policing for crime prevention, fight against narcotics and for promoting a people-friendly image of the police.",
-            "Prime Minister Narendra Modi will attend the conference, organised by the Intelligence Bureau (IB) on December 5 and 6 and participate in deliberations on key national security and policing issues. The theme of the conference this year is ‘Atmanirbhar Bharat: Strength, Security and Justice’.",
-            "In a departure from past practice, the conference introduced a new dress code for the country’s top police officers, replacing business suits with the traditional waistcoat-style jacket, commonly known as the Nehru jacket or Modi jacket.",
-            "National Security Adviser Ajit Doval, Ministers of State for Home Niyanand Rai, Bandi Sanjay Kumar, Union Home Secretary Govind Mohan, and Director, IB, Mahesh Dixit were present when the conference was inaugurated by Mr. Shah.",
-            "The conference is being attended by DGPs of States and Union Territories, heads of Central Armed Police Force (CAPF), while 700 officers of various ranks are participating virtually. Heads of the Home Departments of States and Union Territories will also attend some of the sessions.",
-            "In his address, Mr. Shah underscored that over the past years , the conference has evolved into a vital platform for shaping national security policy. He further highlighted implementation of three Naveen Nyay Sanhitas (new criminal laws) as a major step towards strengthening of the criminal justice system, whereby speedy justice is being delivered to citizens. He said the achievements included technological modernisation in policing, setting up of Forensic Science Universities in 16 States, upgradation of Forensic Science Laboratories, extradition of fugitives and formation of uniform Anti Terrorist Squad (ATS) and Anti-Narcotics Task Force (ANTF) in all the States.",
-            "Setting up the agenda for future, Mr. Shah asked the participants to implement Quadrangular Security Grid in border areas, fight against narcotics to make the country drugs-free by 2029 and ensure the percolation of anti-terror policy PRAHAAR up to the police stations.",
-            "Mr. Shah conferred police medals for meritorious service to officers of the Intelligence Bureau and awarded trophies to the three best police stations — Narsingi in Telangana, New Ashok Nagar in Delhi and Bhadran in Gujarat.",
-            "On the first day of the conference, detailed discussions were held on the measures to counter the evolving counter-terrorism challenges and the efforts towards transforming police stations into a SMART citizen-centric hub. Over the next two days, other important issues would be discussed, including Vision Document 2047 for Policing, Vision Document on Narcotics Control (2026-2029), Transition Strategy in Post-Left Wing Extremism (LWE) Landscape, Assessing the Impact of Nyaya Sanhita after two years, Cyber Safe Bharat and Harnessing of Space Technology: Balancing Growth with National Security."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement of beat policing and strengthening of railway security infrastructure, while inaugurating the 61st annual Directors General of Police (DGPs) conference at Tirupati in Andhra Pradesh.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> He emphasised on effective beat policing for crime prevention, fight against narcotics and for promoting a people-friendly image of the police. Prime Minister Narendra Modi will attend the conference, organised by the Intelligence Bureau (IB) on December 5 and 6 and participate in deliberations on key national security and policing issues.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Over the next two days, other important issues would be discussed, including Vision Document 2047 for Policing, Vision Document on Narcotics Control (2026-2029), Transition Strategy in Post-Left Wing Extremism (LWE) Landscape, Assessing the Impact of Nyaya Sanhita after two years, Cyber Safe Bharat and Harnessing of Space Technology: Balancing Growth with National Security.",
-          "vocabList": [
-            "December",
-            "Integration",
-            "Enhancement",
-            "Policing",
-            "Strengthening",
-            "Security"
-          ],
-          "summary": "Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement of beat policing and strengthening of railway security infrastructure, while inaugurating the 61st annual Directors General of Police (DGPs) conference at Tirupati in Andhra Pradesh. He emphasised on effective beat policing for crime prevention, fight against narcotics and for promoting a people-friendly image of the police.",
-          "keyPoints": "• Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement of beat policing and strengthening of railway security infrastructure, while inaugurating the 61st annual Directors General of Police (DGPs) conference at Tirupati in Andhra Pradesh. He emphasised on effective beat policing for crime prevention, fight against narcotics and for promoting a people-friendly image of the police.<br>• Prime Minister Narendra Modi will attend the conference, organised by the Intelligence Bureau (IB) on December 5 and 6 and participate in deliberations on key national security and policing issues. The theme of the conference this year is ‘Atmanirbhar Bharat: Strength, Security and Justice’.<br>• In a departure from past practice, the conference introduced a new dress code for the country’s top police officers, replacing business suits with the traditional waistcoat-style jacket, commonly known as the Nehru jacket or Modi jacket."
-        },
-        {
-          "category": "national",
-          "categoryLabel": "🏛️ National & Polity",
-          "title": "Delimitation Bills unmasked the real face of Congress: PM Modi",
-          "link": "https://www.thehindu.com/news/national/andhra-pradesh/womens-bill-unmasked-the-real-face-of-congress-says-pm-modi/article71777241.ece",
-          "pubDate": "Sat, 05 Dec 2026 01:15:29 +0530",
-          "dateIso": "2026-12-05",
-          "dateDisplay": "05 Dec 2026",
-          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/z8755z/article71777763.ece/alternates/LANDSCAPE_1200/20261204416L.jpg",
-          "fullParagraphs": [
-            "Accusing the Congress party of pursuing “obstructive politics”, Prime Minister Narendra Modi has said the recent Parliamentary session on the Delimitation Bills linked to operationalising women’s reservation has clearly left the party “unmasked”.",
-            "In his first public meeting after the passing of the Bills and the first public appearance outside of Delhi, Mr. Modi addressed a road show titled ‘Nari Shakti - Harathi’ in Tirupati on December 4, Friday, as a tribute to the women’s success in achieving 33% reservation.",
-            "Addressing a huge gathering comprising only women, he said, ‘’The Congress always stood for all the wrong things and had even taken pride in such acts.’’ He said the entire nation was fuming at the Congress party for being ‘anti-women’, when even the political parties that had opposed the Bill earlier came forward to support the same in the interest of women.",
-            "“(The) Congress is a friend of none. Its leader not only blamed the women parliamentarians for supporting the Bill, but also called them as ‘traitors’ — the political parties that stood by the Congress for two decades. They do not even follow democratic propriety if anyone stands against that family,” he said.",
-            "Attributing the successful passing of the delimitation Bills to the blessings of Lord Venkateswara and Goddess Padmavati, Mr. Modi also thanked the MPs from Andhra Pradesh for extending overwhelming support to the Bill.",
-            "He also recalled that it was the same State led by the Late N.T. Rama Rao that had given 9% political reservation to women in local bodies way back in 1986. “Since 1994, BJP has been demanding the same at every level,” he added.",
-            "“Be it the North, South, East or West, we will work for the entire country and the fruits of our actions will reach all. You know about Modi’s guarantee. Modi does what he says,” he asserted.",
-            "Hailing Chief Minister N. Chandrababu Naidu as a ‘visionary leader’, he appreciated Andhra Pradesh for being in the forefront in terms of developmental projects, welfare schemes and employment creation.",
-            "The Prime Minister promised that the Centre would work in tandem with the State government for taking forward the Visakhapatnam AI and Tech hub, the Polavaram irrigation project, Rayalaseema defence and industrial clusters and the Amaravati State capital project.",
-            "Chief Minister N. Chandrababu Naidu, Deputy Chief Minister K. Pawan Kalyan, Minister for HRD Nara Lokesh and other Union and State Ministers took part."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> Accusing the Congress party of pursuing “obstructive politics”, Prime Minister Narendra Modi has said the recent Parliamentary session on the Delimitation Bills linked to operationalising women’s reservation has clearly left the party “unmasked”.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> In his first public meeting after the passing of the Bills and the first public appearance outside of Delhi, Mr. Modi addressed a road show titled ‘Nari Shakti - Harathi’ in Tirupati on December 4, Friday, as a tribute to the women’s success in achieving 33% reservation.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Pawan Kalyan, Minister for HRD Nara Lokesh and other Union and State Ministers took part.",
-          "vocabList": [
-            "Accusing",
-            "Congress",
-            "Pursuing",
-            "Obstructive",
-            "Politics",
-            "Narendra"
-          ],
-          "summary": "Accusing the Congress party of pursuing “obstructive politics”, Prime Minister Narendra Modi has said the recent Parliamentary session on the Delimitation Bills linked to operationalising women’s reservation has clearly left the party “unmasked”.",
-          "keyPoints": "• Accusing the Congress party of pursuing “obstructive politics”, Prime Minister Narendra Modi has said the recent Parliamentary session on the Delimitation Bills linked to operationalising women’s reservation has clearly left the party “unmasked”.<br>• In his first public meeting after the passing of the Bills and the first public appearance outside of Delhi, Mr. Modi addressed a road show titled ‘Nari Shakti - Harathi’ in Tirupati on December 4, Friday, as a tribute to the women’s success in achieving 33% reservation.<br>• Addressing a huge gathering comprising only women, he said, ‘’The Congress always stood for all the wrong things and had even taken pride in such acts.’’ He said the entire nation was fuming at the Congress party for being ‘anti-women’, when even the political parties that had opposed the Bill earlier came forward to support the same in the interest of women."
-        },
-        {
-          "category": "national",
-          "categoryLabel": "🏛️ National & Polity",
-          "title": "37 encroachments cleared from Anna Nagar Zone",
-          "link": "https://www.thehindu.com/news/national/tamil-nadu/37-encroachments-cleared-from-anna-nagar-zone/article71777492.ece",
-          "pubDate": "Sat, 05 Dec 2026 01:06:55 +0530",
-          "dateIso": "2026-12-05",
-          "dateDisplay": "05 Dec 2026",
-          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-          "imageUrl": "https://th-i.thgim.com/public/news/national/tamil-nadu/4a0adk/article71777488.ece/alternates/LANDSCAPE_1200/anna%20nagar%20shop%20eviction.jpg",
-          "fullParagraphs": [
-            "The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi. Ka. Park to Kilpauk Garden Road, on Friday.",
-            "The drive was carried out in the Anna Nagar Zone with the assistance of police personnel. Hoarding poles, footpath encroachments and unused street shops were removed from both sides of the road.",
-            "A team of 21 workers, along with two excavators, two small earthmovers, and three lorries, was deployed for the operation. GCC officials, including the Assistant Commissioner, the zonal officer, and the engineering staff, participated in the drive."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Park to Kilpauk Garden Road, on Friday. The drive was carried out in the Anna Nagar Zone with the assistance of police personnel.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> GCC officials, including the Assistant Commissioner, the zonal officer, and the engineering staff, participated in the drive.",
-          "vocabList": [
-            "Corporation",
-            "Encroachments",
-            "Assistance",
-            "Personnel",
-            "Hoarding",
-            "Footpath"
-          ],
-          "summary": "The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi. Ka. Park to Kilpauk Garden Road, on Friday.",
-          "keyPoints": "• The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi. Ka. Park to Kilpauk Garden Road, on Friday.<br>• The drive was carried out in the Anna Nagar Zone with the assistance of police personnel. Hoarding poles, footpath encroachments and unused street shops were removed from both sides of the road.<br>• A team of 21 workers, along with two excavators, two small earthmovers, and three lorries, was deployed for the operation. GCC officials, including the Assistant Commissioner, the zonal officer, and the engineering staff, participated in the drive."
         },
         {
           "category": "economy",
@@ -1348,6 +1342,32 @@
         {
           "category": "ir",
           "categoryLabel": "🌐 International Relations",
+          "title": "Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC",
+          "link": "https://www.thehindu.com/news/international/tanker-explodes-near-strait-of-hormuz-as-us-strikes-iranian-sea-drone-irgc/article71778821.ece",
+          "pubDate": "Sat, 05 Dec 2026 04:00:22 +0530",
+          "dateIso": "2026-12-05",
+          "dateDisplay": "05 Dec 2026",
+          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/rie7vg/article71778958.ece/alternates/LANDSCAPE_1200/2026-12-04T202015Z_1211091269_RC221PAUS6GT_RTRMADP_3_IRAN-CRISIS-USA-NAVY.JPG",
+          "fullParagraphs": [
+            "Iran’s Revolutionary ​Guards ‌said that a tanker ​exploded ⁠while transferring oil to another ‌vessel in ‌what they described ‌as ⁠an ⁠unauthorized channel near the Strait ​of Hormuz, ‌Iran’s semi-official Mehr news agency reported ‌on Friday (December 4, 2026).",
+            "The U.S. ​military said earlier ⁠in the day that its ‌forces had struck an Iranian sea drone attempting ‌to lay ​mines in the Strait of ⁠Hormuz, the ⁠second such strike ‌in a week."
+          ],
+          "deepExplanation": "<strong>Detailed Editorial Analysis:</strong> Iran’s Revolutionary ​Guards ‌said that a tanker ​exploded ⁠while transferring oil to another ‌vessel in ‌what they described ‌as ⁠an ⁠unauthorized channel near the Strait ​of Hormuz, ‌Iran’s semi-official Mehr news agency reported ‌on Friday (December 4, 2026). The U.S. ​military said earlier ⁠in the day that its ‌forces had struck an Iranian sea drone attempting ‌to lay ​mines in the Strait of ⁠Hormuz, the ⁠second such strike ‌in a week.",
+          "vocabList": [
+            "Revolutionary",
+            "Exploded",
+            "Transferring",
+            "Described",
+            "Unauthorized",
+            "Reported"
+          ],
+          "summary": "Iran’s Revolutionary ​Guards ‌said that a tanker ​exploded ⁠while transferring oil to another ‌vessel in ‌what they described ‌as ⁠an ⁠unauthorized channel near the Strait ​of Hormuz, ‌Iran’s semi-official Mehr news agency reported ‌on Friday (December 4, 2026).",
+          "keyPoints": "• Iran’s Revolutionary ​Guards ‌said that a tanker ​exploded ⁠while transferring oil to another ‌vessel in ‌what they described ‌as ⁠an ⁠unauthorized channel near the Strait ​of Hormuz, ‌Iran’s semi-official Mehr news agency reported ‌on Friday (December 4, 2026).<br>• The U.S. ​military said earlier ⁠in the day that its ‌forces had struck an Iranian sea drone attempting ‌to lay ​mines in the Strait of ⁠Hormuz, the ⁠second such strike ‌in a week."
+        },
+        {
+          "category": "ir",
+          "categoryLabel": "🌐 International Relations",
           "title": "At least 23 African migrants die after boat sinks off Tunisia",
           "link": "https://www.thehindu.com/news/international/several-african-migrants-die-after-boat-sinks-off-tunisia-updates/article71778822.ece",
           "pubDate": "Sat, 05 Dec 2026 02:35:16 +0530",
@@ -1496,42 +1516,6 @@
           ],
           "summary": "Iran's Revolutionary Guards ​navy said on Friday (December 4, 2026) ⁠that three oil tankers had struck naval mines in the Strait ‌of Hormuz since Thursday night (December 3, 2026), causing explosions ‌and fires that prevented them ‌from ⁠continuing their journey, ⁠Iranian state TV reported.",
           "keyPoints": "• Iran's Revolutionary Guards ​navy said on Friday (December 4, 2026) ⁠that three oil tankers had struck naval mines in the Strait ‌of Hormuz since Thursday night (December 3, 2026), causing explosions ‌and fires that prevented them ‌from ⁠continuing their journey, ⁠Iranian state TV reported.<br>• Two of the tankers were hit in waters north ​of Oman's ‌Khasab port and a third in waters off Musandam in the eastern part of the ‌strait, the Guards said, ​adding that two other tankers travelling alongside them ⁠were forced to turn back towards the Gulf.<br>• The statement did ‌not identify the vessels or provide further details. Reuters could not independently verify the report."
-        },
-        {
-          "category": "ir",
-          "categoryLabel": "🌐 International Relations",
-          "title": "Hezbollah will 'cut off' the hand of anyone who targets group: official",
-          "link": "https://www.thehindu.com/news/international/hezbollah-will-cut-off-the-hand-of-anyone-who-targets-group-official/article71778507.ece",
-          "pubDate": "Fri, 04 Dec 2026 23:22:18 +0530",
-          "dateIso": "2026-12-05",
-          "dateDisplay": "05 Dec 2026",
-          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-          "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
-          "fullParagraphs": [
-            "Hezbollah official Wafiq Safa on Friday (December 4, 2026) threatened to \"cut off\" the hand of anyone who targets the party's members or weapons, after the Lebanese government decided to refer a case involving a shipment of explosives to an exceptional criminal court.",
-            "Lebanon's cabinet on Tuesday (December 1, 2026) referred the case, which involves a truck loaded with explosives belonging to Hezbollah that was seized in October while it was transporting them from eastern Lebanon towards Beirut.",
-            "The judiciary has charged 13 people in the case, including two men who were arrested on the scene and remain in custody.",
-            "The referral of the case touched off a showdown with Hezbollah, which has sent its supporters into the streets for four consecutive days to protest against the move, which it says is a capitulation to U.S. and Israeli pressure.",
-            "Speaking at a sit-in near the Prime Minister's office, Safa said \"we will cut off the hand that reaches out to harm the men of Hezbollah and the resistance\".",
-            "Safa, a powerful figure in the Iran-backed movement, criticised the \"unjust authorities that have criminalised the resistance and criminalised Hezbollah\".",
-            "Vowing to continue the confrontation, he said \"we have begun our moves and there is no turning back\".",
-            "Hezbollah had called on its supporters to gather in front of Lebanon's mosques after Friday noon prayers, \"in rejection of the decisions of the authorities, which are run from embassies and target their own people and their resistance\".",
-            "AFP photographers reported hundreds of supporters gathered at meeting points in Beirut and its southern suburbs.",
-            "Some supporters blocked roads, including a lane of the road leading to the airport, amid a heavy deployment of the army and security forces.",
-            "Long a dominant military and political force in Lebanon, Hezbollah emerged weakened from two successive wars with Israel since 2023, and the Lebanese government has approved a plan to disarm it.",
-            "The authorities are currently interrogating seven Hezbollah detainees, including five from a separate case."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> Hezbollah official Wafiq Safa on Friday (December 4, 2026) threatened to \"cut off\" the hand of anyone who targets the party's members or weapons, after the Lebanese government decided to refer a case involving a shipment of explosives to an exceptional criminal court.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Lebanon's cabinet on Tuesday (December 1, 2026) referred the case, which involves a truck loaded with explosives belonging to Hezbollah that was seized in October while it was transporting them from eastern Lebanon towards Beirut. The judiciary has charged 13 people in the case, including two men who were arrested on the scene and remain in custody.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The authorities are currently interrogating seven Hezbollah detainees, including five from a separate case.",
-          "vocabList": [
-            "Hezbollah",
-            "December",
-            "Threatened",
-            "Lebanese",
-            "Involving",
-            "Shipment"
-          ],
-          "summary": "Hezbollah official Wafiq Safa on Friday (December 4, 2026) threatened to \"cut off\" the hand of anyone who targets the party's members or weapons, after the Lebanese government decided to refer a case involving a shipment of explosives to an exceptional criminal court.",
-          "keyPoints": "• Hezbollah official Wafiq Safa on Friday (December 4, 2026) threatened to \"cut off\" the hand of anyone who targets the party's members or weapons, after the Lebanese government decided to refer a case involving a shipment of explosives to an exceptional criminal court.<br>• Lebanon's cabinet on Tuesday (December 1, 2026) referred the case, which involves a truck loaded with explosives belonging to Hezbollah that was seized in October while it was transporting them from eastern Lebanon towards Beirut.<br>• The judiciary has charged 13 people in the case, including two men who were arrested on the scene and remain in custody."
         },
         {
           "category": "scitech",
@@ -3760,60 +3744,144 @@
       "id": "gk_05 Dec 2026_1",
       "cat": "🏛️ National & Polity",
       "date": "05 Dec 2026",
-      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear imp...\"?",
-      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear imp...\"?",
-      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear imp...\"?",
+      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"No power in the world can stop the poor from getting justice if the police and prosecution work in close coordination, Panchkula P...\"?",
+      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"No power in the world can stop the poor from getting justice if the police and prosecution work in close coordination, Panchkula P...\"?",
+      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"No power in the world can stop the poor from getting justice if the police and prosecution work in close coordination, Panchkula P...\"?",
       "optsEn": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on tw...",
+        "15th Finance Commission Special State Grant",
+        "Co-ordination between police, prosecution key to ensure justice for poor: Panchkul...",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsHi": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Co-ordination between police, prosecution key to ensure justice for poor: Panchkul...",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsMr": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Co-ordination between police, prosecution key to ensure justice for poor: Panchkul...",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "ans": 2,
+      "explanation": "<strong>1. Core Context & Background:</strong> No power in the world can stop the poor from getting justice if the police and prosecution work in close coordination, Panchkula Police Commissioner Pankaj Nain said on Friday (December 4, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> He was speaking at a Police-Prosecution Interaction programme organised by the District Directorate of Prosecution. “Our duty is to ensure justice to a victim.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> He also underlined the importance of crime prevention and rehabilitation of victims."
+    },
+    {
+      "id": "gk_05 Dec 2026_2",
+      "cat": "🏛️ National & Polity",
+      "date": "05 Dec 2026",
+      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Uttar Pradesh Public Service Commission (UPPSC) aspirants on Friday evening (December 4, 2026) held a candle march in Prayagraj to...\"?",
+      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Uttar Pradesh Public Service Commission (UPPSC) aspirants on Friday evening (December 4, 2026) held a candle march in Prayagraj to...\"?",
+      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Uttar Pradesh Public Service Commission (UPPSC) aspirants on Friday evening (December 4, 2026) held a candle march in Prayagraj to...\"?",
+      "optsEn": [
+        "UPPSC exam row: Aspirants hold candle march as postponement demand goes unheard",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsHi": [
+        "UPPSC exam row: Aspirants hold candle march as postponement demand goes unheard",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsMr": [
+        "UPPSC exam row: Aspirants hold candle march as postponement demand goes unheard",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "ans": 0,
+      "explanation": "<strong>1. Core Context & Background:</strong> Uttar Pradesh Public Service Commission (UPPSC) aspirants on Friday evening (December 4, 2026) held a candle march in Prayagraj to protest against the Commission’s refusal to defer the UPPSC Provincial Civil Service (PCS) Preliminary Examination 2026 scheduled for Sunday (December 6, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The Allahabad High Court on Friday (December 4, 2026) refused to stay or postpone the PCS premlims amid protests over the recruitment process. Apiransts have alleged that the exams are being conducted without clarifying reservation rules which could entangle the selection process in future legal disputes.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> ALSO WATCH UPPSC Row Explained: Why Allahabad HC cancelled 3 exam results & why aspirants are protesting"
+    },
+    {
+      "id": "gk_05 Dec 2026_3",
+      "cat": "🏛️ National & Polity",
+      "date": "05 Dec 2026",
+      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Editor of the Kashmir Times Anuradha Bhasin on Friday (December 4, 2026) said the government was “blocking” the news portal on sev...\"?",
+      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Editor of the Kashmir Times Anuradha Bhasin on Friday (December 4, 2026) said the government was “blocking” the news portal on sev...\"?",
+      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Editor of the Kashmir Times Anuradha Bhasin on Friday (December 4, 2026) said the government was “blocking” the news portal on sev...\"?",
+      "optsEn": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "Kashmir Times’ YouTube, WhatsApp channels blocked in India, says editor",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsHi": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on tw...",
+        "Kashmir Times’ YouTube, WhatsApp channels blocked in India, says editor",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsMr": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on tw...",
+        "Kashmir Times’ YouTube, WhatsApp channels blocked in India, says editor",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
       "ans": 1,
+      "explanation": "<strong>1. Core Context & Background:</strong> Editor of the Kashmir Times Anuradha Bhasin on Friday (December 4, 2026) said the government was “blocking” the news portal on several digital platforms, including YouTube, WhatsApp and its website.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Bhasin, who is operating from outside the country since 2022, said YouTube on Wednesday (December 2, 2026) informed the organisation that five of their videos weer blocked in India after “an order from the government related to national security or public order”. “It looks like a coordinated attempt to silence us.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> However, the editors rejected the allegations as “designed to intimidate, to delegitimise and ultimately to silence” them."
+    },
+    {
+      "id": "gk_05 Dec 2026_4",
+      "cat": "🏛️ National & Polity",
+      "date": "05 Dec 2026",
+      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear imp...\"?",
+      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear imp...\"?",
+      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear imp...\"?",
+      "optsEn": [
+        "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on tw...",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsHi": [
+        "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on tw...",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsMr": [
+        "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on tw...",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "ans": 0,
       "explanation": "<strong>1. Core Context & Background:</strong> The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear implant surgery using the NEXA system, according to a hospital press release.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The procedure was performed on Friday on a two-year-old girl from Vanasthalipuram under the Telangana Chief Minister’s Relief Fund (CMRF). Sreenivas said the advanced implant system would simplify long-term device management for families and provide access to future technological advancements.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Karuna and Manish Kumar, anaesthetist K."
     },
     {
-      "id": "gk_05 Dec 2026_2",
+      "id": "gk_05 Dec 2026_5",
       "cat": "🏛️ National & Polity",
       "date": "05 Dec 2026",
       "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core ...\"?",
       "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core ...\"?",
       "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core ...\"?",
       "optsEn": [
-        "What changes does delimitation package propose? | Explained",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "What changes does delimitation package propose? | Explained"
       ],
       "optsHi": [
-        "What changes does delimitation package propose? | Explained",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "What changes does delimitation package propose? | Explained"
       ],
       "optsMr": [
-        "What changes does delimitation package propose? | Explained",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "What changes does delimitation package propose? | Explained"
       ],
-      "ans": 0,
+      "ans": 3,
       "explanation": "<strong>1. Core Context & Background:</strong> The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core of which is the Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The Bill amends eight Articles of the Constitution, specifically Articles 54, 55, 81, 82, 170, 330, 332, and 334A, to redesign the architecture of parliamentary representation in India, and establish a fresh balance between the principles of federalism (the rights of States) and democracy (the one person, one vote, one value principle). The Bill increases the maximum permissible strength of the Lok Sabha from 550 to 850 members.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Delimitation / India / The Hindu Explains / politics / government"
     },
     {
-      "id": "gk_05 Dec 2026_3",
+      "id": "gk_05 Dec 2026_6",
       "cat": "🏛️ National & Polity",
       "date": "05 Dec 2026",
       "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling w...\"?",
@@ -3821,108 +3889,24 @@
       "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling w...\"?",
       "optsEn": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
         "Train splits into two after coupling failure in U.P.'s Moradabad, passengers stran...",
+        "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsHi": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
         "Train splits into two after coupling failure in U.P.'s Moradabad, passengers stran...",
+        "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsMr": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
         "Train splits into two after coupling failure in U.P.'s Moradabad, passengers stran...",
+        "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
-      "ans": 2,
+      "ans": 1,
       "explanation": "<strong>1. Core Context & Background:</strong> The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling with the front portion of the train came undone while it was entering the railway yard at Moradabad station in Uttar Pradesh, officials said on Friday (December 4, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The incident involving train number 12557, travelling from Anand Vihar Terminal in Delhi to Muzaffarpur Junction in Bihar, occurred near Kapoor Company bridge at around 5.30 p.m. on Thursday (December 3, 2026), leaving passengers stranded for nearly one-and-a-half hours, officials said.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The train finally left for Muzaffarpur at around 7 p.m., bringing relief to passengers who had been waiting for nearly 90 minutes."
-    },
-    {
-      "id": "gk_05 Dec 2026_4",
-      "cat": "🏛️ National & Polity",
-      "date": "05 Dec 2026",
-      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement o...\"?",
-      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement o...\"?",
-      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement o...\"?",
-      "optsEn": [
-        "Integrate pan-India CCTV network, Amit Shah tells top police officers",
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsHi": [
-        "Integrate pan-India CCTV network, Amit Shah tells top police officers",
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsMr": [
-        "Integrate pan-India CCTV network, Amit Shah tells top police officers",
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "ans": 0,
-      "explanation": "<strong>1. Core Context & Background:</strong> Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement of beat policing and strengthening of railway security infrastructure, while inaugurating the 61st annual Directors General of Police (DGPs) conference at Tirupati in Andhra Pradesh.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> He emphasised on effective beat policing for crime prevention, fight against narcotics and for promoting a people-friendly image of the police. Prime Minister Narendra Modi will attend the conference, organised by the Intelligence Bureau (IB) on December 5 and 6 and participate in deliberations on key national security and policing issues.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Over the next two days, other important issues would be discussed, including Vision Document 2047 for Policing, Vision Document on Narcotics Control (2026-2029), Transition Strategy in Post-Left Wing Extremism (LWE) Landscape, Assessing the Impact of Nyaya Sanhita after two years, Cyber Safe Bharat and Harnessing of Space Technology: Balancing Growth with National Security."
-    },
-    {
-      "id": "gk_05 Dec 2026_5",
-      "cat": "🏛️ National & Polity",
-      "date": "05 Dec 2026",
-      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Accusing the Congress party of pursuing “obstructive politics”, Prime Minister Narendra Modi has said the recent Parliamentary ses...\"?",
-      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Accusing the Congress party of pursuing “obstructive politics”, Prime Minister Narendra Modi has said the recent Parliamentary ses...\"?",
-      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Accusing the Congress party of pursuing “obstructive politics”, Prime Minister Narendra Modi has said the recent Parliamentary ses...\"?",
-      "optsEn": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Delimitation Bills unmasked the real face of Congress: PM Modi",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsHi": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Delimitation Bills unmasked the real face of Congress: PM Modi",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsMr": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Delimitation Bills unmasked the real face of Congress: PM Modi",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "ans": 2,
-      "explanation": "<strong>1. Core Context & Background:</strong> Accusing the Congress party of pursuing “obstructive politics”, Prime Minister Narendra Modi has said the recent Parliamentary session on the Delimitation Bills linked to operationalising women’s reservation has clearly left the party “unmasked”.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> In his first public meeting after the passing of the Bills and the first public appearance outside of Delhi, Mr. Modi addressed a road show titled ‘Nari Shakti - Harathi’ in Tirupati on December 4, Friday, as a tribute to the women’s success in achieving 33% reservation.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Pawan Kalyan, Minister for HRD Nara Lokesh and other Union and State Ministers took part."
-    },
-    {
-      "id": "gk_05 Dec 2026_6",
-      "cat": "🏛️ National & Polity",
-      "date": "05 Dec 2026",
-      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi. Ka. Park to ...\"?",
-      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi. Ka. Park to ...\"?",
-      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi. Ka. Park to ...\"?",
-      "optsEn": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "37 encroachments cleared from Anna Nagar Zone",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsHi": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "37 encroachments cleared from Anna Nagar Zone",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsMr": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "37 encroachments cleared from Anna Nagar Zone",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "ans": 2,
-      "explanation": "<strong>1. Core Context & Background:</strong> The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Park to Kilpauk Garden Road, on Friday. The drive was carried out in the Anna Nagar Zone with the assistance of police personnel.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> GCC officials, including the Assistant Commissioner, the zonal officer, and the engineering staff, participated in the drive."
     },
     {
       "id": "gk_05 Dec 2026_7",
