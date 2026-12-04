@@ -1,12 +1,12 @@
 {
-  "updatedAt": "05 Dec 2026, 02:11 AM IST",
+  "updatedAt": "05 Dec 2026, 02:58 AM IST",
   "currentDateIso": "2026-12-05",
   "currentDateDisplay": "05 Dec 2026",
   "availableDates": [
     {
       "dateIso": "2026-12-05",
       "dateDisplay": "05 Dec 2026",
-      "updatedAt": "05 Dec 2026, 02:11 AM IST",
+      "updatedAt": "05 Dec 2026, 02:58 AM IST",
       "articleCount": 30
     },
     {
@@ -23,9 +23,103 @@
     }
   ],
   "hookLine1": "The Hindu Printed Broadsheet & Editorial Digest (05 Dec 2026)",
-  "hookLine2": "100% In-App Full Newspaper Pages & Deep Editorial Analysis • Updated: 05 Dec 2026, 02:11 AM IST",
+  "hookLine2": "100% In-App Full Newspaper Pages & Deep Editorial Analysis • Updated: 05 Dec 2026, 02:58 AM IST",
   "totalArticles": 30,
   "articles": [
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on two-year-old girl",
+      "link": "https://www.thehindu.com/news/cities/Hyderabad/government-ent-hospital-at-koti-performs-indias-first-nexa-cochlear-implant-on-two-year-old-girl/article71777263.ece",
+      "pubDate": "Sat, 05 Dec 2026 02:12:09 +0530",
+      "dateIso": "2026-12-05",
+      "dateDisplay": "05 Dec 2026",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+      "fullParagraphs": [
+        "The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear implant surgery using the NEXA system, according to a hospital press release.",
+        "The procedure was performed on Friday on a two-year-old girl from Vanasthalipuram under the Telangana Chief Minister’s Relief Fund (CMRF).",
+        "Hospital Superintendent K. Sreenivas said the advanced implant system would simplify long-term device management for families and provide access to future technological advancements.",
+        "The surgery, followed by rehabilitation, is expected to support the child’s speech and language development and improve her prospects for education and social inclusion.",
+        "The procedure was performed by a team comprising doctors including T. Shankar, N. Karuna and Manish Kumar, anaesthetist K. Ravi Kumar and audiologist D.K. Veena."
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear implant surgery using the NEXA system, according to a hospital press release.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The procedure was performed on Friday on a two-year-old girl from Vanasthalipuram under the Telangana Chief Minister’s Relief Fund (CMRF). Sreenivas said the advanced implant system would simplify long-term device management for families and provide access to future technological advancements.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Karuna and Manish Kumar, anaesthetist K.",
+      "vocabList": [
+        "Hospital",
+        "Hyderabad",
+        "Cochlear",
+        "Procedure",
+        "Performed",
+        "Vanasthalipuram"
+      ],
+      "summary": "The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear implant surgery using the NEXA system, according to a hospital press release.",
+      "keyPoints": "• The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear implant surgery using the NEXA system, according to a hospital press release.<br>• The procedure was performed on Friday on a two-year-old girl from Vanasthalipuram under the Telangana Chief Minister’s Relief Fund (CMRF).<br>• Hospital Superintendent K. Sreenivas said the advanced implant system would simplify long-term device management for families and provide access to future technological advancements."
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "What changes does delimitation package propose? | Explained",
+      "link": "https://www.thehindu.com/news/national/what-changes-does-delimitation-package-propose-explained/article71778769.ece",
+      "pubDate": "Sat, 05 Dec 2026 01:51:01 +0530",
+      "dateIso": "2026-12-05",
+      "dateDisplay": "05 Dec 2026",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/r1na4p/article71778774.ece/alternates/LANDSCAPE_1200/20261203501L.jpg",
+      "fullParagraphs": [
+        "The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core of which is the Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026.",
+        "The Bill amends eight Articles of the Constitution, specifically Articles 54, 55, 81, 82, 170, 330, 332, and 334A, to redesign the architecture of parliamentary representation in India, and establish a fresh balance between the principles of federalism (the rights of States) and democracy (the one person, one vote, one value principle).",
+        "The Bill increases the maximum permissible strength of the Lok Sabha from 550 to 850 members. Under this new cap, the maximum representation from the States rises from 530 to 815, and representation from the Union Territories is capped at 35, up from 20. Correspondingly, the maximum permissible limit for members in the Legislative Assemblies is raised from 500 to 650.",
+        "To implement this expansion, the first delimitation exercise following the commencement of the Act will apply a uniform 50% increase to the existing number of seats allocated to every State and Union Territory in both the Lok Sabha and Assemblies. The amendment extends the freeze on the relative inter-State distribution of Lok Sabha seats until the year 2051, ensuring that the proportional weight of individual States remains what was decided on the basis of the distribution of population in the 1971 Census.",
+        "As per the existing constitutional scheme of representation, the inter-State distribution of Lok Sabha seats, which was determined in 1973 on the basis of the 1971 population distribution, is frozen until the figures of the first Census after 2026 are available. With the 2027 Census under way, a fresh redistribution of seats based on the latest numbers would have been initiated through simple legislative action once these figures were available. Such an outcome would have made representation in the Lok Sabha proportional to the latest population of each State, which would in turn have been disadvantageous to States that have lower birth rates, such as Tamil Nadu and Kerala.",
+        "Delimitation / India / The Hindu Explains / politics / government"
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core of which is the Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The Bill amends eight Articles of the Constitution, specifically Articles 54, 55, 81, 82, 170, 330, 332, and 334A, to redesign the architecture of parliamentary representation in India, and establish a fresh balance between the principles of federalism (the rights of States) and democracy (the one person, one vote, one value principle). The Bill increases the maximum permissible strength of the Lok Sabha from 550 to 850 members.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Delimitation / India / The Hindu Explains / politics / government",
+      "vocabList": [
+        "November",
+        "December",
+        "Parliament",
+        "Considered",
+        "Delimitation",
+        "Constitution"
+      ],
+      "summary": "The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core of which is the Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026.",
+      "keyPoints": "• The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core of which is the Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026.<br>• The Bill amends eight Articles of the Constitution, specifically Articles 54, 55, 81, 82, 170, 330, 332, and 334A, to redesign the architecture of parliamentary representation in India, and establish a fresh balance between the principles of federalism (the rights of States) and democracy (the one person, one vote, one value principle).<br>• The Bill increases the maximum permissible strength of the Lok Sabha from 550 to 850 members. Under this new cap, the maximum representation from the States rises from 530 to 815, and representation from the Union Territories is capped at 35, up from 20. Correspondingly, the maximum permissible limit for members in the Legislative Assemblies is raised from 500 to 650."
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Train splits into two after coupling failure in U.P.'s Moradabad, passengers stranded for 90 minutes",
+      "link": "https://www.thehindu.com/news/national/uttar-pradesh/train-splits-into-two-after-coupling-failure-in-uttar-pradesh-moradabad/article71778796.ece",
+      "pubDate": "Sat, 05 Dec 2026 01:32:19 +0530",
+      "dateIso": "2026-12-05",
+      "dateDisplay": "05 Dec 2026",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/rlffwr/article71778814.ece/alternates/LANDSCAPE_1200/20261114504L.jpg",
+      "fullParagraphs": [
+        "The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling with the front portion of the train came undone while it was entering the railway yard at Moradabad station in Uttar Pradesh, officials said on Friday (December 4, 2026).",
+        "The incident involving train number 12557, travelling from Anand Vihar Terminal in Delhi to Muzaffarpur Junction in Bihar, occurred near Kapoor Company bridge at around 5.30 p.m. on Thursday (December 3, 2026), leaving passengers stranded for nearly one-and-a-half hours, officials said.",
+        "While the engine and the front portion of the train moved ahead, around 12 coaches got detached and remained behind, leaving passengers confused and alarmed.",
+        "Several passengers, assuming that the train had stopped at the platform, got down only to find railway tracks and detached coaches around them. Some also walked through the railway yard to reach the station exit.",
+        "The train came to an abrupt halt following a sudden jerk, prompting passengers to look outside their coaches to ascertain what had happened. Many informed their family members about the incident over the phone.",
+        "Railway authorities were alerted after a passenger, identified as Naveen Kumar, raised a complaint. The loco pilot and the guard also informed the control room about the coupling failure.",
+        "A technical team rushed to the spot and used the engine to bring the detached coaches to platform number one, where they were reconnected to the front portion of the train.",
+        "Railway personnel also helped calm the passengers and made arrangements to safely escort those who wanted to get down at Moradabad out of the yard.",
+        "After reconnecting the coaches, the technical team conducted the necessary checks before allowing the train to resume its journey.",
+        "The station superintendent said all passengers were safe and described the uncoupling of coaches as a normal occurrence.",
+        "The train finally left for Muzaffarpur at around 7 p.m., bringing relief to passengers who had been waiting for nearly 90 minutes."
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling with the front portion of the train came undone while it was entering the railway yard at Moradabad station in Uttar Pradesh, officials said on Friday (December 4, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The incident involving train number 12557, travelling from Anand Vihar Terminal in Delhi to Muzaffarpur Junction in Bihar, occurred near Kapoor Company bridge at around 5.30 p.m. on Thursday (December 3, 2026), leaving passengers stranded for nearly one-and-a-half hours, officials said.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The train finally left for Muzaffarpur at around 7 p.m., bringing relief to passengers who had been waiting for nearly 90 minutes.",
+      "vocabList": [
+        "Saptkranti",
+        "Superfast",
+        "Stranded",
+        "Coupling",
+        "Entering",
+        "Moradabad"
+      ],
+      "summary": "The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling with the front portion of the train came undone while it was entering the railway yard at Moradabad station in Uttar Pradesh, officials said on Friday (December 4, 2026).",
+      "keyPoints": "• The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling with the front portion of the train came undone while it was entering the railway yard at Moradabad station in Uttar Pradesh, officials said on Friday (December 4, 2026).<br>• The incident involving train number 12557, travelling from Anand Vihar Terminal in Delhi to Muzaffarpur Junction in Bihar, occurred near Kapoor Company bridge at around 5.30 p.m. on Thursday (December 3, 2026), leaving passengers stranded for nearly one-and-a-half hours, officials said.<br>• While the engine and the front portion of the train moved ahead, around 12 coaches got detached and remained behind, leaving passengers confused and alarmed."
+    },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
@@ -119,97 +213,6 @@
       ],
       "summary": "The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi. Ka. Park to Kilpauk Garden Road, on Friday.",
       "keyPoints": "• The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi. Ka. Park to Kilpauk Garden Road, on Friday.<br>• The drive was carried out in the Anna Nagar Zone with the assistance of police personnel. Hoarding poles, footpath encroachments and unused street shops were removed from both sides of the road.<br>• A team of 21 workers, along with two excavators, two small earthmovers, and three lorries, was deployed for the operation. GCC officials, including the Assistant Commissioner, the zonal officer, and the engineering staff, participated in the drive."
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "T.N. Ministerial team inspects rainfall-deficit areas in Villupuram",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-ministerial-team-inspects-rainfall-deficit-areas-in-villupuram/article71776239.ece",
-      "pubDate": "Sat, 05 Dec 2026 01:00:09 +0530",
-      "dateIso": "2026-12-05",
-      "dateDisplay": "05 Dec 2026",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
-      "fullParagraphs": [
-        "A ministerial team led by Rural Development and Water Resources Minister N. Anand on Thursday inspected the impact of rainfall-deficit in Villupuram district and held consultative meetings with farmers to assess crop and livelihood losses.",
-        "The team comprising Mr. Anand, Ministers Aadhav Arjuna, K.A. Sengottaiyan, V. Gandhiraj and R. Vinoth inspected a dried agricultural well in Melpakkam, reviewed the groundwater levels, and the area under cultivation. The team also visited the Veedur dam in Tindivanam taluk.",
-        "The water level in the dam stood at 14.5 feet, against its capacity of 32 feet. Last year, the dam reached its full capacity and 5,779 cusecs of water was released through the main canal for 135 days, Mr. Anand said.",
-        "The Minsterial team also met representatives of various farmers associations at the Villupuram Collectorate and heard their grievances.",
-        "B. Chandramohan, Additional Chief Secretary and Commissioner of Revenue Adminstration and Disaster Management, Villupuram Collector Sheik Abdul Rahman and senior officials were present."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> A ministerial team led by Rural Development and Water Resources Minister N.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Anand on Thursday inspected the impact of rainfall-deficit in Villupuram district and held consultative meetings with farmers to assess crop and livelihood losses. Anand, Ministers Aadhav Arjuna, K.A.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Chandramohan, Additional Chief Secretary and Commissioner of Revenue Adminstration and Disaster Management, Villupuram Collector Sheik Abdul Rahman and senior officials were present.",
-      "vocabList": [
-        "Ministerial",
-        "Resources",
-        "Thursday",
-        "Inspected",
-        "Rainfall",
-        "Villupuram"
-      ],
-      "summary": "A ministerial team led by Rural Development and Water Resources Minister N. Anand on Thursday inspected the impact of rainfall-deficit in Villupuram district and held consultative meetings with farmers to assess crop and livelihood losses.",
-      "keyPoints": "• A ministerial team led by Rural Development and Water Resources Minister N. Anand on Thursday inspected the impact of rainfall-deficit in Villupuram district and held consultative meetings with farmers to assess crop and livelihood losses.<br>• The team comprising Mr. Anand, Ministers Aadhav Arjuna, K.A. Sengottaiyan, V. Gandhiraj and R. Vinoth inspected a dried agricultural well in Melpakkam, reviewed the groundwater levels, and the area under cultivation. The team also visited the Veedur dam in Tindivanam taluk.<br>• The water level in the dam stood at 14.5 feet, against its capacity of 32 feet. Last year, the dam reached its full capacity and 5,779 cusecs of water was released through the main canal for 135 days, Mr. Anand said."
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Parliament’s Winter Session likely to begin on Dec. 21",
-      "link": "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece",
-      "pubDate": "Sat, 05 Dec 2026 00:57:13 +0530",
-      "dateIso": "2026-12-05",
-      "dateDisplay": "05 Dec 2026",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/sfjhjw/article71777735.ece/alternates/LANDSCAPE_1200/20261203403L.jpg",
-      "fullParagraphs": [
-        "The Winter Session of Parliament is likely to begin on December 21 and continue till December 30, a government communication said on Friday (December 4, 2026).",
-        "These dates were mentioned in the communication from the government to the Rajya Sabha Secretariat. A similar communication for the Lok Sabha is awaited.",
-        "The communication came on the same day the Monsoon Session was prorogued by President Droupadi Murmu. The first part of the Monsoon Session was adjourned sine die on August 13 and reconvened from November 30 to December 3 for a special sitting to clear the delimitation legislative package.",
-        "Both Houses of Parliament were kept in suspended animation for over 100 days, breaking the previous record of 87 days in 2008.",
-        "The Lok Sabha and the Rajya Sabha were adjourned sine die on Thursday (December 3, 2026), bringing the eighth session of the 18th Lok Sabha to a close after the passage of the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, the Delimitation Bill, 2026, and the Union Territories (Laws) Amendment Bill, 2026.",
-        "Eighth session of current Lok Sabha ends; productivity of special sitting was 180%, says Speaker",
-        "Congress general secretary (communications) Jairam Ramesh, in a post on X, said the Monsoon Session was kept alive only to allow the government to call a session at short notice. “The Monsoon Session was first adjourned sine die on Aug. 13. It was then kept alive and continuing for well over a record 105 days. This was to enable a special session to be called at short notice once the Modi Govt had been able to manufacture, in a super-tainted manner, the required two-thirds majority in the Lok Sabha to pass the Delimitation Bills,” he said in the post.",
-        "The four-day special sitting of Parliament saw the Opposition members mock the government over the extended Monsoon Session, by carrying umbrellas to the House.",
-        "“Never has the Murder Of Democracy in India been so devastatingly true,” Mr. Ramesh added.",
-        "Used abstention to express dissent on Delimitation Bill, says Owaisi; lashes out at Rahul Gandhi",
-        "Lone RJD MP who opposed Delimitation Bill says party will expel three ‘rebel’ colleagues",
-        "New political era begins with passage of Delimitation Bills: PM Modi"
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> The Winter Session of Parliament is likely to begin on December 21 and continue till December 30, a government communication said on Friday (December 4, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> These dates were mentioned in the communication from the government to the Rajya Sabha Secretariat. A similar communication for the Lok Sabha is awaited.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Used abstention to express dissent on Delimitation Bill, says Owaisi; lashes out at Rahul Gandhi Lone RJD MP who opposed Delimitation Bill says party will expel three ‘rebel’ colleagues New political era begins with passage of Delimitation Bills: PM Modi",
-      "vocabList": [
-        "Parliament",
-        "December",
-        "Continue",
-        "Communication",
-        "Mentioned",
-        "Secretariat"
-      ],
-      "summary": "The Winter Session of Parliament is likely to begin on December 21 and continue till December 30, a government communication said on Friday (December 4, 2026).",
-      "keyPoints": "• The Winter Session of Parliament is likely to begin on December 21 and continue till December 30, a government communication said on Friday (December 4, 2026).<br>• These dates were mentioned in the communication from the government to the Rajya Sabha Secretariat. A similar communication for the Lok Sabha is awaited.<br>• The communication came on the same day the Monsoon Session was prorogued by President Droupadi Murmu. The first part of the Monsoon Session was adjourned sine die on August 13 and reconvened from November 30 to December 3 for a special sitting to clear the delimitation legislative package."
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Raksha Expo to impact flight operations at Hyderabad airport between 3 p.m. and 4 p.m. from December 5 to 8",
-      "link": "https://www.thehindu.com/news/cities/Hyderabad/raksha-expo-to-impact-flight-operations-at-hyderabad-airport-between-3-pm-and-4-pm-from-december-5-to-7/article71777182.ece",
-      "pubDate": "Sat, 05 Dec 2026 00:53:25 +0530",
-      "dateIso": "2026-12-05",
-      "dateDisplay": "05 Dec 2026",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/pni2m8/article71777207.ece/alternates/LANDSCAPE_1200/Air-travel-fromGPRGENRF7.4.jpg.jpg",
-      "fullParagraphs": [
-        "People taking flights at Rajiv Gandhi International Airport, Shamshabad on Hyderabad outskirts, late in the afternoon in the next four days may want to plan their travel in advance as the airport authorities said flight operations at the airport will be impacted between 3.00 p.m. and 4.00 p.m. from Saturday to Tuesday (December 5 to 8, 2026) due to temporary airspace restrictions for Raksha Expo 2026, being organised by the Telangana government.",
-        "“Passengers travelling during the above said dates are advised to check with their respective airlines for the latest updates on departure and arrival times. Please plan your travel to and from the airport accordingly, allowing additional time for your commute. You may consider authorised airport taxis at arrivals, app based cabs, car rentals, and the Pushpak Airport bus,” said an advisory issued on Friday (December 4, 2026)."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> People taking flights at Rajiv Gandhi International Airport, Shamshabad on Hyderabad outskirts, late in the afternoon in the next four days may want to plan their travel in advance as the airport authorities said flight operations at the airport will be impacted between 3.00 p.m.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> from Saturday to Tuesday (December 5 to 8, 2026) due to temporary airspace restrictions for Raksha Expo 2026, being organised by the Telangana government. “Passengers travelling during the above said dates are advised to check with their respective airlines for the latest updates on departure and arrival times.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> You may consider authorised airport taxis at arrivals, app based cabs, car rentals, and the Pushpak Airport bus,” said an advisory issued on Friday (December 4, 2026).",
-      "vocabList": [
-        "Shamshabad",
-        "Hyderabad",
-        "Outskirts",
-        "Afternoon",
-        "Authorities",
-        "Operations"
-      ],
-      "summary": "People taking flights at Rajiv Gandhi International Airport, Shamshabad on Hyderabad outskirts, late in the afternoon in the next four days may want to plan their travel in advance as the airport authorities said flight operations at the airport will be impacted between 3.00 p.m. and 4.00 p.m. from Saturday to Tuesday (December 5 to 8, 2026) due to temporary airspace restrictions for Raksha Expo 2026, being organised by the Telangana government.",
-      "keyPoints": "• People taking flights at Rajiv Gandhi International Airport, Shamshabad on Hyderabad outskirts, late in the afternoon in the next four days may want to plan their travel in advance as the airport authorities said flight operations at the airport will be impacted between 3.00 p.m. and 4.00 p.m. from Saturday to Tuesday (December 5 to 8, 2026) due to temporary airspace restrictions for Raksha Expo 2026, being organised by the Telangana government.<br>• “Passengers travelling during the above said dates are advised to check with their respective airlines for the latest updates on departure and arrival times. Please plan your travel to and from the airport accordingly, allowing additional time for your commute. You may consider authorised airport taxis at arrivals, app based cabs, car rentals, and the Pushpak Airport bus,” said an advisory issued on Friday (December 4, 2026)."
     },
     {
       "category": "economy",
@@ -420,6 +423,36 @@
     {
       "category": "ir",
       "categoryLabel": "🌐 International Relations",
+      "title": "At least 23 African migrants die after boat sinks off Tunisia",
+      "link": "https://www.thehindu.com/news/international/several-african-migrants-die-after-boat-sinks-off-tunisia-updates/article71778822.ece",
+      "pubDate": "Sat, 05 Dec 2026 02:35:16 +0530",
+      "dateIso": "2026-12-05",
+      "dateDisplay": "05 Dec 2026",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+      "fullParagraphs": [
+        "At least 23 migrants ​from sub-Saharan African countries died when ‌their boat sank off the Tunisian ​coast on Friday (December 4, 2026), ⁠in the latest deadly incident involving migrants attempting to cross the ‌Mediterranean, the head of a migrant rights group ‌said.",
+        "Fifteen others had been ‌rescued, ⁠while searches were underway ⁠for possible missing persons.",
+        "Mostafa Abdelkebir, the head of the Tunisian Observatory for ​Human Rights, ‌said that four children were among the bodies of migrants recovered.",
+        "Tunisia was once a ‌major departure point for ​migrants crossing the Mediterranean, but departures have fallen sharply over ⁠the past two years amid a crackdown and ‌tighter maritime controls, backed by European funding and modern border-monitoring equipment.",
+        "Radio Monastir said the boat had departed from the coast of Maloulch near Mahdia ‌city.",
+        "The central Mediterranean route from ​the North African coast is one of the world’s ⁠deadliest migration routes, used by migrants ⁠from Africa and the Middle East seeking ‌to reach Europe, often in overcrowded or unseaworthy boats."
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> At least 23 migrants ​from sub-Saharan African countries died when ‌their boat sank off the Tunisian ​coast on Friday (December 4, 2026), ⁠in the latest deadly incident involving migrants attempting to cross the ‌Mediterranean, the head of a migrant rights group ‌said.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Fifteen others had been ‌rescued, ⁠while searches were underway ⁠for possible missing persons. Mostafa Abdelkebir, the head of the Tunisian Observatory for ​Human Rights, ‌said that four children were among the bodies of migrants recovered.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The central Mediterranean route from ​the North African coast is one of the world’s ⁠deadliest migration routes, used by migrants ⁠from Africa and the Middle East seeking ‌to reach Europe, often in overcrowded or unseaworthy boats.",
+      "vocabList": [
+        "Migrants",
+        "Tunisian",
+        "December",
+        "Incident",
+        "Involving",
+        "Attempting"
+      ],
+      "summary": "At least 23 migrants ​from sub-Saharan African countries died when ‌their boat sank off the Tunisian ​coast on Friday (December 4, 2026), ⁠in the latest deadly incident involving migrants attempting to cross the ‌Mediterranean, the head of a migrant rights group ‌said.",
+      "keyPoints": "• At least 23 migrants ​from sub-Saharan African countries died when ‌their boat sank off the Tunisian ​coast on Friday (December 4, 2026), ⁠in the latest deadly incident involving migrants attempting to cross the ‌Mediterranean, the head of a migrant rights group ‌said.<br>• Fifteen others had been ‌rescued, ⁠while searches were underway ⁠for possible missing persons.<br>• Mostafa Abdelkebir, the head of the Tunisian Observatory for ​Human Rights, ‌said that four children were among the bodies of migrants recovered."
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
       "title": "Trump doesn't expect Putin at Florida G20 Summit; Russia to send top official",
       "link": "https://www.thehindu.com/news/international/trump-doesnt-expect-putin-at-florida-g20-summit-russia-to-send-top-official/article71778694.ece",
       "pubDate": "Sat, 05 Dec 2026 01:48:41 +0530",
@@ -574,42 +607,6 @@
       ],
       "summary": "Hezbollah official Wafiq Safa on Friday (December 4, 2026) threatened to \"cut off\" the hand of anyone who targets the party's members or weapons, after the Lebanese government decided to refer a case involving a shipment of explosives to an exceptional criminal court.",
       "keyPoints": "• Hezbollah official Wafiq Safa on Friday (December 4, 2026) threatened to \"cut off\" the hand of anyone who targets the party's members or weapons, after the Lebanese government decided to refer a case involving a shipment of explosives to an exceptional criminal court.<br>• Lebanon's cabinet on Tuesday (December 1, 2026) referred the case, which involves a truck loaded with explosives belonging to Hezbollah that was seized in October while it was transporting them from eastern Lebanon towards Beirut.<br>• The judiciary has charged 13 people in the case, including two men who were arrested on the scene and remain in custody."
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Bangladesh's NCP cautions government against 'embracing' Pakistan while opposing India",
-      "link": "https://www.thehindu.com/news/international/bangladeshs-ncp-cautions-government-against-embracing-pakistan-while-opposing-india/article71778483.ece",
-      "pubDate": "Fri, 04 Dec 2026 23:10:06 +0530",
-      "dateIso": "2026-12-05",
-      "dateDisplay": "05 Dec 2026",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
-      "fullParagraphs": [
-        "Bangladesh's National Citizen Party, which emerged from the student-led uprising that toppled Sheikh Hasina in August 2024, has warned the government against \"embracing\" Pakistan while opposing India, demanding that Islamabad first offer an unconditional apology for the atrocities committed during the 1971 Liberation War.",
-        "Addressing a rally in Cumilla, about 100 km from Dhaka, on Wednesday (December 2, 2026), NCP Senior Joint Convener Nasiruddin Patwary said Bangladesh should rely on its own people rather than seek support from either India or Pakistan, The Daily Star newspaper reported.",
-        "ALSO WATCH Sheikh Hasina’s return to Dhaka: What it means for India-Bangladesh ties | Worldview",
-        "\"While seeking freedom from India's hegemony, there is no need to embrace Pakistan. We need neither Pakistan nor India. The people of Bangladesh are sufficient for this country.",
-        "\"So, I would urge BNP [Bangladesh Nationalist Party] not to embrace Pakistan while opposing India,\" he said.",
-        "Mr. Patwary's remarks come against the backdrop of a gradual revival of Bangladesh-Pakistan ties following the ouster of Hasina, with the two countries stepping up diplomatic, economic and security engagement under the interim administration of Muhammad Yunus and subsequently the BNP government led by Tarique Rahman.",
-        "Referring to the 1971 Liberation War, the NCP leader said Bangladesh has not forgotten the humiliation and deprivation inflicted by Pakistan.",
-        "\"We have not forgotten the humiliation and deprivation inflicted on the people of Bangladesh by Pakistan in 1971.",
-        "\"If Pakistan offers an unconditional apology to Bangladesh, acknowledges its responsibility for the atrocities committed here and agrees to return the money owed to us, we are ready to sit for discussions. Not before that,\" he said.",
-        "Mr. Patwary's remarks assume significance as the BNP government has continued to expand engagement with Pakistan, marking a departure from the traditionally frosty relationship between the two countries.",
-        "Bangladesh's engagement with Pakistan has gathered momentum after years of strained relations over the legacy of the 1971 Liberation War, when the Pakistani military carried out a brutal crackdown in what was then East Pakistan.",
-        "Following the Pakistani military crackdown, India provided shelter to millions of refugees fleeing East Pakistan."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> Bangladesh's National Citizen Party, which emerged from the student-led uprising that toppled Sheikh Hasina in August 2024, has warned the government against \"embracing\" Pakistan while opposing India, demanding that Islamabad first offer an unconditional apology for the atrocities committed during the 1971 Liberation War.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Addressing a rally in Cumilla, about 100 km from Dhaka, on Wednesday (December 2, 2026), NCP Senior Joint Convener Nasiruddin Patwary said Bangladesh should rely on its own people rather than seek support from either India or Pakistan, The Daily Star newspaper reported. ALSO WATCH Sheikh Hasina’s return to Dhaka: What it means for India-Bangladesh ties | Worldview \"While seeking freedom from India's hegemony, there is no need to embrace Pakistan.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Following the Pakistani military crackdown, India provided shelter to millions of refugees fleeing East Pakistan.",
-      "vocabList": [
-        "Bangladesh",
-        "Uprising",
-        "Embracing",
-        "Pakistan",
-        "Opposing",
-        "Demanding"
-      ],
-      "summary": "Bangladesh's National Citizen Party, which emerged from the student-led uprising that toppled Sheikh Hasina in August 2024, has warned the government against \"embracing\" Pakistan while opposing India, demanding that Islamabad first offer an unconditional apology for the atrocities committed during the 1971 Liberation War.",
-      "keyPoints": "• Bangladesh's National Citizen Party, which emerged from the student-led uprising that toppled Sheikh Hasina in August 2024, has warned the government against \"embracing\" Pakistan while opposing India, demanding that Islamabad first offer an unconditional apology for the atrocities committed during the 1971 Liberation War.<br>• Addressing a rally in Cumilla, about 100 km from Dhaka, on Wednesday (December 2, 2026), NCP Senior Joint Convener Nasiruddin Patwary said Bangladesh should rely on its own people rather than seek support from either India or Pakistan, The Daily Star newspaper reported.<br>• ALSO WATCH Sheikh Hasina’s return to Dhaka: What it means for India-Bangladesh ties | Worldview"
     },
     {
       "category": "scitech",
@@ -952,8 +949,102 @@
     "2026-12-05": {
       "dateIso": "2026-12-05",
       "dateDisplay": "05 Dec 2026",
-      "updatedAt": "05 Dec 2026, 02:11 AM IST",
+      "updatedAt": "05 Dec 2026, 02:58 AM IST",
       "articles": [
+        {
+          "category": "national",
+          "categoryLabel": "🏛️ National & Polity",
+          "title": "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on two-year-old girl",
+          "link": "https://www.thehindu.com/news/cities/Hyderabad/government-ent-hospital-at-koti-performs-indias-first-nexa-cochlear-implant-on-two-year-old-girl/article71777263.ece",
+          "pubDate": "Sat, 05 Dec 2026 02:12:09 +0530",
+          "dateIso": "2026-12-05",
+          "dateDisplay": "05 Dec 2026",
+          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+          "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+          "fullParagraphs": [
+            "The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear implant surgery using the NEXA system, according to a hospital press release.",
+            "The procedure was performed on Friday on a two-year-old girl from Vanasthalipuram under the Telangana Chief Minister’s Relief Fund (CMRF).",
+            "Hospital Superintendent K. Sreenivas said the advanced implant system would simplify long-term device management for families and provide access to future technological advancements.",
+            "The surgery, followed by rehabilitation, is expected to support the child’s speech and language development and improve her prospects for education and social inclusion.",
+            "The procedure was performed by a team comprising doctors including T. Shankar, N. Karuna and Manish Kumar, anaesthetist K. Ravi Kumar and audiologist D.K. Veena."
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear implant surgery using the NEXA system, according to a hospital press release.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The procedure was performed on Friday on a two-year-old girl from Vanasthalipuram under the Telangana Chief Minister’s Relief Fund (CMRF). Sreenivas said the advanced implant system would simplify long-term device management for families and provide access to future technological advancements.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Karuna and Manish Kumar, anaesthetist K.",
+          "vocabList": [
+            "Hospital",
+            "Hyderabad",
+            "Cochlear",
+            "Procedure",
+            "Performed",
+            "Vanasthalipuram"
+          ],
+          "summary": "The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear implant surgery using the NEXA system, according to a hospital press release.",
+          "keyPoints": "• The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear implant surgery using the NEXA system, according to a hospital press release.<br>• The procedure was performed on Friday on a two-year-old girl from Vanasthalipuram under the Telangana Chief Minister’s Relief Fund (CMRF).<br>• Hospital Superintendent K. Sreenivas said the advanced implant system would simplify long-term device management for families and provide access to future technological advancements."
+        },
+        {
+          "category": "national",
+          "categoryLabel": "🏛️ National & Polity",
+          "title": "What changes does delimitation package propose? | Explained",
+          "link": "https://www.thehindu.com/news/national/what-changes-does-delimitation-package-propose-explained/article71778769.ece",
+          "pubDate": "Sat, 05 Dec 2026 01:51:01 +0530",
+          "dateIso": "2026-12-05",
+          "dateDisplay": "05 Dec 2026",
+          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/r1na4p/article71778774.ece/alternates/LANDSCAPE_1200/20261203501L.jpg",
+          "fullParagraphs": [
+            "The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core of which is the Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026.",
+            "The Bill amends eight Articles of the Constitution, specifically Articles 54, 55, 81, 82, 170, 330, 332, and 334A, to redesign the architecture of parliamentary representation in India, and establish a fresh balance between the principles of federalism (the rights of States) and democracy (the one person, one vote, one value principle).",
+            "The Bill increases the maximum permissible strength of the Lok Sabha from 550 to 850 members. Under this new cap, the maximum representation from the States rises from 530 to 815, and representation from the Union Territories is capped at 35, up from 20. Correspondingly, the maximum permissible limit for members in the Legislative Assemblies is raised from 500 to 650.",
+            "To implement this expansion, the first delimitation exercise following the commencement of the Act will apply a uniform 50% increase to the existing number of seats allocated to every State and Union Territory in both the Lok Sabha and Assemblies. The amendment extends the freeze on the relative inter-State distribution of Lok Sabha seats until the year 2051, ensuring that the proportional weight of individual States remains what was decided on the basis of the distribution of population in the 1971 Census.",
+            "As per the existing constitutional scheme of representation, the inter-State distribution of Lok Sabha seats, which was determined in 1973 on the basis of the 1971 population distribution, is frozen until the figures of the first Census after 2026 are available. With the 2027 Census under way, a fresh redistribution of seats based on the latest numbers would have been initiated through simple legislative action once these figures were available. Such an outcome would have made representation in the Lok Sabha proportional to the latest population of each State, which would in turn have been disadvantageous to States that have lower birth rates, such as Tamil Nadu and Kerala.",
+            "Delimitation / India / The Hindu Explains / politics / government"
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core of which is the Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The Bill amends eight Articles of the Constitution, specifically Articles 54, 55, 81, 82, 170, 330, 332, and 334A, to redesign the architecture of parliamentary representation in India, and establish a fresh balance between the principles of federalism (the rights of States) and democracy (the one person, one vote, one value principle). The Bill increases the maximum permissible strength of the Lok Sabha from 550 to 850 members.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Delimitation / India / The Hindu Explains / politics / government",
+          "vocabList": [
+            "November",
+            "December",
+            "Parliament",
+            "Considered",
+            "Delimitation",
+            "Constitution"
+          ],
+          "summary": "The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core of which is the Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026.",
+          "keyPoints": "• The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core of which is the Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026.<br>• The Bill amends eight Articles of the Constitution, specifically Articles 54, 55, 81, 82, 170, 330, 332, and 334A, to redesign the architecture of parliamentary representation in India, and establish a fresh balance between the principles of federalism (the rights of States) and democracy (the one person, one vote, one value principle).<br>• The Bill increases the maximum permissible strength of the Lok Sabha from 550 to 850 members. Under this new cap, the maximum representation from the States rises from 530 to 815, and representation from the Union Territories is capped at 35, up from 20. Correspondingly, the maximum permissible limit for members in the Legislative Assemblies is raised from 500 to 650."
+        },
+        {
+          "category": "national",
+          "categoryLabel": "🏛️ National & Polity",
+          "title": "Train splits into two after coupling failure in U.P.'s Moradabad, passengers stranded for 90 minutes",
+          "link": "https://www.thehindu.com/news/national/uttar-pradesh/train-splits-into-two-after-coupling-failure-in-uttar-pradesh-moradabad/article71778796.ece",
+          "pubDate": "Sat, 05 Dec 2026 01:32:19 +0530",
+          "dateIso": "2026-12-05",
+          "dateDisplay": "05 Dec 2026",
+          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/rlffwr/article71778814.ece/alternates/LANDSCAPE_1200/20261114504L.jpg",
+          "fullParagraphs": [
+            "The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling with the front portion of the train came undone while it was entering the railway yard at Moradabad station in Uttar Pradesh, officials said on Friday (December 4, 2026).",
+            "The incident involving train number 12557, travelling from Anand Vihar Terminal in Delhi to Muzaffarpur Junction in Bihar, occurred near Kapoor Company bridge at around 5.30 p.m. on Thursday (December 3, 2026), leaving passengers stranded for nearly one-and-a-half hours, officials said.",
+            "While the engine and the front portion of the train moved ahead, around 12 coaches got detached and remained behind, leaving passengers confused and alarmed.",
+            "Several passengers, assuming that the train had stopped at the platform, got down only to find railway tracks and detached coaches around them. Some also walked through the railway yard to reach the station exit.",
+            "The train came to an abrupt halt following a sudden jerk, prompting passengers to look outside their coaches to ascertain what had happened. Many informed their family members about the incident over the phone.",
+            "Railway authorities were alerted after a passenger, identified as Naveen Kumar, raised a complaint. The loco pilot and the guard also informed the control room about the coupling failure.",
+            "A technical team rushed to the spot and used the engine to bring the detached coaches to platform number one, where they were reconnected to the front portion of the train.",
+            "Railway personnel also helped calm the passengers and made arrangements to safely escort those who wanted to get down at Moradabad out of the yard.",
+            "After reconnecting the coaches, the technical team conducted the necessary checks before allowing the train to resume its journey.",
+            "The station superintendent said all passengers were safe and described the uncoupling of coaches as a normal occurrence.",
+            "The train finally left for Muzaffarpur at around 7 p.m., bringing relief to passengers who had been waiting for nearly 90 minutes."
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling with the front portion of the train came undone while it was entering the railway yard at Moradabad station in Uttar Pradesh, officials said on Friday (December 4, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The incident involving train number 12557, travelling from Anand Vihar Terminal in Delhi to Muzaffarpur Junction in Bihar, occurred near Kapoor Company bridge at around 5.30 p.m. on Thursday (December 3, 2026), leaving passengers stranded for nearly one-and-a-half hours, officials said.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The train finally left for Muzaffarpur at around 7 p.m., bringing relief to passengers who had been waiting for nearly 90 minutes.",
+          "vocabList": [
+            "Saptkranti",
+            "Superfast",
+            "Stranded",
+            "Coupling",
+            "Entering",
+            "Moradabad"
+          ],
+          "summary": "The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling with the front portion of the train came undone while it was entering the railway yard at Moradabad station in Uttar Pradesh, officials said on Friday (December 4, 2026).",
+          "keyPoints": "• The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling with the front portion of the train came undone while it was entering the railway yard at Moradabad station in Uttar Pradesh, officials said on Friday (December 4, 2026).<br>• The incident involving train number 12557, travelling from Anand Vihar Terminal in Delhi to Muzaffarpur Junction in Bihar, occurred near Kapoor Company bridge at around 5.30 p.m. on Thursday (December 3, 2026), leaving passengers stranded for nearly one-and-a-half hours, officials said.<br>• While the engine and the front portion of the train moved ahead, around 12 coaches got detached and remained behind, leaving passengers confused and alarmed."
+        },
         {
           "category": "national",
           "categoryLabel": "🏛️ National & Polity",
@@ -1047,97 +1138,6 @@
           ],
           "summary": "The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi. Ka. Park to Kilpauk Garden Road, on Friday.",
           "keyPoints": "• The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi. Ka. Park to Kilpauk Garden Road, on Friday.<br>• The drive was carried out in the Anna Nagar Zone with the assistance of police personnel. Hoarding poles, footpath encroachments and unused street shops were removed from both sides of the road.<br>• A team of 21 workers, along with two excavators, two small earthmovers, and three lorries, was deployed for the operation. GCC officials, including the Assistant Commissioner, the zonal officer, and the engineering staff, participated in the drive."
-        },
-        {
-          "category": "national",
-          "categoryLabel": "🏛️ National & Polity",
-          "title": "T.N. Ministerial team inspects rainfall-deficit areas in Villupuram",
-          "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-ministerial-team-inspects-rainfall-deficit-areas-in-villupuram/article71776239.ece",
-          "pubDate": "Sat, 05 Dec 2026 01:00:09 +0530",
-          "dateIso": "2026-12-05",
-          "dateDisplay": "05 Dec 2026",
-          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-          "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
-          "fullParagraphs": [
-            "A ministerial team led by Rural Development and Water Resources Minister N. Anand on Thursday inspected the impact of rainfall-deficit in Villupuram district and held consultative meetings with farmers to assess crop and livelihood losses.",
-            "The team comprising Mr. Anand, Ministers Aadhav Arjuna, K.A. Sengottaiyan, V. Gandhiraj and R. Vinoth inspected a dried agricultural well in Melpakkam, reviewed the groundwater levels, and the area under cultivation. The team also visited the Veedur dam in Tindivanam taluk.",
-            "The water level in the dam stood at 14.5 feet, against its capacity of 32 feet. Last year, the dam reached its full capacity and 5,779 cusecs of water was released through the main canal for 135 days, Mr. Anand said.",
-            "The Minsterial team also met representatives of various farmers associations at the Villupuram Collectorate and heard their grievances.",
-            "B. Chandramohan, Additional Chief Secretary and Commissioner of Revenue Adminstration and Disaster Management, Villupuram Collector Sheik Abdul Rahman and senior officials were present."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> A ministerial team led by Rural Development and Water Resources Minister N.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Anand on Thursday inspected the impact of rainfall-deficit in Villupuram district and held consultative meetings with farmers to assess crop and livelihood losses. Anand, Ministers Aadhav Arjuna, K.A.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Chandramohan, Additional Chief Secretary and Commissioner of Revenue Adminstration and Disaster Management, Villupuram Collector Sheik Abdul Rahman and senior officials were present.",
-          "vocabList": [
-            "Ministerial",
-            "Resources",
-            "Thursday",
-            "Inspected",
-            "Rainfall",
-            "Villupuram"
-          ],
-          "summary": "A ministerial team led by Rural Development and Water Resources Minister N. Anand on Thursday inspected the impact of rainfall-deficit in Villupuram district and held consultative meetings with farmers to assess crop and livelihood losses.",
-          "keyPoints": "• A ministerial team led by Rural Development and Water Resources Minister N. Anand on Thursday inspected the impact of rainfall-deficit in Villupuram district and held consultative meetings with farmers to assess crop and livelihood losses.<br>• The team comprising Mr. Anand, Ministers Aadhav Arjuna, K.A. Sengottaiyan, V. Gandhiraj and R. Vinoth inspected a dried agricultural well in Melpakkam, reviewed the groundwater levels, and the area under cultivation. The team also visited the Veedur dam in Tindivanam taluk.<br>• The water level in the dam stood at 14.5 feet, against its capacity of 32 feet. Last year, the dam reached its full capacity and 5,779 cusecs of water was released through the main canal for 135 days, Mr. Anand said."
-        },
-        {
-          "category": "national",
-          "categoryLabel": "🏛️ National & Polity",
-          "title": "Parliament’s Winter Session likely to begin on Dec. 21",
-          "link": "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece",
-          "pubDate": "Sat, 05 Dec 2026 00:57:13 +0530",
-          "dateIso": "2026-12-05",
-          "dateDisplay": "05 Dec 2026",
-          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/sfjhjw/article71777735.ece/alternates/LANDSCAPE_1200/20261203403L.jpg",
-          "fullParagraphs": [
-            "The Winter Session of Parliament is likely to begin on December 21 and continue till December 30, a government communication said on Friday (December 4, 2026).",
-            "These dates were mentioned in the communication from the government to the Rajya Sabha Secretariat. A similar communication for the Lok Sabha is awaited.",
-            "The communication came on the same day the Monsoon Session was prorogued by President Droupadi Murmu. The first part of the Monsoon Session was adjourned sine die on August 13 and reconvened from November 30 to December 3 for a special sitting to clear the delimitation legislative package.",
-            "Both Houses of Parliament were kept in suspended animation for over 100 days, breaking the previous record of 87 days in 2008.",
-            "The Lok Sabha and the Rajya Sabha were adjourned sine die on Thursday (December 3, 2026), bringing the eighth session of the 18th Lok Sabha to a close after the passage of the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, the Delimitation Bill, 2026, and the Union Territories (Laws) Amendment Bill, 2026.",
-            "Eighth session of current Lok Sabha ends; productivity of special sitting was 180%, says Speaker",
-            "Congress general secretary (communications) Jairam Ramesh, in a post on X, said the Monsoon Session was kept alive only to allow the government to call a session at short notice. “The Monsoon Session was first adjourned sine die on Aug. 13. It was then kept alive and continuing for well over a record 105 days. This was to enable a special session to be called at short notice once the Modi Govt had been able to manufacture, in a super-tainted manner, the required two-thirds majority in the Lok Sabha to pass the Delimitation Bills,” he said in the post.",
-            "The four-day special sitting of Parliament saw the Opposition members mock the government over the extended Monsoon Session, by carrying umbrellas to the House.",
-            "“Never has the Murder Of Democracy in India been so devastatingly true,” Mr. Ramesh added.",
-            "Used abstention to express dissent on Delimitation Bill, says Owaisi; lashes out at Rahul Gandhi",
-            "Lone RJD MP who opposed Delimitation Bill says party will expel three ‘rebel’ colleagues",
-            "New political era begins with passage of Delimitation Bills: PM Modi"
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> The Winter Session of Parliament is likely to begin on December 21 and continue till December 30, a government communication said on Friday (December 4, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> These dates were mentioned in the communication from the government to the Rajya Sabha Secretariat. A similar communication for the Lok Sabha is awaited.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Used abstention to express dissent on Delimitation Bill, says Owaisi; lashes out at Rahul Gandhi Lone RJD MP who opposed Delimitation Bill says party will expel three ‘rebel’ colleagues New political era begins with passage of Delimitation Bills: PM Modi",
-          "vocabList": [
-            "Parliament",
-            "December",
-            "Continue",
-            "Communication",
-            "Mentioned",
-            "Secretariat"
-          ],
-          "summary": "The Winter Session of Parliament is likely to begin on December 21 and continue till December 30, a government communication said on Friday (December 4, 2026).",
-          "keyPoints": "• The Winter Session of Parliament is likely to begin on December 21 and continue till December 30, a government communication said on Friday (December 4, 2026).<br>• These dates were mentioned in the communication from the government to the Rajya Sabha Secretariat. A similar communication for the Lok Sabha is awaited.<br>• The communication came on the same day the Monsoon Session was prorogued by President Droupadi Murmu. The first part of the Monsoon Session was adjourned sine die on August 13 and reconvened from November 30 to December 3 for a special sitting to clear the delimitation legislative package."
-        },
-        {
-          "category": "national",
-          "categoryLabel": "🏛️ National & Polity",
-          "title": "Raksha Expo to impact flight operations at Hyderabad airport between 3 p.m. and 4 p.m. from December 5 to 8",
-          "link": "https://www.thehindu.com/news/cities/Hyderabad/raksha-expo-to-impact-flight-operations-at-hyderabad-airport-between-3-pm-and-4-pm-from-december-5-to-7/article71777182.ece",
-          "pubDate": "Sat, 05 Dec 2026 00:53:25 +0530",
-          "dateIso": "2026-12-05",
-          "dateDisplay": "05 Dec 2026",
-          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/pni2m8/article71777207.ece/alternates/LANDSCAPE_1200/Air-travel-fromGPRGENRF7.4.jpg.jpg",
-          "fullParagraphs": [
-            "People taking flights at Rajiv Gandhi International Airport, Shamshabad on Hyderabad outskirts, late in the afternoon in the next four days may want to plan their travel in advance as the airport authorities said flight operations at the airport will be impacted between 3.00 p.m. and 4.00 p.m. from Saturday to Tuesday (December 5 to 8, 2026) due to temporary airspace restrictions for Raksha Expo 2026, being organised by the Telangana government.",
-            "“Passengers travelling during the above said dates are advised to check with their respective airlines for the latest updates on departure and arrival times. Please plan your travel to and from the airport accordingly, allowing additional time for your commute. You may consider authorised airport taxis at arrivals, app based cabs, car rentals, and the Pushpak Airport bus,” said an advisory issued on Friday (December 4, 2026)."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> People taking flights at Rajiv Gandhi International Airport, Shamshabad on Hyderabad outskirts, late in the afternoon in the next four days may want to plan their travel in advance as the airport authorities said flight operations at the airport will be impacted between 3.00 p.m.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> from Saturday to Tuesday (December 5 to 8, 2026) due to temporary airspace restrictions for Raksha Expo 2026, being organised by the Telangana government. “Passengers travelling during the above said dates are advised to check with their respective airlines for the latest updates on departure and arrival times.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> You may consider authorised airport taxis at arrivals, app based cabs, car rentals, and the Pushpak Airport bus,” said an advisory issued on Friday (December 4, 2026).",
-          "vocabList": [
-            "Shamshabad",
-            "Hyderabad",
-            "Outskirts",
-            "Afternoon",
-            "Authorities",
-            "Operations"
-          ],
-          "summary": "People taking flights at Rajiv Gandhi International Airport, Shamshabad on Hyderabad outskirts, late in the afternoon in the next four days may want to plan their travel in advance as the airport authorities said flight operations at the airport will be impacted between 3.00 p.m. and 4.00 p.m. from Saturday to Tuesday (December 5 to 8, 2026) due to temporary airspace restrictions for Raksha Expo 2026, being organised by the Telangana government.",
-          "keyPoints": "• People taking flights at Rajiv Gandhi International Airport, Shamshabad on Hyderabad outskirts, late in the afternoon in the next four days may want to plan their travel in advance as the airport authorities said flight operations at the airport will be impacted between 3.00 p.m. and 4.00 p.m. from Saturday to Tuesday (December 5 to 8, 2026) due to temporary airspace restrictions for Raksha Expo 2026, being organised by the Telangana government.<br>• “Passengers travelling during the above said dates are advised to check with their respective airlines for the latest updates on departure and arrival times. Please plan your travel to and from the airport accordingly, allowing additional time for your commute. You may consider authorised airport taxis at arrivals, app based cabs, car rentals, and the Pushpak Airport bus,” said an advisory issued on Friday (December 4, 2026)."
         },
         {
           "category": "economy",
@@ -1348,6 +1348,36 @@
         {
           "category": "ir",
           "categoryLabel": "🌐 International Relations",
+          "title": "At least 23 African migrants die after boat sinks off Tunisia",
+          "link": "https://www.thehindu.com/news/international/several-african-migrants-die-after-boat-sinks-off-tunisia-updates/article71778822.ece",
+          "pubDate": "Sat, 05 Dec 2026 02:35:16 +0530",
+          "dateIso": "2026-12-05",
+          "dateDisplay": "05 Dec 2026",
+          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+          "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+          "fullParagraphs": [
+            "At least 23 migrants ​from sub-Saharan African countries died when ‌their boat sank off the Tunisian ​coast on Friday (December 4, 2026), ⁠in the latest deadly incident involving migrants attempting to cross the ‌Mediterranean, the head of a migrant rights group ‌said.",
+            "Fifteen others had been ‌rescued, ⁠while searches were underway ⁠for possible missing persons.",
+            "Mostafa Abdelkebir, the head of the Tunisian Observatory for ​Human Rights, ‌said that four children were among the bodies of migrants recovered.",
+            "Tunisia was once a ‌major departure point for ​migrants crossing the Mediterranean, but departures have fallen sharply over ⁠the past two years amid a crackdown and ‌tighter maritime controls, backed by European funding and modern border-monitoring equipment.",
+            "Radio Monastir said the boat had departed from the coast of Maloulch near Mahdia ‌city.",
+            "The central Mediterranean route from ​the North African coast is one of the world’s ⁠deadliest migration routes, used by migrants ⁠from Africa and the Middle East seeking ‌to reach Europe, often in overcrowded or unseaworthy boats."
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> At least 23 migrants ​from sub-Saharan African countries died when ‌their boat sank off the Tunisian ​coast on Friday (December 4, 2026), ⁠in the latest deadly incident involving migrants attempting to cross the ‌Mediterranean, the head of a migrant rights group ‌said.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Fifteen others had been ‌rescued, ⁠while searches were underway ⁠for possible missing persons. Mostafa Abdelkebir, the head of the Tunisian Observatory for ​Human Rights, ‌said that four children were among the bodies of migrants recovered.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The central Mediterranean route from ​the North African coast is one of the world’s ⁠deadliest migration routes, used by migrants ⁠from Africa and the Middle East seeking ‌to reach Europe, often in overcrowded or unseaworthy boats.",
+          "vocabList": [
+            "Migrants",
+            "Tunisian",
+            "December",
+            "Incident",
+            "Involving",
+            "Attempting"
+          ],
+          "summary": "At least 23 migrants ​from sub-Saharan African countries died when ‌their boat sank off the Tunisian ​coast on Friday (December 4, 2026), ⁠in the latest deadly incident involving migrants attempting to cross the ‌Mediterranean, the head of a migrant rights group ‌said.",
+          "keyPoints": "• At least 23 migrants ​from sub-Saharan African countries died when ‌their boat sank off the Tunisian ​coast on Friday (December 4, 2026), ⁠in the latest deadly incident involving migrants attempting to cross the ‌Mediterranean, the head of a migrant rights group ‌said.<br>• Fifteen others had been ‌rescued, ⁠while searches were underway ⁠for possible missing persons.<br>• Mostafa Abdelkebir, the head of the Tunisian Observatory for ​Human Rights, ‌said that four children were among the bodies of migrants recovered."
+        },
+        {
+          "category": "ir",
+          "categoryLabel": "🌐 International Relations",
           "title": "Trump doesn't expect Putin at Florida G20 Summit; Russia to send top official",
           "link": "https://www.thehindu.com/news/international/trump-doesnt-expect-putin-at-florida-g20-summit-russia-to-send-top-official/article71778694.ece",
           "pubDate": "Sat, 05 Dec 2026 01:48:41 +0530",
@@ -1502,42 +1532,6 @@
           ],
           "summary": "Hezbollah official Wafiq Safa on Friday (December 4, 2026) threatened to \"cut off\" the hand of anyone who targets the party's members or weapons, after the Lebanese government decided to refer a case involving a shipment of explosives to an exceptional criminal court.",
           "keyPoints": "• Hezbollah official Wafiq Safa on Friday (December 4, 2026) threatened to \"cut off\" the hand of anyone who targets the party's members or weapons, after the Lebanese government decided to refer a case involving a shipment of explosives to an exceptional criminal court.<br>• Lebanon's cabinet on Tuesday (December 1, 2026) referred the case, which involves a truck loaded with explosives belonging to Hezbollah that was seized in October while it was transporting them from eastern Lebanon towards Beirut.<br>• The judiciary has charged 13 people in the case, including two men who were arrested on the scene and remain in custody."
-        },
-        {
-          "category": "ir",
-          "categoryLabel": "🌐 International Relations",
-          "title": "Bangladesh's NCP cautions government against 'embracing' Pakistan while opposing India",
-          "link": "https://www.thehindu.com/news/international/bangladeshs-ncp-cautions-government-against-embracing-pakistan-while-opposing-india/article71778483.ece",
-          "pubDate": "Fri, 04 Dec 2026 23:10:06 +0530",
-          "dateIso": "2026-12-05",
-          "dateDisplay": "05 Dec 2026",
-          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-          "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
-          "fullParagraphs": [
-            "Bangladesh's National Citizen Party, which emerged from the student-led uprising that toppled Sheikh Hasina in August 2024, has warned the government against \"embracing\" Pakistan while opposing India, demanding that Islamabad first offer an unconditional apology for the atrocities committed during the 1971 Liberation War.",
-            "Addressing a rally in Cumilla, about 100 km from Dhaka, on Wednesday (December 2, 2026), NCP Senior Joint Convener Nasiruddin Patwary said Bangladesh should rely on its own people rather than seek support from either India or Pakistan, The Daily Star newspaper reported.",
-            "ALSO WATCH Sheikh Hasina’s return to Dhaka: What it means for India-Bangladesh ties | Worldview",
-            "\"While seeking freedom from India's hegemony, there is no need to embrace Pakistan. We need neither Pakistan nor India. The people of Bangladesh are sufficient for this country.",
-            "\"So, I would urge BNP [Bangladesh Nationalist Party] not to embrace Pakistan while opposing India,\" he said.",
-            "Mr. Patwary's remarks come against the backdrop of a gradual revival of Bangladesh-Pakistan ties following the ouster of Hasina, with the two countries stepping up diplomatic, economic and security engagement under the interim administration of Muhammad Yunus and subsequently the BNP government led by Tarique Rahman.",
-            "Referring to the 1971 Liberation War, the NCP leader said Bangladesh has not forgotten the humiliation and deprivation inflicted by Pakistan.",
-            "\"We have not forgotten the humiliation and deprivation inflicted on the people of Bangladesh by Pakistan in 1971.",
-            "\"If Pakistan offers an unconditional apology to Bangladesh, acknowledges its responsibility for the atrocities committed here and agrees to return the money owed to us, we are ready to sit for discussions. Not before that,\" he said.",
-            "Mr. Patwary's remarks assume significance as the BNP government has continued to expand engagement with Pakistan, marking a departure from the traditionally frosty relationship between the two countries.",
-            "Bangladesh's engagement with Pakistan has gathered momentum after years of strained relations over the legacy of the 1971 Liberation War, when the Pakistani military carried out a brutal crackdown in what was then East Pakistan.",
-            "Following the Pakistani military crackdown, India provided shelter to millions of refugees fleeing East Pakistan."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> Bangladesh's National Citizen Party, which emerged from the student-led uprising that toppled Sheikh Hasina in August 2024, has warned the government against \"embracing\" Pakistan while opposing India, demanding that Islamabad first offer an unconditional apology for the atrocities committed during the 1971 Liberation War.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Addressing a rally in Cumilla, about 100 km from Dhaka, on Wednesday (December 2, 2026), NCP Senior Joint Convener Nasiruddin Patwary said Bangladesh should rely on its own people rather than seek support from either India or Pakistan, The Daily Star newspaper reported. ALSO WATCH Sheikh Hasina’s return to Dhaka: What it means for India-Bangladesh ties | Worldview \"While seeking freedom from India's hegemony, there is no need to embrace Pakistan.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Following the Pakistani military crackdown, India provided shelter to millions of refugees fleeing East Pakistan.",
-          "vocabList": [
-            "Bangladesh",
-            "Uprising",
-            "Embracing",
-            "Pakistan",
-            "Opposing",
-            "Demanding"
-          ],
-          "summary": "Bangladesh's National Citizen Party, which emerged from the student-led uprising that toppled Sheikh Hasina in August 2024, has warned the government against \"embracing\" Pakistan while opposing India, demanding that Islamabad first offer an unconditional apology for the atrocities committed during the 1971 Liberation War.",
-          "keyPoints": "• Bangladesh's National Citizen Party, which emerged from the student-led uprising that toppled Sheikh Hasina in August 2024, has warned the government against \"embracing\" Pakistan while opposing India, demanding that Islamabad first offer an unconditional apology for the atrocities committed during the 1971 Liberation War.<br>• Addressing a rally in Cumilla, about 100 km from Dhaka, on Wednesday (December 2, 2026), NCP Senior Joint Convener Nasiruddin Patwary said Bangladesh should rely on its own people rather than seek support from either India or Pakistan, The Daily Star newspaper reported.<br>• ALSO WATCH Sheikh Hasina’s return to Dhaka: What it means for India-Bangladesh ties | Worldview"
         },
         {
           "category": "scitech",
@@ -3766,32 +3760,116 @@
       "id": "gk_05 Dec 2026_1",
       "cat": "🏛️ National & Polity",
       "date": "05 Dec 2026",
-      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement o...\"?",
-      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement o...\"?",
-      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement o...\"?",
+      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear imp...\"?",
+      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear imp...\"?",
+      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear imp...\"?",
       "optsEn": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Integrate pan-India CCTV network, Amit Shah tells top police officers",
+        "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on tw...",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsHi": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Integrate pan-India CCTV network, Amit Shah tells top police officers",
+        "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on tw...",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsMr": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Integrate pan-India CCTV network, Amit Shah tells top police officers",
+        "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on tw...",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
       "ans": 1,
-      "explanation": "<strong>1. Core Context & Background:</strong> Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement of beat policing and strengthening of railway security infrastructure, while inaugurating the 61st annual Directors General of Police (DGPs) conference at Tirupati in Andhra Pradesh.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> He emphasised on effective beat policing for crime prevention, fight against narcotics and for promoting a people-friendly image of the police. Prime Minister Narendra Modi will attend the conference, organised by the Intelligence Bureau (IB) on December 5 and 6 and participate in deliberations on key national security and policing issues.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Over the next two days, other important issues would be discussed, including Vision Document 2047 for Policing, Vision Document on Narcotics Control (2026-2029), Transition Strategy in Post-Left Wing Extremism (LWE) Landscape, Assessing the Impact of Nyaya Sanhita after two years, Cyber Safe Bharat and Harnessing of Space Technology: Balancing Growth with National Security."
+      "explanation": "<strong>1. Core Context & Background:</strong> The Government ENT Hospital at Koti in Hyderabad has become the first government hospital in the country to perform a cochlear implant surgery using the NEXA system, according to a hospital press release.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The procedure was performed on Friday on a two-year-old girl from Vanasthalipuram under the Telangana Chief Minister’s Relief Fund (CMRF). Sreenivas said the advanced implant system would simplify long-term device management for families and provide access to future technological advancements.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Karuna and Manish Kumar, anaesthetist K."
     },
     {
       "id": "gk_05 Dec 2026_2",
+      "cat": "🏛️ National & Polity",
+      "date": "05 Dec 2026",
+      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core ...\"?",
+      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core ...\"?",
+      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core ...\"?",
+      "optsEn": [
+        "What changes does delimitation package propose? | Explained",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsHi": [
+        "What changes does delimitation package propose? | Explained",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsMr": [
+        "What changes does delimitation package propose? | Explained",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "ans": 0,
+      "explanation": "<strong>1. Core Context & Background:</strong> The story so far : Between November 30 and December 3, 2026, Parliament considered and passed the delimitation package , the core of which is the Constitution (132nd Amendment) Bill, 2026, and the Delimitation (Second) Bill, 2026.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The Bill amends eight Articles of the Constitution, specifically Articles 54, 55, 81, 82, 170, 330, 332, and 334A, to redesign the architecture of parliamentary representation in India, and establish a fresh balance between the principles of federalism (the rights of States) and democracy (the one person, one vote, one value principle). The Bill increases the maximum permissible strength of the Lok Sabha from 550 to 850 members.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Delimitation / India / The Hindu Explains / politics / government"
+    },
+    {
+      "id": "gk_05 Dec 2026_3",
+      "cat": "🏛️ National & Polity",
+      "date": "05 Dec 2026",
+      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling w...\"?",
+      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling w...\"?",
+      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling w...\"?",
+      "optsEn": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Train splits into two after coupling failure in U.P.'s Moradabad, passengers stran...",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsHi": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Train splits into two after coupling failure in U.P.'s Moradabad, passengers stran...",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsMr": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Train splits into two after coupling failure in U.P.'s Moradabad, passengers stran...",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "ans": 2,
+      "explanation": "<strong>1. Core Context & Background:</strong> The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling with the front portion of the train came undone while it was entering the railway yard at Moradabad station in Uttar Pradesh, officials said on Friday (December 4, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The incident involving train number 12557, travelling from Anand Vihar Terminal in Delhi to Muzaffarpur Junction in Bihar, occurred near Kapoor Company bridge at around 5.30 p.m. on Thursday (December 3, 2026), leaving passengers stranded for nearly one-and-a-half hours, officials said.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The train finally left for Muzaffarpur at around 7 p.m., bringing relief to passengers who had been waiting for nearly 90 minutes."
+    },
+    {
+      "id": "gk_05 Dec 2026_4",
+      "cat": "🏛️ National & Polity",
+      "date": "05 Dec 2026",
+      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement o...\"?",
+      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement o...\"?",
+      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement o...\"?",
+      "optsEn": [
+        "Integrate pan-India CCTV network, Amit Shah tells top police officers",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsHi": [
+        "Integrate pan-India CCTV network, Amit Shah tells top police officers",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsMr": [
+        "Integrate pan-India CCTV network, Amit Shah tells top police officers",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "ans": 0,
+      "explanation": "<strong>1. Core Context & Background:</strong> Union Home Minister Amit Shah on Friday (December 4, 2026) called for the integration of the pan-India CCTV network, enhancement of beat policing and strengthening of railway security infrastructure, while inaugurating the 61st annual Directors General of Police (DGPs) conference at Tirupati in Andhra Pradesh.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> He emphasised on effective beat policing for crime prevention, fight against narcotics and for promoting a people-friendly image of the police. Prime Minister Narendra Modi will attend the conference, organised by the Intelligence Bureau (IB) on December 5 and 6 and participate in deliberations on key national security and policing issues.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Over the next two days, other important issues would be discussed, including Vision Document 2047 for Policing, Vision Document on Narcotics Control (2026-2029), Transition Strategy in Post-Left Wing Extremism (LWE) Landscape, Assessing the Impact of Nyaya Sanhita after two years, Cyber Safe Bharat and Harnessing of Space Technology: Balancing Growth with National Security."
+    },
+    {
+      "id": "gk_05 Dec 2026_5",
       "cat": "🏛️ National & Polity",
       "date": "05 Dec 2026",
       "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Accusing the Congress party of pursuing “obstructive politics”, Prime Minister Narendra Modi has said the recent Parliamentary ses...\"?",
@@ -3800,26 +3878,26 @@
       "optsEn": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel",
-        "Delimitation Bills unmasked the real face of Congress: PM Modi"
+        "Delimitation Bills unmasked the real face of Congress: PM Modi",
+        "Inter-State Council Constitutional Review Panel"
       ],
       "optsHi": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel",
-        "Delimitation Bills unmasked the real face of Congress: PM Modi"
+        "Delimitation Bills unmasked the real face of Congress: PM Modi",
+        "Inter-State Council Constitutional Review Panel"
       ],
       "optsMr": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel",
-        "Delimitation Bills unmasked the real face of Congress: PM Modi"
+        "Delimitation Bills unmasked the real face of Congress: PM Modi",
+        "Inter-State Council Constitutional Review Panel"
       ],
-      "ans": 3,
+      "ans": 2,
       "explanation": "<strong>1. Core Context & Background:</strong> Accusing the Congress party of pursuing “obstructive politics”, Prime Minister Narendra Modi has said the recent Parliamentary session on the Delimitation Bills linked to operationalising women’s reservation has clearly left the party “unmasked”.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> In his first public meeting after the passing of the Bills and the first public appearance outside of Delhi, Mr. Modi addressed a road show titled ‘Nari Shakti - Harathi’ in Tirupati on December 4, Friday, as a tribute to the women’s success in achieving 33% reservation.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Pawan Kalyan, Minister for HRD Nara Lokesh and other Union and State Ministers took part."
     },
     {
-      "id": "gk_05 Dec 2026_3",
+      "id": "gk_05 Dec 2026_6",
       "cat": "🏛️ National & Polity",
       "date": "05 Dec 2026",
       "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi. Ka. Park to ...\"?",
@@ -3828,107 +3906,23 @@
       "optsEn": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel",
-        "37 encroachments cleared from Anna Nagar Zone"
+        "37 encroachments cleared from Anna Nagar Zone",
+        "Inter-State Council Constitutional Review Panel"
       ],
       "optsHi": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel",
-        "37 encroachments cleared from Anna Nagar Zone"
+        "37 encroachments cleared from Anna Nagar Zone",
+        "Inter-State Council Constitutional Review Panel"
       ],
       "optsMr": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel",
-        "37 encroachments cleared from Anna Nagar Zone"
+        "37 encroachments cleared from Anna Nagar Zone",
+        "Inter-State Council Constitutional Review Panel"
       ],
-      "ans": 3,
+      "ans": 2,
       "explanation": "<strong>1. Core Context & Background:</strong> The Greater Chennai Corporation (GCC) removed 37 encroachments along a 1.8-km stretch in Pulla Avenue, from Thiru Vi.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Park to Kilpauk Garden Road, on Friday. The drive was carried out in the Anna Nagar Zone with the assistance of police personnel.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> GCC officials, including the Assistant Commissioner, the zonal officer, and the engineering staff, participated in the drive."
-    },
-    {
-      "id": "gk_05 Dec 2026_4",
-      "cat": "🏛️ National & Polity",
-      "date": "05 Dec 2026",
-      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"A ministerial team led by Rural Development and Water Resources Minister N. Anand on Thursday inspected the impact of rainfall-def...\"?",
-      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"A ministerial team led by Rural Development and Water Resources Minister N. Anand on Thursday inspected the impact of rainfall-def...\"?",
-      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"A ministerial team led by Rural Development and Water Resources Minister N. Anand on Thursday inspected the impact of rainfall-def...\"?",
-      "optsEn": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "T.N. Ministerial team inspects rainfall-deficit areas in Villupuram",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsHi": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "T.N. Ministerial team inspects rainfall-deficit areas in Villupuram",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsMr": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "T.N. Ministerial team inspects rainfall-deficit areas in Villupuram",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "ans": 2,
-      "explanation": "<strong>1. Core Context & Background:</strong> A ministerial team led by Rural Development and Water Resources Minister N.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Anand on Thursday inspected the impact of rainfall-deficit in Villupuram district and held consultative meetings with farmers to assess crop and livelihood losses. Anand, Ministers Aadhav Arjuna, K.A.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Chandramohan, Additional Chief Secretary and Commissioner of Revenue Adminstration and Disaster Management, Villupuram Collector Sheik Abdul Rahman and senior officials were present."
-    },
-    {
-      "id": "gk_05 Dec 2026_5",
-      "cat": "🏛️ National & Polity",
-      "date": "05 Dec 2026",
-      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"The Winter Session of Parliament is likely to begin on December 21 and continue till December 30, a government communication said ...\"?",
-      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"The Winter Session of Parliament is likely to begin on December 21 and continue till December 30, a government communication said ...\"?",
-      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"The Winter Session of Parliament is likely to begin on December 21 and continue till December 30, a government communication said ...\"?",
-      "optsEn": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Parliament’s Winter Session likely to begin on Dec. 21",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsHi": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Parliament’s Winter Session likely to begin on Dec. 21",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsMr": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Parliament’s Winter Session likely to begin on Dec. 21",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "ans": 2,
-      "explanation": "<strong>1. Core Context & Background:</strong> The Winter Session of Parliament is likely to begin on December 21 and continue till December 30, a government communication said on Friday (December 4, 2026).<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> These dates were mentioned in the communication from the government to the Rajya Sabha Secretariat. A similar communication for the Lok Sabha is awaited.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Used abstention to express dissent on Delimitation Bill, says Owaisi; lashes out at Rahul Gandhi Lone RJD MP who opposed Delimitation Bill says party will expel three ‘rebel’ colleagues New political era begins with passage of Delimitation Bills: PM Modi"
-    },
-    {
-      "id": "gk_05 Dec 2026_6",
-      "cat": "🏛️ National & Polity",
-      "date": "05 Dec 2026",
-      "qEn": "[05 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"People taking flights at Rajiv Gandhi International Airport, Shamshabad on Hyderabad outskirts, late in the afternoon in the next ...\"?",
-      "qHi": "[05 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"People taking flights at Rajiv Gandhi International Airport, Shamshabad on Hyderabad outskirts, late in the afternoon in the next ...\"?",
-      "qMr": "[05 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"People taking flights at Rajiv Gandhi International Airport, Shamshabad on Hyderabad outskirts, late in the afternoon in the next ...\"?",
-      "optsEn": [
-        "Raksha Expo to impact flight operations at Hyderabad airport between 3 p.m. and 4 ...",
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsHi": [
-        "Raksha Expo to impact flight operations at Hyderabad airport between 3 p.m. and 4 ...",
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsMr": [
-        "Raksha Expo to impact flight operations at Hyderabad airport between 3 p.m. and 4 ...",
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "ans": 0,
-      "explanation": "<strong>1. Core Context & Background:</strong> People taking flights at Rajiv Gandhi International Airport, Shamshabad on Hyderabad outskirts, late in the afternoon in the next four days may want to plan their travel in advance as the airport authorities said flight operations at the airport will be impacted between 3.00 p.m.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> from Saturday to Tuesday (December 5 to 8, 2026) due to temporary airspace restrictions for Raksha Expo 2026, being organised by the Telangana government. “Passengers travelling during the above said dates are advised to check with their respective airlines for the latest updates on departure and arrival times.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> You may consider authorised airport taxis at arrivals, app based cabs, car rentals, and the Pushpak Airport bus,” said an advisory issued on Friday (December 4, 2026)."
     },
     {
       "id": "gk_05 Dec 2026_7",
