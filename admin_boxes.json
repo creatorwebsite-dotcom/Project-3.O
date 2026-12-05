@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05 17:15:57",
+  "updated_at": "2026-12-05 20:20:32",
   "window_days": 15,
   "category_counts": {
     "latest_jobs": 206,
     "results": 36,
     "admit_cards": 67,
-    "answer_keys": 27,
+    "answer_keys": 29,
     "syllabus": 12,
     "admissions": 14
   },
@@ -17,6 +17,15 @@
       "url": "https://ibpsreg.ibps.in/rrboaxvaug26/",
       "details": "Name Of Post : IBPS Rural Regional Bank (Gramin Bank) RRB 15th Recruitment 2026 : Office Assistant, Officer Scale I, II, III Pre Admit Card (Scale I) for 13706 Post Post Date / Update : 28 November 2026 | 08:12 PM Short Information IBPS Rural Regional Bank (RRB) XV Recruitment 2026. Those candidates who are interested in this IBPS RRB 15th Office Assistant, Officer Scale I, Officer Scale II and Officer Scale III Examination can Download Admit Card. Read the notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
       "rushScore": 140,
+      "active": true
+    },
+    {
+      "id": "8ec8a282f62b",
+      "title": "UPESSC UP Primary Teacher Answer Key 2026",
+      "sub": "Date Extended",
+      "url": "https://www.upessc.net/upesscdec2026supertetQC/Login.aspx",
+      "details": "The Uttar Pradesh Education Service Selection Commission (UPESSC) has released the UPESSC UP Primary Teacher Answer Key 2026 on 4 December 2026 for the Assistant Teacher (Primary Teacher) recruitment examination under Advertisement No. 05/2026. Candidates who appeared for the written examination on 3 December 2026 can check the provisional answer key through the official website, upessc.up.gov.in.",
+      "rushScore": 138,
       "active": true
     },
     {
@@ -52,15 +61,6 @@
       "sub": "Admit Card",
       "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
       "details": "Name Of Post : MPESB MP Police Constable General Duty Recruitment 2026 Admit Card for 7500 Post Post Date / Update : 03 December 2026 | 12:17 AM Short Information Madhya Pradesh Employee Selection Board (MPESB) has released MP Police Constable GD General Duty Recruitment Notification 2026. Those candidates who are Enrolled in this MPESB MP Police Constable GD Recruitment Exam 2026 can Download Admit Card. Read the notification for recruitment eligibility, post information, selection procedure, Practice Test, pay scale and all other information.",
-      "rushScore": 118,
-      "active": true
-    },
-    {
-      "id": "dc6e33d712a5",
-      "title": "Railway RRB NTPC Graduate Level Exam Date 2026",
-      "sub": "Admit Card",
-      "url": "https://www.rrbapply.gov.in/#/auth/landing",
-      "details": "Name Of Post : Railway RRB Non Technical Popular Categories NTPC Graduate Level CEN 06/2026 Recruitment 2026 Exam Date for 3548 Post Post Date / Update : 01 December 2026 | 05:42 PM Short Information Indian Railway Railway Recruitment Board RRB Non Technical Popular Categories Non Technical Popular Categories Graduate Level Recruitment CEN 06/2026. Those candidates who are Enrolled in This RRB NTPC CEN 06/2026 Vacancy Can Download Exam Schedule Notice. eligibility, post information, selection procedure, Details, age limit, pay scale and all other information.",
       "rushScore": 118,
       "active": true
     }
