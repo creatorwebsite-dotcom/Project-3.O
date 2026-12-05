@@ -1,12 +1,12 @@
 {
-  "updatedAt": "06 Dec 2026, 02:46 AM IST",
+  "updatedAt": "06 Dec 2026, 03:58 AM IST",
   "currentDateIso": "2026-12-06",
   "currentDateDisplay": "06 Dec 2026",
   "availableDates": [
     {
       "dateIso": "2026-12-06",
       "dateDisplay": "06 Dec 2026",
-      "updatedAt": "06 Dec 2026, 02:46 AM IST",
+      "updatedAt": "06 Dec 2026, 03:58 AM IST",
       "articleCount": 30
     },
     {
@@ -23,9 +23,39 @@
     }
   ],
   "hookLine1": "The Hindu Printed Broadsheet & Editorial Digest (06 Dec 2026)",
-  "hookLine2": "100% In-App Full Newspaper Pages & Deep Editorial Analysis • Updated: 06 Dec 2026, 02:46 AM IST",
+  "hookLine2": "100% In-App Full Newspaper Pages & Deep Editorial Analysis • Updated: 06 Dec 2026, 03:58 AM IST",
   "totalArticles": 30,
   "articles": [
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Opposing govt policy on merit should not be termed as anti-national: Mirwaiz Umar Farooq",
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/opposing-govt-policy-on-merit-should-not-be-termed-as-anti-national-mirwaiz-umar-farooq/article71781563.ece",
+      "pubDate": "Sun, 06 Dec 2026 03:09:52 +0530",
+      "dateIso": "2026-12-06",
+      "dateDisplay": "06 Dec 2026",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/msyo9f/article71782111.ece/alternates/LANDSCAPE_1200/12205_25_4_2025_15_18_46_4_27_PAHALGAMTERRORATTACKHOUSESOFLETTERRORISTSDEMOLISHEDINKASHMIR_SGR_25_04_2025.JPG",
+      "fullParagraphs": [
+        "Kashmir chief cleric Mirwaiz Umar Farooq, who allegedly faces frequent house detention over his statements, on Saturday (December 5, 2026) said opposing a government policy on merit should not invite the label of being anti-national.",
+        "“For a healthy democracy to flourish, a strong opposition is essential, and governments must provide space for differing viewpoints rather than stifle them. Opposing a government policy on merit should not invite the label of being anti-national,” said the Mirwaiz.",
+        "He said unfortunately, a disturbing trend was visible “not only in India but also in neighbouring Bangladesh and Pakistan, where differing political viewpoints are increasingly being met with intolerance”.",
+        "The Mirwaiz, who was allegedly placed under house arrest the past week, said, “Whenever I raise issues or concerns that do not find favour with the authorities, I am prevented from visiting Jama Masjid the following Friday. Such an approach does not augur well for any democratic society and needs serious introspection on the part of those in power.”",
+        "He expressed worry over “the gradual erosion of democratic institutions and shrinking space for dissent”.",
+        "On the recent Bill pertaining to women reservation, the Mirwaiz said, “It was unfortunate to see democratic institutions losing their sanctity, with arm-twisting, threats, inducements and the adoption of means, fair or unfair, increasingly becoming the norm to achieve political objectives.”"
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> Kashmir chief cleric Mirwaiz Umar Farooq, who allegedly faces frequent house detention over his statements, on Saturday (December 5, 2026) said opposing a government policy on merit should not invite the label of being anti-national.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> “For a healthy democracy to flourish, a strong opposition is essential, and governments must provide space for differing viewpoints rather than stifle them. Opposing a government policy on merit should not invite the label of being anti-national,” said the Mirwaiz.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> On the recent Bill pertaining to women reservation, the Mirwaiz said, “It was unfortunate to see democratic institutions losing their sanctity, with arm-twisting, threats, inducements and the adoption of means, fair or unfair, increasingly becoming the norm to achieve political objectives.”",
+      "vocabList": [
+        "Allegedly",
+        "Frequent",
+        "Detention",
+        "Statements",
+        "Saturday",
+        "December"
+      ],
+      "summary": "Kashmir chief cleric Mirwaiz Umar Farooq, who allegedly faces frequent house detention over his statements, on Saturday (December 5, 2026) said opposing a government policy on merit should not invite the label of being anti-national.",
+      "keyPoints": "• Kashmir chief cleric Mirwaiz Umar Farooq, who allegedly faces frequent house detention over his statements, on Saturday (December 5, 2026) said opposing a government policy on merit should not invite the label of being anti-national.<br>• “For a healthy democracy to flourish, a strong opposition is essential, and governments must provide space for differing viewpoints rather than stifle them. Opposing a government policy on merit should not invite the label of being anti-national,” said the Mirwaiz.<br>• He said unfortunately, a disturbing trend was visible “not only in India but also in neighbouring Bangladesh and Pakistan, where differing political viewpoints are increasingly being met with intolerance”."
+    },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
@@ -183,34 +213,6 @@
       ],
       "summary": "Mayor R. Priya inaugurated six completed civic projects worth ₹2.35 crore in Wards 128 and 129 of Kodambakkam Zone on Saturday.",
       "keyPoints": "• Mayor R. Priya inaugurated six completed civic projects worth ₹2.35 crore in Wards 128 and 129 of Kodambakkam Zone on Saturday.<br>• The projects include an upgraded children’s playground, two child care centre buildings, LED street lighting, a rest facility for conservancy workers and a multi-purpose building.<br>• In Ward 128, she inaugurated an upgraded playground at AVM Avenue, Virugambakkam, developed at a cost of ₹88.10 lakh over 13,935 sq. ft. It has a skating rink, walking track, seating, children’s play equipment, an open-air gym, drinking water and lighting facilities. Around 750 children and 500 others are expected to benefit."
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Chennai Corporation holds door-to-door drive to promote waste segregation",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/chennai-corporation-holds-door-to-door-drive-to-promote-waste-segregation/article71781679.ece",
-      "pubDate": "Sun, 06 Dec 2026 00:33:05 +0530",
-      "dateIso": "2026-12-06",
-      "dateDisplay": "06 Dec 2026",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "imageUrl": "https://th-i.thgim.com/public/news/national/tamil-nadu/cpgfhl/article71781671.ece/alternates/LANDSCAPE_1200/garbage%20gcc.jpg",
-      "fullParagraphs": [
-        "The Greater Chennai Corporation (GCC) has imposed fines totalling ₹24.63 lakh on 698 households and establishments for failing to segregate waste at source between November 1 and December 3, 2026.",
-        "As part of its ‘Kuppai Pirippom – Nalai Kaapom’ initiative, the Chennai Corporation distributed 71,265 dry waste collection bags to households and pasted an equal number of awareness stickers on house entrances to monitor segregation practices.",
-        "The GCC has instructed conservancy workers across all 200 wards to collect only segregated waste. Under the Solid Waste Management Rules, 2026, waste generators must separate wet, dry, sanitary and domestic hazardous waste.",
-        "Battery-operated vehicles used for door-to-door collection have been provided with four colour-coded bins. The Corporation is also conducting awareness campaigns in residential areas, schools and commercial establishments to encourage waste segregation."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> The Greater Chennai Corporation (GCC) has imposed fines totalling ₹24.63 lakh on 698 households and establishments for failing to segregate waste at source between November 1 and December 3, 2026.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> As part of its ‘Kuppai Pirippom – Nalai Kaapom’ initiative, the Chennai Corporation distributed 71,265 dry waste collection bags to households and pasted an equal number of awareness stickers on house entrances to monitor segregation practices. The GCC has instructed conservancy workers across all 200 wards to collect only segregated waste.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The Corporation is also conducting awareness campaigns in residential areas, schools and commercial establishments to encourage waste segregation.",
-      "vocabList": [
-        "Corporation",
-        "Totalling",
-        "Households",
-        "Establishments",
-        "Segregate",
-        "November"
-      ],
-      "summary": "The Greater Chennai Corporation (GCC) has imposed fines totalling ₹24.63 lakh on 698 households and establishments for failing to segregate waste at source between November 1 and December 3, 2026.",
-      "keyPoints": "• The Greater Chennai Corporation (GCC) has imposed fines totalling ₹24.63 lakh on 698 households and establishments for failing to segregate waste at source between November 1 and December 3, 2026.<br>• As part of its ‘Kuppai Pirippom – Nalai Kaapom’ initiative, the Chennai Corporation distributed 71,265 dry waste collection bags to households and pasted an equal number of awareness stickers on house entrances to monitor segregation practices.<br>• The GCC has instructed conservancy workers across all 200 wards to collect only segregated waste. Under the Solid Waste Management Rules, 2026, waste generators must separate wet, dry, sanitary and domestic hazardous waste."
     },
     {
       "category": "economy",
@@ -483,9 +485,10 @@
         "On Saturday (December 5, 2026), Balochistan Chief Minister Sarfraz Bugti said in a social media post that the attack on the camp had been carried out by the “Fitna al Hindustan”, a term coined by Pakistan’s government, that refers to separatist group Balochistan Liberation Army and its affiliates.",
         "“The targeting of Pakistani and foreign nationals engaged in economic and development activities is a reprehensible and unacceptable act of terrorism by this Indian proxy,” Mr. Bugti said.",
         "Indian government sources dismissed the allegations as “propaganda”, indicating the attack was a result of the internal insurgency. “Statements from official Pakistani sources about the attack, attributing it to so-called Indian proxies, are part of the usual baseless propaganda by a state that is failing at getting its own house in order,” a government source said.",
-        "Pakistan routinely accuses India of backing separatist militants in Balochistan and in the past has accused Indian intelligence agencies of attempting to disrupt projects in the province, a charge India has consistently denied."
+        "Pakistan routinely accuses India of backing separatist militants in Balochistan and in the past has accused Indian intelligence agencies of attempting to disrupt projects in the province, a charge India has consistently denied.",
+        "I strongly condemn the heinous terrorist attack at Reko Diq, which claimed the precious lives of three foreign nationals, five innocent Pakistani civilians and one brave soldier. I express my deepest sorrow and extend heartfelt condolences to the bereaved families, as well as to the Governments and people of Australia and South Africa. I must acknowledge and recognize the dedication and sacrifices of the fallen including foreign nationals who laid their lives while contributing to the prosperity of the people of Balochistan and Pakistan. Entire nation values their devotion and wholeheartedly acknowledges their sacrifice. I commend our security forces and law enforcement agencies for their professionalism and courage in successfully concluding the rescue operation and safely evacuating over 1000 local and foreign employees. The nature and targets of this attack, especially against foreigners, expose the real agenda of Fitna-ul-Hindustan, which seeks to undermine Pakistan's security and economic progress. Fitna-ul-Hindustan is an international terrorist organization backed by foreign proxy masters. We are resolute in bringing all perpetrators, facilitators and sponsors of this atrocious terrorist attack to justice. Pakistan will not allow terrorist elements and their external sponsors to undermine its economic progress or obstruct the development of Balochistan."
       ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> Government sources in New Delhi denied allegations by the Chief Minister of Pakistan’s Balochistan province, who had blamed an “Indian proxy” group for the terror attack at the Reko Diq mining project.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> On Saturday (December 5, 2026), Balochistan Chief Minister Sarfraz Bugti said in a social media post that the attack on the camp had been carried out by the “Fitna al Hindustan”, a term coined by Pakistan’s government, that refers to separatist group Balochistan Liberation Army and its affiliates. “The targeting of Pakistani and foreign nationals engaged in economic and development activities is a reprehensible and unacceptable act of terrorism by this Indian proxy,” Mr.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Pakistan routinely accuses India of backing separatist militants in Balochistan and in the past has accused Indian intelligence agencies of attempting to disrupt projects in the province, a charge India has consistently denied.",
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> Government sources in New Delhi denied allegations by the Chief Minister of Pakistan’s Balochistan province, who had blamed an “Indian proxy” group for the terror attack at the Reko Diq mining project.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> On Saturday (December 5, 2026), Balochistan Chief Minister Sarfraz Bugti said in a social media post that the attack on the camp had been carried out by the “Fitna al Hindustan”, a term coined by Pakistan’s government, that refers to separatist group Balochistan Liberation Army and its affiliates. “The targeting of Pakistani and foreign nationals engaged in economic and development activities is a reprehensible and unacceptable act of terrorism by this Indian proxy,” Mr.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Pakistan will not allow terrorist elements and their external sponsors to undermine its economic progress or obstruct the development of Balochistan.",
       "vocabList": [
         "Allegations",
         "Pakistan",
@@ -964,8 +967,38 @@
     "2026-12-06": {
       "dateIso": "2026-12-06",
       "dateDisplay": "06 Dec 2026",
-      "updatedAt": "06 Dec 2026, 02:46 AM IST",
+      "updatedAt": "06 Dec 2026, 03:58 AM IST",
       "articles": [
+        {
+          "category": "national",
+          "categoryLabel": "🏛️ National & Polity",
+          "title": "Opposing govt policy on merit should not be termed as anti-national: Mirwaiz Umar Farooq",
+          "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/opposing-govt-policy-on-merit-should-not-be-termed-as-anti-national-mirwaiz-umar-farooq/article71781563.ece",
+          "pubDate": "Sun, 06 Dec 2026 03:09:52 +0530",
+          "dateIso": "2026-12-06",
+          "dateDisplay": "06 Dec 2026",
+          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/msyo9f/article71782111.ece/alternates/LANDSCAPE_1200/12205_25_4_2025_15_18_46_4_27_PAHALGAMTERRORATTACKHOUSESOFLETTERRORISTSDEMOLISHEDINKASHMIR_SGR_25_04_2025.JPG",
+          "fullParagraphs": [
+            "Kashmir chief cleric Mirwaiz Umar Farooq, who allegedly faces frequent house detention over his statements, on Saturday (December 5, 2026) said opposing a government policy on merit should not invite the label of being anti-national.",
+            "“For a healthy democracy to flourish, a strong opposition is essential, and governments must provide space for differing viewpoints rather than stifle them. Opposing a government policy on merit should not invite the label of being anti-national,” said the Mirwaiz.",
+            "He said unfortunately, a disturbing trend was visible “not only in India but also in neighbouring Bangladesh and Pakistan, where differing political viewpoints are increasingly being met with intolerance”.",
+            "The Mirwaiz, who was allegedly placed under house arrest the past week, said, “Whenever I raise issues or concerns that do not find favour with the authorities, I am prevented from visiting Jama Masjid the following Friday. Such an approach does not augur well for any democratic society and needs serious introspection on the part of those in power.”",
+            "He expressed worry over “the gradual erosion of democratic institutions and shrinking space for dissent”.",
+            "On the recent Bill pertaining to women reservation, the Mirwaiz said, “It was unfortunate to see democratic institutions losing their sanctity, with arm-twisting, threats, inducements and the adoption of means, fair or unfair, increasingly becoming the norm to achieve political objectives.”"
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> Kashmir chief cleric Mirwaiz Umar Farooq, who allegedly faces frequent house detention over his statements, on Saturday (December 5, 2026) said opposing a government policy on merit should not invite the label of being anti-national.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> “For a healthy democracy to flourish, a strong opposition is essential, and governments must provide space for differing viewpoints rather than stifle them. Opposing a government policy on merit should not invite the label of being anti-national,” said the Mirwaiz.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> On the recent Bill pertaining to women reservation, the Mirwaiz said, “It was unfortunate to see democratic institutions losing their sanctity, with arm-twisting, threats, inducements and the adoption of means, fair or unfair, increasingly becoming the norm to achieve political objectives.”",
+          "vocabList": [
+            "Allegedly",
+            "Frequent",
+            "Detention",
+            "Statements",
+            "Saturday",
+            "December"
+          ],
+          "summary": "Kashmir chief cleric Mirwaiz Umar Farooq, who allegedly faces frequent house detention over his statements, on Saturday (December 5, 2026) said opposing a government policy on merit should not invite the label of being anti-national.",
+          "keyPoints": "• Kashmir chief cleric Mirwaiz Umar Farooq, who allegedly faces frequent house detention over his statements, on Saturday (December 5, 2026) said opposing a government policy on merit should not invite the label of being anti-national.<br>• “For a healthy democracy to flourish, a strong opposition is essential, and governments must provide space for differing viewpoints rather than stifle them. Opposing a government policy on merit should not invite the label of being anti-national,” said the Mirwaiz.<br>• He said unfortunately, a disturbing trend was visible “not only in India but also in neighbouring Bangladesh and Pakistan, where differing political viewpoints are increasingly being met with intolerance”."
+        },
         {
           "category": "national",
           "categoryLabel": "🏛️ National & Polity",
@@ -1123,34 +1156,6 @@
           ],
           "summary": "Mayor R. Priya inaugurated six completed civic projects worth ₹2.35 crore in Wards 128 and 129 of Kodambakkam Zone on Saturday.",
           "keyPoints": "• Mayor R. Priya inaugurated six completed civic projects worth ₹2.35 crore in Wards 128 and 129 of Kodambakkam Zone on Saturday.<br>• The projects include an upgraded children’s playground, two child care centre buildings, LED street lighting, a rest facility for conservancy workers and a multi-purpose building.<br>• In Ward 128, she inaugurated an upgraded playground at AVM Avenue, Virugambakkam, developed at a cost of ₹88.10 lakh over 13,935 sq. ft. It has a skating rink, walking track, seating, children’s play equipment, an open-air gym, drinking water and lighting facilities. Around 750 children and 500 others are expected to benefit."
-        },
-        {
-          "category": "national",
-          "categoryLabel": "🏛️ National & Polity",
-          "title": "Chennai Corporation holds door-to-door drive to promote waste segregation",
-          "link": "https://www.thehindu.com/news/national/tamil-nadu/chennai-corporation-holds-door-to-door-drive-to-promote-waste-segregation/article71781679.ece",
-          "pubDate": "Sun, 06 Dec 2026 00:33:05 +0530",
-          "dateIso": "2026-12-06",
-          "dateDisplay": "06 Dec 2026",
-          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-          "imageUrl": "https://th-i.thgim.com/public/news/national/tamil-nadu/cpgfhl/article71781671.ece/alternates/LANDSCAPE_1200/garbage%20gcc.jpg",
-          "fullParagraphs": [
-            "The Greater Chennai Corporation (GCC) has imposed fines totalling ₹24.63 lakh on 698 households and establishments for failing to segregate waste at source between November 1 and December 3, 2026.",
-            "As part of its ‘Kuppai Pirippom – Nalai Kaapom’ initiative, the Chennai Corporation distributed 71,265 dry waste collection bags to households and pasted an equal number of awareness stickers on house entrances to monitor segregation practices.",
-            "The GCC has instructed conservancy workers across all 200 wards to collect only segregated waste. Under the Solid Waste Management Rules, 2026, waste generators must separate wet, dry, sanitary and domestic hazardous waste.",
-            "Battery-operated vehicles used for door-to-door collection have been provided with four colour-coded bins. The Corporation is also conducting awareness campaigns in residential areas, schools and commercial establishments to encourage waste segregation."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> The Greater Chennai Corporation (GCC) has imposed fines totalling ₹24.63 lakh on 698 households and establishments for failing to segregate waste at source between November 1 and December 3, 2026.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> As part of its ‘Kuppai Pirippom – Nalai Kaapom’ initiative, the Chennai Corporation distributed 71,265 dry waste collection bags to households and pasted an equal number of awareness stickers on house entrances to monitor segregation practices. The GCC has instructed conservancy workers across all 200 wards to collect only segregated waste.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The Corporation is also conducting awareness campaigns in residential areas, schools and commercial establishments to encourage waste segregation.",
-          "vocabList": [
-            "Corporation",
-            "Totalling",
-            "Households",
-            "Establishments",
-            "Segregate",
-            "November"
-          ],
-          "summary": "The Greater Chennai Corporation (GCC) has imposed fines totalling ₹24.63 lakh on 698 households and establishments for failing to segregate waste at source between November 1 and December 3, 2026.",
-          "keyPoints": "• The Greater Chennai Corporation (GCC) has imposed fines totalling ₹24.63 lakh on 698 households and establishments for failing to segregate waste at source between November 1 and December 3, 2026.<br>• As part of its ‘Kuppai Pirippom – Nalai Kaapom’ initiative, the Chennai Corporation distributed 71,265 dry waste collection bags to households and pasted an equal number of awareness stickers on house entrances to monitor segregation practices.<br>• The GCC has instructed conservancy workers across all 200 wards to collect only segregated waste. Under the Solid Waste Management Rules, 2026, waste generators must separate wet, dry, sanitary and domestic hazardous waste."
         },
         {
           "category": "economy",
@@ -1423,9 +1428,10 @@
             "On Saturday (December 5, 2026), Balochistan Chief Minister Sarfraz Bugti said in a social media post that the attack on the camp had been carried out by the “Fitna al Hindustan”, a term coined by Pakistan’s government, that refers to separatist group Balochistan Liberation Army and its affiliates.",
             "“The targeting of Pakistani and foreign nationals engaged in economic and development activities is a reprehensible and unacceptable act of terrorism by this Indian proxy,” Mr. Bugti said.",
             "Indian government sources dismissed the allegations as “propaganda”, indicating the attack was a result of the internal insurgency. “Statements from official Pakistani sources about the attack, attributing it to so-called Indian proxies, are part of the usual baseless propaganda by a state that is failing at getting its own house in order,” a government source said.",
-            "Pakistan routinely accuses India of backing separatist militants in Balochistan and in the past has accused Indian intelligence agencies of attempting to disrupt projects in the province, a charge India has consistently denied."
+            "Pakistan routinely accuses India of backing separatist militants in Balochistan and in the past has accused Indian intelligence agencies of attempting to disrupt projects in the province, a charge India has consistently denied.",
+            "I strongly condemn the heinous terrorist attack at Reko Diq, which claimed the precious lives of three foreign nationals, five innocent Pakistani civilians and one brave soldier. I express my deepest sorrow and extend heartfelt condolences to the bereaved families, as well as to the Governments and people of Australia and South Africa. I must acknowledge and recognize the dedication and sacrifices of the fallen including foreign nationals who laid their lives while contributing to the prosperity of the people of Balochistan and Pakistan. Entire nation values their devotion and wholeheartedly acknowledges their sacrifice. I commend our security forces and law enforcement agencies for their professionalism and courage in successfully concluding the rescue operation and safely evacuating over 1000 local and foreign employees. The nature and targets of this attack, especially against foreigners, expose the real agenda of Fitna-ul-Hindustan, which seeks to undermine Pakistan's security and economic progress. Fitna-ul-Hindustan is an international terrorist organization backed by foreign proxy masters. We are resolute in bringing all perpetrators, facilitators and sponsors of this atrocious terrorist attack to justice. Pakistan will not allow terrorist elements and their external sponsors to undermine its economic progress or obstruct the development of Balochistan."
           ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> Government sources in New Delhi denied allegations by the Chief Minister of Pakistan’s Balochistan province, who had blamed an “Indian proxy” group for the terror attack at the Reko Diq mining project.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> On Saturday (December 5, 2026), Balochistan Chief Minister Sarfraz Bugti said in a social media post that the attack on the camp had been carried out by the “Fitna al Hindustan”, a term coined by Pakistan’s government, that refers to separatist group Balochistan Liberation Army and its affiliates. “The targeting of Pakistani and foreign nationals engaged in economic and development activities is a reprehensible and unacceptable act of terrorism by this Indian proxy,” Mr.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Pakistan routinely accuses India of backing separatist militants in Balochistan and in the past has accused Indian intelligence agencies of attempting to disrupt projects in the province, a charge India has consistently denied.",
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> Government sources in New Delhi denied allegations by the Chief Minister of Pakistan’s Balochistan province, who had blamed an “Indian proxy” group for the terror attack at the Reko Diq mining project.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> On Saturday (December 5, 2026), Balochistan Chief Minister Sarfraz Bugti said in a social media post that the attack on the camp had been carried out by the “Fitna al Hindustan”, a term coined by Pakistan’s government, that refers to separatist group Balochistan Liberation Army and its affiliates. “The targeting of Pakistani and foreign nationals engaged in economic and development activities is a reprehensible and unacceptable act of terrorism by this Indian proxy,” Mr.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Pakistan will not allow terrorist elements and their external sponsors to undermine its economic progress or obstruct the development of Balochistan.",
           "vocabList": [
             "Allegations",
             "Pakistan",
@@ -3789,32 +3795,60 @@
       "id": "gk_06 Dec 2026_1",
       "cat": "🏛️ National & Polity",
       "date": "06 Dec 2026",
+      "qEn": "[06 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Kashmir chief cleric Mirwaiz Umar Farooq, who allegedly faces frequent house detention over his statements, on Saturday (December ...\"?",
+      "qHi": "[06 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Kashmir chief cleric Mirwaiz Umar Farooq, who allegedly faces frequent house detention over his statements, on Saturday (December ...\"?",
+      "qMr": "[06 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Kashmir chief cleric Mirwaiz Umar Farooq, who allegedly faces frequent house detention over his statements, on Saturday (December ...\"?",
+      "optsEn": [
+        "Opposing govt policy on merit should not be termed as anti-national: Mirwaiz Umar ...",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsHi": [
+        "Opposing govt policy on merit should not be termed as anti-national: Mirwaiz Umar ...",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsMr": [
+        "Opposing govt policy on merit should not be termed as anti-national: Mirwaiz Umar ...",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "ans": 0,
+      "explanation": "<strong>1. Core Context & Background:</strong> Kashmir chief cleric Mirwaiz Umar Farooq, who allegedly faces frequent house detention over his statements, on Saturday (December 5, 2026) said opposing a government policy on merit should not invite the label of being anti-national.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> “For a healthy democracy to flourish, a strong opposition is essential, and governments must provide space for differing viewpoints rather than stifle them. Opposing a government policy on merit should not invite the label of being anti-national,” said the Mirwaiz.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> On the recent Bill pertaining to women reservation, the Mirwaiz said, “It was unfortunate to see democratic institutions losing their sanctity, with arm-twisting, threats, inducements and the adoption of means, fair or unfair, increasingly becoming the norm to achieve political objectives.”"
+    },
+    {
+      "id": "gk_06 Dec 2026_2",
+      "cat": "🏛️ National & Polity",
+      "date": "06 Dec 2026",
       "qEn": "[06 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"About 64 persons, most of them minors, were rescued from bonded labour like working conditions from different unorganised units in...\"?",
       "qHi": "[06 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"About 64 persons, most of them minors, were rescued from bonded labour like working conditions from different unorganised units in...\"?",
       "qMr": "[06 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"About 64 persons, most of them minors, were rescued from bonded labour like working conditions from different unorganised units in...\"?",
       "optsEn": [
+        "64 rescued from bonded labour like condition in Bengal over past six months",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel",
-        "64 rescued from bonded labour like condition in Bengal over past six months"
+        "Inter-State Council Constitutional Review Panel"
       ],
       "optsHi": [
+        "64 rescued from bonded labour like condition in Bengal over past six months",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel",
-        "64 rescued from bonded labour like condition in Bengal over past six months"
+        "Inter-State Council Constitutional Review Panel"
       ],
       "optsMr": [
+        "64 rescued from bonded labour like condition in Bengal over past six months",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel",
-        "64 rescued from bonded labour like condition in Bengal over past six months"
+        "Inter-State Council Constitutional Review Panel"
       ],
-      "ans": 3,
+      "ans": 0,
       "explanation": "<strong>1. Core Context & Background:</strong> About 64 persons, most of them minors, were rescued from bonded labour like working conditions from different unorganised units in West Bengal over the past six months between May and December 2026.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Out of the 64 persons rescued under The Bonded Labour System (Abolition) Act, 1976, 55 were minors. These rescues were carried out by the district administration from brick kilns, fish net making units, makhana plantations and cold storage and other industrial units of the State across several districts of West Bengal.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Later in August under sub-section I of Section 13 of the Bonded Labour System (Abolition) Act, 1976, vigilance committees were set up in every district of the State."
     },
     {
-      "id": "gk_06 Dec 2026_2",
+      "id": "gk_06 Dec 2026_3",
       "cat": "🏛️ National & Polity",
       "date": "06 Dec 2026",
       "qEn": "[06 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Animal rights activists have urged Chief Minister C. Joseph Vijay to opt for mechanical elephants for use in rituals in temples in...\"?",
@@ -3822,27 +3856,27 @@
       "qMr": "[06 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Animal rights activists have urged Chief Minister C. Joseph Vijay to opt for mechanical elephants for use in rituals in temples in...\"?",
       "optsEn": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Activists urge CM to opt for mechanical elephants in temples",
         "15th Finance Commission Special State Grant",
+        "Activists urge CM to opt for mechanical elephants in temples",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsHi": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Activists urge CM to opt for mechanical elephants in temples",
         "15th Finance Commission Special State Grant",
+        "Activists urge CM to opt for mechanical elephants in temples",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsMr": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Activists urge CM to opt for mechanical elephants in temples",
         "15th Finance Commission Special State Grant",
+        "Activists urge CM to opt for mechanical elephants in temples",
         "Inter-State Council Constitutional Review Panel"
       ],
-      "ans": 1,
+      "ans": 2,
       "explanation": "<strong>1. Core Context & Background:</strong> Animal rights activists have urged Chief Minister C.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Joseph Vijay to opt for mechanical elephants for use in rituals in temples in the State instead of real ones. This, they said, will help prevent cruelty to the animals.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Subsequently, Airavatham was gifted to Sri Sakthi Vinayagar Temple in Chennai through the contribution of actor Sonu Sood and his son Ayaan Sood, in collaboration with PETA India."
     },
     {
-      "id": "gk_06 Dec 2026_3",
+      "id": "gk_06 Dec 2026_4",
       "cat": "🏛️ National & Polity",
       "date": "06 Dec 2026",
       "qEn": "[06 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Indian Administrative Service (IAS) officers K.S. Kandasamy and K. Vijayakarthikeyan have filed individual writ petitions before t...\"?",
@@ -3851,26 +3885,26 @@
       "optsEn": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporat...",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporat..."
       ],
       "optsHi": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporat...",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporat..."
       ],
       "optsMr": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporat...",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporat..."
       ],
-      "ans": 2,
+      "ans": 3,
       "explanation": "<strong>1. Core Context & Background:</strong> Indian Administrative Service (IAS) officers K.S.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Vijayakarthikeyan have filed individual writ petitions before the Madras High Court seeking copies of all relevant documents including the sanction accorded by the Prime Minister’s office (PMO) to prosecute them in the ₹98.25-crore Corporation tender irregularities case primarily booked against former AIADMK Minister S.P. Their pleas have been listed before Justice V.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Kandasamy, urged the High Court to also pass an interim injunction restraining the DVAC from filing a charge sheet against them in the corruption case until they were furnished with all the documents related to the sanction obtained under Section 19 of the PCA as well as the approval, if any, obtained under Section 17A of the 1988 Act."
     },
     {
-      "id": "gk_06 Dec 2026_4",
+      "id": "gk_06 Dec 2026_5",
       "cat": "🏛️ National & Polity",
       "date": "06 Dec 2026",
       "qEn": "[06 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Pattali Makkal Katchi (PMK) president Anbumani Ramadoss on Saturday strongly objected to the Congress’s remarks describing MPs fro...\"?",
@@ -3879,79 +3913,51 @@
       "optsEn": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Anbumani objects to Congress’ remarks against MPs who backed delimitation Bills",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Anbumani objects to Congress’ remarks against MPs who backed delimitation Bills"
       ],
       "optsHi": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Anbumani objects to Congress’ remarks against MPs who backed delimitation Bills",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Anbumani objects to Congress’ remarks against MPs who backed delimitation Bills"
       ],
       "optsMr": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Anbumani objects to Congress’ remarks against MPs who backed delimitation Bills",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Anbumani objects to Congress’ remarks against MPs who backed delimitation Bills"
       ],
-      "ans": 2,
+      "ans": 3,
       "explanation": "<strong>1. Core Context & Background:</strong> Pattali Makkal Katchi (PMK) president Anbumani Ramadoss on Saturday strongly objected to the Congress’s remarks describing MPs from Tamil Nadu who voted in favour of the delimitation-linked Bills, recently passed by both Houses of Parliament, as traitors.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> He warned the Congress against continuing to use such language, saying it would not be good for the party. Speaking to reporters after inaugurating an indoor badminton tournament at Royapettah in Chennai, he said the Congress should stop criticising those who supported the Bills.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> He urged the Ministers to exert pressure on the Centre to ensure that Karnataka released the State’s due share of water."
     },
     {
-      "id": "gk_06 Dec 2026_5",
+      "id": "gk_06 Dec 2026_6",
       "cat": "🏛️ National & Polity",
       "date": "06 Dec 2026",
       "qEn": "[06 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Mayor R. Priya inaugurated six completed civic projects worth ₹2.35 crore in Wards 128 and 129 of Kodambakkam Zone on Saturday....\"?",
       "qHi": "[06 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Mayor R. Priya inaugurated six completed civic projects worth ₹2.35 crore in Wards 128 and 129 of Kodambakkam Zone on Saturday....\"?",
       "qMr": "[06 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Mayor R. Priya inaugurated six completed civic projects worth ₹2.35 crore in Wards 128 and 129 of Kodambakkam Zone on Saturday....\"?",
       "optsEn": [
-        "Chennai Mayor launches projects for children",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "Chennai Mayor launches projects for children",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsHi": [
-        "Chennai Mayor launches projects for children",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "Chennai Mayor launches projects for children",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsMr": [
-        "Chennai Mayor launches projects for children",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "Chennai Mayor launches projects for children",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
-      "ans": 0,
+      "ans": 1,
       "explanation": "<strong>1. Core Context & Background:</strong> Priya inaugurated six completed civic projects worth ₹2.35 crore in Wards 128 and 129 of Kodambakkam Zone on Saturday.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The projects include an upgraded children’s playground, two child care centre buildings, LED street lighting, a rest facility for conservancy workers and a multi-purpose building. In Ward 128, she inaugurated an upgraded playground at AVM Avenue, Virugambakkam, developed at a cost of ₹88.10 lakh over 13,935 sq.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Koil Street junction at a cost of ₹42 lakh, will benefit 30 children."
-    },
-    {
-      "id": "gk_06 Dec 2026_6",
-      "cat": "🏛️ National & Polity",
-      "date": "06 Dec 2026",
-      "qEn": "[06 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"The Greater Chennai Corporation (GCC) has imposed fines totalling ₹24.63 lakh on 698 households and establishments for failing to ...\"?",
-      "qHi": "[06 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"The Greater Chennai Corporation (GCC) has imposed fines totalling ₹24.63 lakh on 698 households and establishments for failing to ...\"?",
-      "qMr": "[06 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"The Greater Chennai Corporation (GCC) has imposed fines totalling ₹24.63 lakh on 698 households and establishments for failing to ...\"?",
-      "optsEn": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Chennai Corporation holds door-to-door drive to promote waste segregation",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsHi": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Chennai Corporation holds door-to-door drive to promote waste segregation",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsMr": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Chennai Corporation holds door-to-door drive to promote waste segregation",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "ans": 2,
-      "explanation": "<strong>1. Core Context & Background:</strong> The Greater Chennai Corporation (GCC) has imposed fines totalling ₹24.63 lakh on 698 households and establishments for failing to segregate waste at source between November 1 and December 3, 2026.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> As part of its ‘Kuppai Pirippom – Nalai Kaapom’ initiative, the Chennai Corporation distributed 71,265 dry waste collection bags to households and pasted an equal number of awareness stickers on house entrances to monitor segregation practices. The GCC has instructed conservancy workers across all 200 wards to collect only segregated waste.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The Corporation is also conducting awareness campaigns in residential areas, schools and commercial establishments to encourage waste segregation."
     },
     {
       "id": "gk_06 Dec 2026_7",
