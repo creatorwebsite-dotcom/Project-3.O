@@ -12459,6 +12459,199 @@
     "status": "pending_review"
   },
   {
+    "id": "a6b69a77c596",
+    "intent_signature": "e5f74b6f4a__INTENT_APPLY",
+    "title": "GSPHC Graduate Apprentice Online Form 2026",
+    "overview": "GSPHC invites online applications for 24 Graduate Apprentice vacancies in Civil, Electrical and General streams. Eligible B.E, B.Tech, BCA, B.Com, BA and B.Sc freshers can apply through the NATS portal by 15 December 2026.",
+    "summary": "GSPHC invites online applications for 24 Graduate Apprentice vacancies in Civil, Electrical and General streams. Eligible B.E, B.Tech, BCA, B.Com, BA and B.Sc freshers can apply through the NATS portal by 15 December 2026.",
+    "dept": "GSPHC Graduate Apprentice",
+    "category": "latest_jobs",
+    "category_label": "Latest Jobs",
+    "admin_box": "Latest Jobs",
+    "is_new_admin_box": false,
+    "primary_intent": "INTENT_APPLY",
+    "job_type": "Non-Govt + Semi-Govt",
+    "sector": "non_semi_govt",
+    "state": "all",
+    "state_name": "All India / Central",
+    "scope": "central",
+    "unique_quote": "🦁 [GSPHC Graduate Apprentice Sangharsh Shuru]: Yeh sirf ek online form nahi, aapke sapno ka appointment letter hai—aaj se har ek minute ko etihasik banayein!",
+    "source": "FreeJobAlertMirror",
+    "date": "02 Dec 2026",
+    "post_date": "02 Dec 2026",
+    "releaseDate": "02 Dec 2026",
+    "lastDate": "15 Dec 2026",
+    "post_timestamp": 1796169600,
+    "isExtended": false,
+    "isTodayLastDate": false,
+    "rightEndTag": "",
+    "rightEndBadgeHtml": "",
+    "rushScore": 74,
+    "isTrendingTop6": false,
+    "total_vacancy": "24 Posts",
+    "totalPosts": "24 Posts",
+    "qual": "GSPHC Graduate Apprentice Recruitment 2026 – Apply Online for 24 Civi… | Posts: Civil Engineering, Electrical Engineering and General Graduate Apprentices",
+    "feeGen": "Posts: Civil Engineering, Electrical Engineering and General Graduate Apprentices",
+    "feeSc": "Monthly Stipend: Rs. 12,300",
+    "important_dates": {
+      "release_date": "02 Dec 2026",
+      "notification_date": "02 Dec 2026",
+      "apply_start_date": "",
+      "last_date": "15 Dec 2026",
+      "extended_date": "",
+      "fee_last_date": "",
+      "exam_date": "",
+      "admit_card_date": "",
+      "answer_key_date": "",
+      "result_date": ""
+    },
+    "dates": {
+      "start": "02 Dec 2026",
+      "end": "15 Dec 2026",
+      "exam": ""
+    },
+    "application_fee": [
+      "Posts: Civil Engineering, Electrical Engineering and General Graduate Apprentices",
+      "Monthly Stipend: Rs. 12,300",
+      "BCA, B.Com, BA or B.Sc General 8",
+      "Apprentice Streams Civil Engineering, Electrical Engineering and General",
+      "Monthly Stipend Rs. 12,300",
+      "3 Graduate Apprentice – General (Non-Technical) 8",
+      "General (Non-Technical) BCA, B.Com, BA or B.Sc",
+      "Government of India Contribution through NATS (DBT) Rs. 6,150"
+    ],
+    "age_criteria": [],
+    "eligibility_list": [
+      "GSPHC Graduate Apprentice Recruitment 2026 – Apply Online for 24 Civi…",
+      "Posts: Civil Engineering, Electrical Engineering and General Graduate Apprentices",
+      "Qualification: B.E/B.Tech, BCA, B.Com, BA, B.Sc",
+      "Eligibility: Fresh Graduates Only",
+      "B.E/B.Tech in Civil Engineering Civil Engineering 8",
+      "B.E/B.Tech in Electrical Engineering Electrical Engineering 8",
+      "Post Name Graduate Apprentice",
+      "Educational Qualification B.E, B.Tech, BCA, B.Com, BA, B.Sc"
+    ],
+    "vacancy_rows": [
+      [
+        "Your Qualification",
+        "Eligible Apprentice Stream",
+        "Vacancies"
+      ],
+      [
+        "BCA, B.Com, BA or B.Sc",
+        "General",
+        "8"
+      ],
+      [
+        "Organization Name",
+        "Gujarat State Police Housing Corporation Limited (GSPHC)"
+      ],
+      [
+        "Post Name",
+        "Graduate Apprentice"
+      ],
+      [
+        "Total Vacancies",
+        "24"
+      ],
+      [
+        "Apprentice Streams",
+        "Civil Engineering, Electrical Engineering and General"
+      ],
+      [
+        "Educational Qualification",
+        "B.E, B.Tech, BCA, B.Com, BA, B.Sc"
+      ],
+      [
+        "Monthly Stipend",
+        "Rs. 12,300"
+      ],
+      [
+        "Last Date to Apply",
+        "15 December 2026"
+      ],
+      [
+        "Last Date to Apply Online",
+        "15 December 2026"
+      ],
+      [
+        "S.No.",
+        "Apprentice Stream",
+        "Vacancies"
+      ],
+      [
+        "Total",
+        "24"
+      ],
+      [
+        "Apprentice Stream",
+        "Required Qualification"
+      ],
+      [
+        "General (Non-Technical)",
+        "BCA, B.Com, BA or B.Sc"
+      ]
+    ],
+    "selection_process": [
+      "Admit CRPF Tradesman PET PST Admit Card 2026",
+      "Petronet LNG Executive and Non-Executive Online Form 2026",
+      "GPSC Interview Call Letter 2026",
+      "CRPF Tradesman PET PST Admit Card 2026",
+      "CGSSB Skill Test Admit Card 2026",
+      "IBPS PO Interview Admit Card 2026",
+      "IBPS Clerk Prelims Result 2026 Out Today",
+      "Mizoram PWD LDC Skill Test Result 2026"
+    ],
+    "exam_pattern": [
+      "Training Duration: 12 Months",
+      "Training Duration: 12 Months.",
+      "UP Police SI Syllabus 2026",
+      "TSGENCO AE Syllabus 2026",
+      "IFFCO AGT Syllabus 2026",
+      "RBI Grade A Syllabus 2026",
+      "NLC Syllabus 2026",
+      "PSOU Syllabus 2026"
+    ],
+    "exam_strategy_90_days": {
+      "month_1": "आधिकारिक सिलेबस (Official Syllabus) को डिकोड करें, Core Domain Subjects और State/General Studies के फाउंडेशन नोट्स तैयार करें और बुनियादी अवधारणाओं को मज़बूत करें।",
+      "month_2": "Previous Year Question Papers (PYQs) के ट्रेंड को समझें, हाई-वेटेज टॉपिक्स पर विशेष पकड़ बनाएं और हर सप्ताह 3 विषयवार टेस्ट (Topic-wise Tests) देकर समय प्रबंधन सुधारें।",
+      "month_3": "अंतिम 30 दिनों में कोई नई किताब न छूएं—केवल अपने शॉर्ट नोट्स का रिविज़न करें, रोज़ाना 1 Full Mock Test दें और परीक्षा हॉल के टेम्परामेंट व एक्यूरेसी पर फोकस करें।"
+    },
+    "link": "https://nats.education.gov.in/",
+    "url": "https://nats.education.gov.in/",
+    "apply_link": "https://nats.education.gov.in/",
+    "applyUrl": "https://nats.education.gov.in/",
+    "notif_url": "https://gsphc.gujarat.gov.in/ViewewFile?getEncryptCouchID=GamF8BtNpOM9Bnm69fZPbIeVZ-6UhSsTXvck1UCuvJnNlPPTyyiM8Q%3D%3D&getEncryptRevID=yNZfrZeX5vVS7y-RF-8wR48E2SiGif3KOGnGbjxh42bfoIPw5FRdEA%3D%3D&FileName=RPeOU7Qg%207srWGI7BJPqbA%3D%3D",
+    "notifUrl": "https://gsphc.gujarat.gov.in/ViewewFile?getEncryptCouchID=GamF8BtNpOM9Bnm69fZPbIeVZ-6UhSsTXvck1UCuvJnNlPPTyyiM8Q%3D%3D&getEncryptRevID=yNZfrZeX5vVS7y-RF-8wR48E2SiGif3KOGnGbjxh42bfoIPw5FRdEA%3D%3D&FileName=RPeOU7Qg%207srWGI7BJPqbA%3D%3D",
+    "download_pdf": "https://gsphc.gujarat.gov.in/ViewewFile?getEncryptCouchID=GamF8BtNpOM9Bnm69fZPbIeVZ-6UhSsTXvck1UCuvJnNlPPTyyiM8Q%3D%3D&getEncryptRevID=yNZfrZeX5vVS7y-RF-8wR48E2SiGif3KOGnGbjxh42bfoIPw5FRdEA%3D%3D&FileName=RPeOU7Qg%207srWGI7BJPqbA%3D%3D",
+    "admit_card_link": "",
+    "answer_key_link": "",
+    "result_link": "",
+    "syllabus_link": "",
+    "official_website": "https://gsphc.gujarat.gov.in/",
+    "webUrl": "https://gsphc.gujarat.gov.in/",
+    "all_links": [
+      {
+        "label": "Official Website gsphc.gujarat.gov.in",
+        "url": "https://gsphc.gujarat.gov.in/"
+      },
+      {
+        "label": "Visit the official NATS portal at nats.education.gov.in .",
+        "url": "https://nats.education.gov.in/"
+      },
+      {
+        "label": "Official Notification PDF Download PDF",
+        "url": "https://gsphc.gujarat.gov.in/ViewewFile?getEncryptCouchID=GamF8BtNpOM9Bnm69fZPbIeVZ-6UhSsTXvck1UCuvJnNlPPTyyiM8Q%3D%3D&getEncryptRevID=yNZfrZeX5vVS7y-RF-8wR48E2SiGif3KOGnGbjxh42bfoIPw5FRdEA%3D%3D&FileName=RPeOU7Qg%207srWGI7BJPqbA%3D%3D"
+      }
+    ],
+    "short_view": "<div class=\"short-view-card\" style=\"background:#ffffff; border:2px solid #094053; border-radius:12px; padding:16px; margin-bottom:16px; box-shadow:0 4px 14px rgba(9,64,83,0.08);\">\n    <div style=\"background:linear-gradient(90deg,#fef3c7,#fde68a); border-left:4px solid #d97706; padding:8px 12px; margin-bottom:12px; font-weight:800; color:#92400e; font-size:13px; border-radius:4px;\">\n        🦁 [GSPHC Graduate Apprentice Sangharsh Shuru]: Yeh sirf ek online form nahi, aapke sapno ka appointment letter hai—aaj se har ek minute ko etihasik banayein!\n    </div>\n    <div style=\"display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap; margin-bottom:10px;\">\n        <h3 style=\"margin:0; color:#094053; font-size:17px; font-weight:900; line-height:1.35;\">📢 GSPHC Graduate Apprentice Online Form 2026</h3>\n        \n    </div>\n    <p style='margin:0 0 10px; font-size:13px; color:#334155; line-height:1.5;'>GSPHC invites online applications for 24 Graduate Apprentice vacancies in Civil, Electrical and General streams. Eligible B.E, B.Tech, BCA, B.Com, BA and B.Sc freshers can apply through the NATS portal by 15 December 2026.</p>\n    <div style=\"display:grid; grid-template-columns:repeat(auto-fit, minmax(195px, 1fr)); gap:8px; background:#f8fafc; padding:11px; border-radius:8px; border:1px solid #cbd5e1; font-size:12.5px; margin-bottom:12px;\">\n        <div><strong>📌 Category:</strong> Latest Jobs</div>\n        <div><strong>🏛️ Sector / State:</strong> Non-Govt + Semi-Govt (All India / Central)</div>\n        <div><strong>🗓️ Release Date:</strong> <span style='color:#0369a1; font-weight:800;'>02 Dec 2026</span></div>\n        <div><strong>📜 Notification Date:</strong> 02 Dec 2026</div>\n        \n        <div><strong>🔴 Last Date:</strong> <span style='color:#dc2626; font-weight:800;'>15 Dec 2026</span></div>\n        \n        \n        <div><strong>📊 Total Vacancy:</strong> <span style='color:#15803d; font-weight:900;'>24 Posts</span></div>\n    </div>\n    <div style='font-size:12.5px; color:#1e293b; background:#fffbeb; border:1px solid #fde68a; padding:8px 10px; border-radius:6px; margin-bottom:10px;'><strong>🎓 Eligibility:</strong> GSPHC Graduate Apprentice Recruitment 2026 – Apply Online for 24 Civi… | Posts: Civil Engineering, Electrical Engineering and General Graduate Apprentices</div>\n    <div style='font-size:12.5px; color:#1e293b; background:#f0fdf4; border:1px solid #86efac; padding:8px 10px; border-radius:6px; margin-bottom:10px;'><strong>💳 Application Fee:</strong> Posts: Civil Engineering, Electrical Engineering and General Graduate Apprentices | Monthly Stipend: Rs. 12,300</div>\n    <div style=\"margin-top:8px;\"><a href='https://nats.education.gov.in/' target='_blank' rel='noopener' style='display:inline-block; background:#1d4ed8; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>🚀 Apply Online / Registration</a><a href='https://gsphc.gujarat.gov.in/ViewewFile?getEncryptCouchID=GamF8BtNpOM9Bnm69fZPbIeVZ-6UhSsTXvck1UCuvJnNlPPTyyiM8Q%3D%3D&getEncryptRevID=yNZfrZeX5vVS7y-RF-8wR48E2SiGif3KOGnGbjxh42bfoIPw5FRdEA%3D%3D&FileName=RPeOU7Qg%207srWGI7BJPqbA%3D%3D' target='_blank' rel='noopener' style='display:inline-block; background:#0f766e; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>📄 Official Notification PDF</a><a href='https://gsphc.gujarat.gov.in/' target='_blank' rel='noopener' style='display:inline-block; background:#334155; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>🌐 Official Website</a></div>\n</div>",
+    "description": "<div class=\"short-view-card\" style=\"background:#ffffff; border:2px solid #094053; border-radius:12px; padding:16px; margin-bottom:16px; box-shadow:0 4px 14px rgba(9,64,83,0.08);\">\n    <div style=\"background:linear-gradient(90deg,#fef3c7,#fde68a); border-left:4px solid #d97706; padding:8px 12px; margin-bottom:12px; font-weight:800; color:#92400e; font-size:13px; border-radius:4px;\">\n        🦁 [GSPHC Graduate Apprentice Sangharsh Shuru]: Yeh sirf ek online form nahi, aapke sapno ka appointment letter hai—aaj se har ek minute ko etihasik banayein!\n    </div>\n    <div style=\"display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap; margin-bottom:10px;\">\n        <h3 style=\"margin:0; color:#094053; font-size:17px; font-weight:900; line-height:1.35;\">📢 GSPHC Graduate Apprentice Online Form 2026</h3>\n        \n    </div>\n    <p style='margin:0 0 10px; font-size:13px; color:#334155; line-height:1.5;'>GSPHC invites online applications for 24 Graduate Apprentice vacancies in Civil, Electrical and General streams. Eligible B.E, B.Tech, BCA, B.Com, BA and B.Sc freshers can apply through the NATS portal by 15 December 2026.</p>\n    <div style=\"display:grid; grid-template-columns:repeat(auto-fit, minmax(195px, 1fr)); gap:8px; background:#f8fafc; padding:11px; border-radius:8px; border:1px solid #cbd5e1; font-size:12.5px; margin-bottom:12px;\">\n        <div><strong>📌 Category:</strong> Latest Jobs</div>\n        <div><strong>🏛️ Sector / State:</strong> Non-Govt + Semi-Govt (All India / Central)</div>\n        <div><strong>🗓️ Release Date:</strong> <span style='color:#0369a1; font-weight:800;'>02 Dec 2026</span></div>\n        <div><strong>📜 Notification Date:</strong> 02 Dec 2026</div>\n        \n        <div><strong>🔴 Last Date:</strong> <span style='color:#dc2626; font-weight:800;'>15 Dec 2026</span></div>\n        \n        \n        <div><strong>📊 Total Vacancy:</strong> <span style='color:#15803d; font-weight:900;'>24 Posts</span></div>\n    </div>\n    <div style='font-size:12.5px; color:#1e293b; background:#fffbeb; border:1px solid #fde68a; padding:8px 10px; border-radius:6px; margin-bottom:10px;'><strong>🎓 Eligibility:</strong> GSPHC Graduate Apprentice Recruitment 2026 – Apply Online for 24 Civi… | Posts: Civil Engineering, Electrical Engineering and General Graduate Apprentices</div>\n    <div style='font-size:12.5px; color:#1e293b; background:#f0fdf4; border:1px solid #86efac; padding:8px 10px; border-radius:6px; margin-bottom:10px;'><strong>💳 Application Fee:</strong> Posts: Civil Engineering, Electrical Engineering and General Graduate Apprentices | Monthly Stipend: Rs. 12,300</div>\n    <div style=\"margin-top:8px;\"><a href='https://nats.education.gov.in/' target='_blank' rel='noopener' style='display:inline-block; background:#1d4ed8; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>🚀 Apply Online / Registration</a><a href='https://gsphc.gujarat.gov.in/ViewewFile?getEncryptCouchID=GamF8BtNpOM9Bnm69fZPbIeVZ-6UhSsTXvck1UCuvJnNlPPTyyiM8Q%3D%3D&getEncryptRevID=yNZfrZeX5vVS7y-RF-8wR48E2SiGif3KOGnGbjxh42bfoIPw5FRdEA%3D%3D&FileName=RPeOU7Qg%207srWGI7BJPqbA%3D%3D' target='_blank' rel='noopener' style='display:inline-block; background:#0f766e; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>📄 Official Notification PDF</a><a href='https://gsphc.gujarat.gov.in/' target='_blank' rel='noopener' style='display:inline-block; background:#334155; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>🌐 Official Website</a></div>\n</div>\n<div class=\"full-dossier-view\" style=\"background:#ffffff; border:2px solid #006975; border-radius:12px; padding:18px; margin-bottom:20px;\">\n    <h4 style=\"margin:0 0 14px; color:#094053; border-bottom:2px solid #094053; padding-bottom:6px; font-size:15px;\">\n        📋 COMPLETE POST DESCRIPTION & OFFICIAL DETAILS\n    </h4>\n\n    <div style=\"display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; margin-bottom:16px;\">\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#b91c1c; font-size:13.5px;\">📅 Important Dates</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.65;\"><li><strong>Post Release / Update Date:</strong> <span style='color:#0f172a;'>02 Dec 2026</span></li><li><strong>Notification Date:</strong> <span style='color:#0f172a;'>02 Dec 2026</span></li><li><strong>Last Date to Apply:</strong> <span style='color:#dc2626; font-weight:800;'>15 Dec 2026</span></li></ul>\n        </div>\n\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#047857; font-size:13.5px;\">💳 Application Fee</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.65;\"><li>Posts: Civil Engineering, Electrical Engineering and General Graduate Apprentices</li><li>Monthly Stipend: Rs. 12,300</li><li>BCA, B.Com, BA or B.Sc General 8</li><li>Apprentice Streams Civil Engineering, Electrical Engineering and General</li><li>Monthly Stipend Rs. 12,300</li><li>3 Graduate Apprentice – General (Non-Technical) 8</li><li>General (Non-Technical) BCA, B.Com, BA or B.Sc</li><li>Government of India Contribution through NATS (DBT) Rs. 6,150</li></ul>\n        </div>\n\n        \n\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#0369a1; font-size:13.5px;\">🎓 Eligibility Criteria</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.65;\"><li>GSPHC Graduate Apprentice Recruitment 2026 – Apply Online for 24 Civi…</li><li>Posts: Civil Engineering, Electrical Engineering and General Graduate Apprentices</li><li>Qualification: B.E/B.Tech, BCA, B.Com, BA, B.Sc</li><li>Eligibility: Fresh Graduates Only</li><li>B.E/B.Tech in Civil Engineering Civil Engineering 8</li><li>B.E/B.Tech in Electrical Engineering Electrical Engineering 8</li><li>Post Name Graduate Apprentice</li><li>Educational Qualification B.E, B.Tech, BCA, B.Com, BA, B.Sc</li></ul>\n        </div>\n    </div>\n\n    <div style=\"background:#ffffff; border:1px solid #cbd5e1; padding:12px; border-radius:8px; margin-bottom:16px; overflow-x:auto;\">\n        <h5 style=\"margin:0 0 8px; color:#1e40af; font-size:13.5px;\">📊 Vacancy & Post-Wise / Category-Wise Details (Total: 24 Posts)</h5>\n        <table style=\"width:100%; border-collapse:collapse; font-size:12.5px;\">\n            <tbody><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Your Qualification</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Eligible Apprentice Stream</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Vacancies</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>BCA, B.Com, BA or B.Sc</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>General</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>8</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Organization Name</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Gujarat State Police Housing Corporation Limited (GSPHC)</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Post Name</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Graduate Apprentice</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Total Vacancies</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>24</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Apprentice Streams</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Civil Engineering, Electrical Engineering and General</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Educational Qualification</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>B.E, B.Tech, BCA, B.Com, BA, B.Sc</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Monthly Stipend</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Rs. 12,300</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Last Date to Apply</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>15 December 2026</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Last Date to Apply Online</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>15 December 2026</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>S.No.</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Apprentice Stream</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Vacancies</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Total</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>24</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Apprentice Stream</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Required Qualification</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>General (Non-Technical)</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>BCA, B.Com, BA or B.Sc</td></tr></tbody>\n        </table>\n    </div>\n\n    <div style=\"display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; margin-bottom:16px;\">\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#6d28d9; font-size:13.5px;\">⚙️ Selection Process</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.6;\"><li>Admit CRPF Tradesman PET PST Admit Card 2026</li><li>Petronet LNG Executive and Non-Executive Online Form 2026</li><li>GPSC Interview Call Letter 2026</li><li>CRPF Tradesman PET PST Admit Card 2026</li><li>CGSSB Skill Test Admit Card 2026</li><li>IBPS PO Interview Admit Card 2026</li><li>IBPS Clerk Prelims Result 2026 Out Today</li><li>Mizoram PWD LDC Skill Test Result 2026</li></ul>\n        </div>\n\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#0f766e; font-size:13.5px;\">📝 Exam Pattern & Syllabus</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.6;\"><li>Training Duration: 12 Months</li><li>Training Duration: 12 Months.</li><li>UP Police SI Syllabus 2026</li><li>TSGENCO AE Syllabus 2026</li><li>IFFCO AGT Syllabus 2026</li><li>RBI Grade A Syllabus 2026</li><li>NLC Syllabus 2026</li><li>PSOU Syllabus 2026</li></ul>\n        </div>\n    </div>\n\n    <div style=\"background:#eef2ff; border-left:4px solid #4f46e5; padding:14px; border-radius:8px; margin-bottom:16px;\">\n        <h4 style=\"margin:0 0 8px; color:#312e81; font-size:14px;\">🎯 90-DAY MASTER PREPARATION STRATEGY</h4>\n        <ul style=\"margin:0; padding-left:18px; font-size:13px; color:#1e293b; line-height:1.65;\">\n            <li><strong>Month 1 (Days 1–30 | Foundation & Core Syllabus):</strong> आधिकारिक सिलेबस (Official Syllabus) को डिकोड करें, Core Domain Subjects और State/General Studies के फाउंडेशन नोट्स तैयार करें और बुनियादी अवधारणाओं को मज़बूत करें।</li>\n            <li><strong>Month 2 (Days 31–60 | Speed, PYQs & Sectional Mastery):</strong> Previous Year Question Papers (PYQs) के ट्रेंड को समझें, हाई-वेटेज टॉपिक्स पर विशेष पकड़ बनाएं और हर सप्ताह 3 विषयवार टेस्ट (Topic-wise Tests) देकर समय प्रबंधन सुधारें।</li>\n            <li><strong>Month 3 (Days 61–90 | Full-Length Mocks & High-Yield Revision):</strong> अंतिम 30 दिनों में कोई नई किताब न छूएं—केवल अपने शॉर्ट नोट्स का रिविज़न करें, रोज़ाना 1 Full Mock Test दें और परीक्षा हॉल के टेम्परामेंट व एक्यूरेसी पर फोकस करें।</li>\n        </ul>\n    </div>\n\n    <div style=\"background:#f8fafc; border:2px solid #094053; padding:12px; border-radius:8px;\">\n        <h5 style=\"margin:0 0 8px; color:#094053; font-size:13.5px;\">🔗 Important Direct Links & PDF Files</h5>\n        <table style=\"width:100%; border-collapse:collapse; font-size:12.8px; background:#ffffff;\">\n            <tbody><tr><td style='padding:8px 10px; border:1px solid #cbd5e1; font-weight:800; color:#094053;'>Official Website gsphc.gujarat.gov.in</td><td style='padding:8px 10px; border:1px solid #cbd5e1; text-align:center;'><a href='https://gsphc.gujarat.gov.in/' target='_blank' rel='noopener' style='color:#1d4ed8; font-weight:900; text-decoration:underline;'>Click Here</a></td></tr><tr><td style='padding:8px 10px; border:1px solid #cbd5e1; font-weight:800; color:#094053;'>Visit the official NATS portal at nats.education.gov.in .</td><td style='padding:8px 10px; border:1px solid #cbd5e1; text-align:center;'><a href='https://nats.education.gov.in/' target='_blank' rel='noopener' style='color:#1d4ed8; font-weight:900; text-decoration:underline;'>Click Here</a></td></tr><tr><td style='padding:8px 10px; border:1px solid #cbd5e1; font-weight:800; color:#094053;'>Official Notification PDF Download PDF</td><td style='padding:8px 10px; border:1px solid #cbd5e1; text-align:center;'><a href='https://gsphc.gujarat.gov.in/ViewewFile?getEncryptCouchID=GamF8BtNpOM9Bnm69fZPbIeVZ-6UhSsTXvck1UCuvJnNlPPTyyiM8Q%3D%3D&getEncryptRevID=yNZfrZeX5vVS7y-RF-8wR48E2SiGif3KOGnGbjxh42bfoIPw5FRdEA%3D%3D&FileName=RPeOU7Qg%207srWGI7BJPqbA%3D%3D' target='_blank' rel='noopener' style='color:#1d4ed8; font-weight:900; text-decoration:underline;'>Click Here</a></td></tr></tbody>\n        </table>\n    </div>\n</div>",
+    "content": "<div class=\"short-view-card\" style=\"background:#ffffff; border:2px solid #094053; border-radius:12px; padding:16px; margin-bottom:16px; box-shadow:0 4px 14px rgba(9,64,83,0.08);\">\n    <div style=\"background:linear-gradient(90deg,#fef3c7,#fde68a); border-left:4px solid #d97706; padding:8px 12px; margin-bottom:12px; font-weight:800; color:#92400e; font-size:13px; border-radius:4px;\">\n        🦁 [GSPHC Graduate Apprentice Sangharsh Shuru]: Yeh sirf ek online form nahi, aapke sapno ka appointment letter hai—aaj se har ek minute ko etihasik banayein!\n    </div>\n    <div style=\"display:flex; justify-content:space-between; align-items:flex-start; gap:8px; flex-wrap:wrap; margin-bottom:10px;\">\n        <h3 style=\"margin:0; color:#094053; font-size:17px; font-weight:900; line-height:1.35;\">📢 GSPHC Graduate Apprentice Online Form 2026</h3>\n        \n    </div>\n    <p style='margin:0 0 10px; font-size:13px; color:#334155; line-height:1.5;'>GSPHC invites online applications for 24 Graduate Apprentice vacancies in Civil, Electrical and General streams. Eligible B.E, B.Tech, BCA, B.Com, BA and B.Sc freshers can apply through the NATS portal by 15 December 2026.</p>\n    <div style=\"display:grid; grid-template-columns:repeat(auto-fit, minmax(195px, 1fr)); gap:8px; background:#f8fafc; padding:11px; border-radius:8px; border:1px solid #cbd5e1; font-size:12.5px; margin-bottom:12px;\">\n        <div><strong>📌 Category:</strong> Latest Jobs</div>\n        <div><strong>🏛️ Sector / State:</strong> Non-Govt + Semi-Govt (All India / Central)</div>\n        <div><strong>🗓️ Release Date:</strong> <span style='color:#0369a1; font-weight:800;'>02 Dec 2026</span></div>\n        <div><strong>📜 Notification Date:</strong> 02 Dec 2026</div>\n        \n        <div><strong>🔴 Last Date:</strong> <span style='color:#dc2626; font-weight:800;'>15 Dec 2026</span></div>\n        \n        \n        <div><strong>📊 Total Vacancy:</strong> <span style='color:#15803d; font-weight:900;'>24 Posts</span></div>\n    </div>\n    <div style='font-size:12.5px; color:#1e293b; background:#fffbeb; border:1px solid #fde68a; padding:8px 10px; border-radius:6px; margin-bottom:10px;'><strong>🎓 Eligibility:</strong> GSPHC Graduate Apprentice Recruitment 2026 – Apply Online for 24 Civi… | Posts: Civil Engineering, Electrical Engineering and General Graduate Apprentices</div>\n    <div style='font-size:12.5px; color:#1e293b; background:#f0fdf4; border:1px solid #86efac; padding:8px 10px; border-radius:6px; margin-bottom:10px;'><strong>💳 Application Fee:</strong> Posts: Civil Engineering, Electrical Engineering and General Graduate Apprentices | Monthly Stipend: Rs. 12,300</div>\n    <div style=\"margin-top:8px;\"><a href='https://nats.education.gov.in/' target='_blank' rel='noopener' style='display:inline-block; background:#1d4ed8; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>🚀 Apply Online / Registration</a><a href='https://gsphc.gujarat.gov.in/ViewewFile?getEncryptCouchID=GamF8BtNpOM9Bnm69fZPbIeVZ-6UhSsTXvck1UCuvJnNlPPTyyiM8Q%3D%3D&getEncryptRevID=yNZfrZeX5vVS7y-RF-8wR48E2SiGif3KOGnGbjxh42bfoIPw5FRdEA%3D%3D&FileName=RPeOU7Qg%207srWGI7BJPqbA%3D%3D' target='_blank' rel='noopener' style='display:inline-block; background:#0f766e; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>📄 Official Notification PDF</a><a href='https://gsphc.gujarat.gov.in/' target='_blank' rel='noopener' style='display:inline-block; background:#334155; color:#ffffff; padding:8px 14px; border-radius:6px; font-weight:800; text-decoration:none; font-size:12.5px; margin:4px 6px 4px 0;'>🌐 Official Website</a></div>\n</div>\n<div class=\"full-dossier-view\" style=\"background:#ffffff; border:2px solid #006975; border-radius:12px; padding:18px; margin-bottom:20px;\">\n    <h4 style=\"margin:0 0 14px; color:#094053; border-bottom:2px solid #094053; padding-bottom:6px; font-size:15px;\">\n        📋 COMPLETE POST DESCRIPTION & OFFICIAL DETAILS\n    </h4>\n\n    <div style=\"display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; margin-bottom:16px;\">\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#b91c1c; font-size:13.5px;\">📅 Important Dates</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.65;\"><li><strong>Post Release / Update Date:</strong> <span style='color:#0f172a;'>02 Dec 2026</span></li><li><strong>Notification Date:</strong> <span style='color:#0f172a;'>02 Dec 2026</span></li><li><strong>Last Date to Apply:</strong> <span style='color:#dc2626; font-weight:800;'>15 Dec 2026</span></li></ul>\n        </div>\n\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#047857; font-size:13.5px;\">💳 Application Fee</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.65;\"><li>Posts: Civil Engineering, Electrical Engineering and General Graduate Apprentices</li><li>Monthly Stipend: Rs. 12,300</li><li>BCA, B.Com, BA or B.Sc General 8</li><li>Apprentice Streams Civil Engineering, Electrical Engineering and General</li><li>Monthly Stipend Rs. 12,300</li><li>3 Graduate Apprentice – General (Non-Technical) 8</li><li>General (Non-Technical) BCA, B.Com, BA or B.Sc</li><li>Government of India Contribution through NATS (DBT) Rs. 6,150</li></ul>\n        </div>\n\n        \n\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#0369a1; font-size:13.5px;\">🎓 Eligibility Criteria</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.65;\"><li>GSPHC Graduate Apprentice Recruitment 2026 – Apply Online for 24 Civi…</li><li>Posts: Civil Engineering, Electrical Engineering and General Graduate Apprentices</li><li>Qualification: B.E/B.Tech, BCA, B.Com, BA, B.Sc</li><li>Eligibility: Fresh Graduates Only</li><li>B.E/B.Tech in Civil Engineering Civil Engineering 8</li><li>B.E/B.Tech in Electrical Engineering Electrical Engineering 8</li><li>Post Name Graduate Apprentice</li><li>Educational Qualification B.E, B.Tech, BCA, B.Com, BA, B.Sc</li></ul>\n        </div>\n    </div>\n\n    <div style=\"background:#ffffff; border:1px solid #cbd5e1; padding:12px; border-radius:8px; margin-bottom:16px; overflow-x:auto;\">\n        <h5 style=\"margin:0 0 8px; color:#1e40af; font-size:13.5px;\">📊 Vacancy & Post-Wise / Category-Wise Details (Total: 24 Posts)</h5>\n        <table style=\"width:100%; border-collapse:collapse; font-size:12.5px;\">\n            <tbody><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Your Qualification</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Eligible Apprentice Stream</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Vacancies</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>BCA, B.Com, BA or B.Sc</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>General</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>8</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Organization Name</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Gujarat State Police Housing Corporation Limited (GSPHC)</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Post Name</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Graduate Apprentice</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Total Vacancies</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>24</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Apprentice Streams</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Civil Engineering, Electrical Engineering and General</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Educational Qualification</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>B.E, B.Tech, BCA, B.Com, BA, B.Sc</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Monthly Stipend</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Rs. 12,300</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Last Date to Apply</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>15 December 2026</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Last Date to Apply Online</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>15 December 2026</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>S.No.</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Apprentice Stream</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Vacancies</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Total</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>24</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Apprentice Stream</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>Required Qualification</td></tr><tr><td style='border:1px solid #cbd5e1; padding:7px 10px;'>General (Non-Technical)</td><td style='border:1px solid #cbd5e1; padding:7px 10px;'>BCA, B.Com, BA or B.Sc</td></tr></tbody>\n        </table>\n    </div>\n\n    <div style=\"display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:14px; margin-bottom:16px;\">\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#6d28d9; font-size:13.5px;\">⚙️ Selection Process</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.6;\"><li>Admit CRPF Tradesman PET PST Admit Card 2026</li><li>Petronet LNG Executive and Non-Executive Online Form 2026</li><li>GPSC Interview Call Letter 2026</li><li>CRPF Tradesman PET PST Admit Card 2026</li><li>CGSSB Skill Test Admit Card 2026</li><li>IBPS PO Interview Admit Card 2026</li><li>IBPS Clerk Prelims Result 2026 Out Today</li><li>Mizoram PWD LDC Skill Test Result 2026</li></ul>\n        </div>\n\n        <div style=\"background:#f8fafc; border:1px solid #cbd5e1; padding:12px; border-radius:8px;\">\n            <h5 style=\"margin:0 0 8px; color:#0f766e; font-size:13.5px;\">📝 Exam Pattern & Syllabus</h5>\n            <ul style=\"margin:0; padding-left:18px; font-size:12.8px; line-height:1.6;\"><li>Training Duration: 12 Months</li><li>Training Duration: 12 Months.</li><li>UP Police SI Syllabus 2026</li><li>TSGENCO AE Syllabus 2026</li><li>IFFCO AGT Syllabus 2026</li><li>RBI Grade A Syllabus 2026</li><li>NLC Syllabus 2026</li><li>PSOU Syllabus 2026</li></ul>\n        </div>\n    </div>\n\n    <div style=\"background:#eef2ff; border-left:4px solid #4f46e5; padding:14px; border-radius:8px; margin-bottom:16px;\">\n        <h4 style=\"margin:0 0 8px; color:#312e81; font-size:14px;\">🎯 90-DAY MASTER PREPARATION STRATEGY</h4>\n        <ul style=\"margin:0; padding-left:18px; font-size:13px; color:#1e293b; line-height:1.65;\">\n            <li><strong>Month 1 (Days 1–30 | Foundation & Core Syllabus):</strong> आधिकारिक सिलेबस (Official Syllabus) को डिकोड करें, Core Domain Subjects और State/General Studies के फाउंडेशन नोट्स तैयार करें और बुनियादी अवधारणाओं को मज़बूत करें।</li>\n            <li><strong>Month 2 (Days 31–60 | Speed, PYQs & Sectional Mastery):</strong> Previous Year Question Papers (PYQs) के ट्रेंड को समझें, हाई-वेटेज टॉपिक्स पर विशेष पकड़ बनाएं और हर सप्ताह 3 विषयवार टेस्ट (Topic-wise Tests) देकर समय प्रबंधन सुधारें।</li>\n            <li><strong>Month 3 (Days 61–90 | Full-Length Mocks & High-Yield Revision):</strong> अंतिम 30 दिनों में कोई नई किताब न छूएं—केवल अपने शॉर्ट नोट्स का रिविज़न करें, रोज़ाना 1 Full Mock Test दें और परीक्षा हॉल के टेम्परामेंट व एक्यूरेसी पर फोकस करें।</li>\n        </ul>\n    </div>\n\n    <div style=\"background:#f8fafc; border:2px solid #094053; padding:12px; border-radius:8px;\">\n        <h5 style=\"margin:0 0 8px; color:#094053; font-size:13.5px;\">🔗 Important Direct Links & PDF Files</h5>\n        <table style=\"width:100%; border-collapse:collapse; font-size:12.8px; background:#ffffff;\">\n            <tbody><tr><td style='padding:8px 10px; border:1px solid #cbd5e1; font-weight:800; color:#094053;'>Official Website gsphc.gujarat.gov.in</td><td style='padding:8px 10px; border:1px solid #cbd5e1; text-align:center;'><a href='https://gsphc.gujarat.gov.in/' target='_blank' rel='noopener' style='color:#1d4ed8; font-weight:900; text-decoration:underline;'>Click Here</a></td></tr><tr><td style='padding:8px 10px; border:1px solid #cbd5e1; font-weight:800; color:#094053;'>Visit the official NATS portal at nats.education.gov.in .</td><td style='padding:8px 10px; border:1px solid #cbd5e1; text-align:center;'><a href='https://nats.education.gov.in/' target='_blank' rel='noopener' style='color:#1d4ed8; font-weight:900; text-decoration:underline;'>Click Here</a></td></tr><tr><td style='padding:8px 10px; border:1px solid #cbd5e1; font-weight:800; color:#094053;'>Official Notification PDF Download PDF</td><td style='padding:8px 10px; border:1px solid #cbd5e1; text-align:center;'><a href='https://gsphc.gujarat.gov.in/ViewewFile?getEncryptCouchID=GamF8BtNpOM9Bnm69fZPbIeVZ-6UhSsTXvck1UCuvJnNlPPTyyiM8Q%3D%3D&getEncryptRevID=yNZfrZeX5vVS7y-RF-8wR48E2SiGif3KOGnGbjxh42bfoIPw5FRdEA%3D%3D&FileName=RPeOU7Qg%207srWGI7BJPqbA%3D%3D' target='_blank' rel='noopener' style='color:#1d4ed8; font-weight:900; text-decoration:underline;'>Click Here</a></td></tr></tbody>\n        </table>\n    </div>\n</div>",
+    "updated_at": "2026-12-05 14:42:04",
+    "updatedAt": "2026-12-05T14:42:04.996071",
+    "status": "pending_review"
+  },
+  {
     "id": "2e994efd2c09",
     "intent_signature": "0d35bb3b85__INTENT_APPLY",
     "title": "UPSSSC Auditor and Assistant Accountant Pay Mains Exam Fees 2026 | Advt. No. 14-Exam/2026",
