@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05 14:42:09",
+  "updated_at": "2026-12-05 17:15:57",
   "window_days": 15,
   "category_counts": {
-    "latest_jobs": 204,
+    "latest_jobs": 206,
     "results": 36,
     "admit_cards": 67,
-    "answer_keys": 26,
+    "answer_keys": 27,
     "syllabus": 12,
     "admissions": 14
   },
