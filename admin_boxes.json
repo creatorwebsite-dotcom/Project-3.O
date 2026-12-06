@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-05 22:28:44",
+  "updated_at": "2026-12-06 08:45:33",
   "window_days": 15,
   "category_counts": {
-    "latest_jobs": 210,
-    "results": 39,
-    "admit_cards": 69,
+    "latest_jobs": 202,
+    "results": 34,
+    "admit_cards": 65,
     "answer_keys": 32,
-    "syllabus": 12,
-    "admissions": 14
+    "syllabus": 7,
+    "admissions": 13
   },
   "trending_top_6": [
     {
@@ -47,20 +47,20 @@
       "active": true
     },
     {
+      "id": "1481b4aa038c",
+      "title": "IBPS PO Interview Admit Card 2026",
+      "sub": "Admit Card",
+      "url": "https://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+      "details": "The Institute of Banking Personnel Selection (IBPS) has released the IBPS PO Interview Admit Card 2026 on 2 December 2026 for the recruitment of Probationary Officers and Management Trainees under CRP PO/MT-XVI. Candidates shortlisted for the interview can download their call letters from the official website, ibps.in, using their registration number or roll number and password or date of birth.",
+      "rushScore": 118,
+      "active": true
+    },
+    {
       "id": "c8ab3b5f76c0",
       "title": "SSC Sub Inspector CAPF CPO SI 2025 Answer Key 2026",
       "sub": "Answer Key",
       "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/LIST_1_29102026.pdf",
       "details": "Name Of Post : SSC Sub Inspector SI in Delhi Police, Central Armed Police Forces Recruitment 2025 Answer Key 2026 for 3073 Post Post Date / Update : 04 December 2026 | 06:21 PM Short Information Staff Selection Commission SSC has released the notification for Sub Inspector SI in Delhi Police, Central Armed Police Forces Examination 2025. Those Candidate Are Enrolled with SSC CPO SI Vacancy Can Check the Answer Key. Before applying, candidates must read the complete advertisement in which selection procedure, exam syllabus, pattern, exam date and other information will be available.",
-      "rushScore": 118,
-      "active": true
-    },
-    {
-      "id": "4ab1720757c1",
-      "title": "MPESB MP Police Constable GD Admit Card 2026",
-      "sub": "Admit Card",
-      "url": "https://esb.mponline.gov.in/Portal/Examinations/Vyapam/examsList.aspx",
-      "details": "Name Of Post : MPESB MP Police Constable General Duty Recruitment 2026 Admit Card for 7500 Post Post Date / Update : 03 December 2026 | 12:17 AM Short Information Madhya Pradesh Employee Selection Board (MPESB) has released MP Police Constable GD General Duty Recruitment Notification 2026. Those candidates who are Enrolled in this MPESB MP Police Constable GD Recruitment Exam 2026 can Download Admit Card. Read the notification for recruitment eligibility, post information, selection procedure, Practice Test, pay scale and all other information.",
       "rushScore": 118,
       "active": true
     }
