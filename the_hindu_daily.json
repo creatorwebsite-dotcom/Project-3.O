@@ -1,12 +1,12 @@
 {
-  "updatedAt": "09 Dec 2026, 05:32 AM IST",
+  "updatedAt": "09 Dec 2026, 06:57 AM IST",
   "currentDateIso": "2026-12-09",
   "currentDateDisplay": "09 Dec 2026",
   "availableDates": [
     {
       "dateIso": "2026-12-09",
       "dateDisplay": "09 Dec 2026",
-      "updatedAt": "09 Dec 2026, 05:32 AM IST",
+      "updatedAt": "09 Dec 2026, 06:57 AM IST",
       "articleCount": 30
     },
     {
@@ -23,9 +23,100 @@
     }
   ],
   "hookLine1": "The Hindu Printed Broadsheet & Editorial Digest (09 Dec 2026)",
-  "hookLine2": "100% In-App Full Newspaper Pages & Deep Editorial Analysis • Updated: 09 Dec 2026, 05:32 AM IST",
+  "hookLine2": "100% In-App Full Newspaper Pages & Deep Editorial Analysis • Updated: 09 Dec 2026, 06:57 AM IST",
   "totalArticles": 30,
   "articles": [
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "All cost and no living in Telangana",
+      "link": "https://www.thehindu.com/news/national/telangana/all-cost-and-no-living-in-telangana/article71792193.ece",
+      "pubDate": "Wed, 09 Dec 2026 06:39:01 +0530",
+      "dateIso": "2026-12-09",
+      "dateDisplay": "09 Dec 2026",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/9lzcro/article71792984.ece/alternates/LANDSCAPE_1200/DSC_1022.JPG",
+      "fullParagraphs": [
+        "Chanti Mess in Hyderabad’s Srinagar Colony does not sell idli, vada and dosa for breakfast anymore.",
+        "“It is no longer profitable. The prices of all the ingredients like rice, dal, oil and cooking gas have gone up... We cannot increase the price of these tiffin items beyond a point,” says Prasad, the restaurant’s manager.",
+        "Mr. Prasad, whose customers are hostellers and middle-class households in the area, gave a back-of-the-envelope calculation and explained why business has been bad. “A 15-kg tin of oil (palmolein) that used to cost ₹1,100 a year ago is now ₹2,100 or more. The price of fine rice is up by ₹200 to ₹300 per bag (50 kg); tur dal (used for sambar) is now ₹140 a kilo. The price of spices, including jeera (cumin), has gone up. You already know about the price of LPG cylinder,” he said.",
+        "While the price of a 19-kg commercial LPG cylinder is ₹3,094 at a dealer’s outlet, people like Mr. Prasad end up paying ₹3,500 through brokers. Last December, a cylinder cost ₹1800. After the Iran war, the price jumped and stayed 71% above that level, eroding the thin margins on which eateries operate and making businesses almost unviable.",
+        "Telangana is among the six States that breached the 7% inflation marker, recording 7.26% in October, up from 6.64% in September. The jump in prices of food items has sent household budgets soaring, leaving little to save and fall back on during emergencies."
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> Chanti Mess in Hyderabad’s Srinagar Colony does not sell idli, vada and dosa for breakfast anymore.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The prices of all the ingredients like rice, dal, oil and cooking gas have gone up... We cannot increase the price of these tiffin items beyond a point,” says Prasad, the restaurant’s manager.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The jump in prices of food items has sent household budgets soaring, leaving little to save and fall back on during emergencies.",
+      "vocabList": [
+        "Hyderabad",
+        "Srinagar",
+        "Breakfast",
+        "Profitable",
+        "Ingredients",
+        "Increase"
+      ],
+      "summary": "Chanti Mess in Hyderabad’s Srinagar Colony does not sell idli, vada and dosa for breakfast anymore.",
+      "keyPoints": "• Chanti Mess in Hyderabad’s Srinagar Colony does not sell idli, vada and dosa for breakfast anymore.<br>• “It is no longer profitable. The prices of all the ingredients like rice, dal, oil and cooking gas have gone up... We cannot increase the price of these tiffin items beyond a point,” says Prasad, the restaurant’s manager.<br>• Mr. Prasad, whose customers are hostellers and middle-class households in the area, gave a back-of-the-envelope calculation and explained why business has been bad. “A 15-kg tin of oil (palmolein) that used to cost ₹1,100 a year ago is now ₹2,100 or more. The price of fine rice is up by ₹200 to ₹300 per bag (50 kg); tur dal (used for sambar) is now ₹140 a kilo. The price of spices, including jeera (cumin), has gone up. You already know about the price of LPG cylinder,” he said."
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "When a black panther was shot dead by police in Chennai",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/when-a-black-panther-was-shot-dead-by-police-in-chennai/article71793062.ece",
+      "pubDate": "Wed, 09 Dec 2026 06:37:50 +0530",
+      "dateIso": "2026-12-09",
+      "dateDisplay": "09 Dec 2026",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/qc62uz/article71793117.ece/alternates/LANDSCAPE_1200/DSC_2559.jpg",
+      "fullParagraphs": [
+        "As Forest Department and zoo authorities in Chennai continue their efforts to capture a 12-year-old male tiger that escaped from an enclosure at the rescue and rehabilitation centre near the Arignar Anna Zoological Park in Vandalur, on the outskirts of Chennai, in the early hours of December 5, the incident brings back memories of several encounters involving big cats in and around the city, particularly in connection with the zoo.",
+        "Reports in The Hindu archives over the decades recall instances of animals escaping from enclosures, rumours of big cats on the loose, elusive predators being captured, and even a panther being shot dead after attacking villagers."
+      ],
+      "deepExplanation": "<strong>Detailed Editorial Analysis:</strong> As Forest Department and zoo authorities in Chennai continue their efforts to capture a 12-year-old male tiger that escaped from an enclosure at the rescue and rehabilitation centre near the Arignar Anna Zoological Park in Vandalur, on the outskirts of Chennai, in the early hours of December 5, the incident brings back memories of several encounters involving big cats in and around the city, particularly in connection with the zoo. Reports in The Hindu archives over the decades recall instances of animals escaping from enclosures, rumours of big cats on the loose, elusive predators being captured, and even a panther being shot dead after attacking villagers.",
+      "vocabList": [
+        "Authorities",
+        "Continue",
+        "Enclosure",
+        "Rehabilitation",
+        "Zoological",
+        "Vandalur"
+      ],
+      "summary": "As Forest Department and zoo authorities in Chennai continue their efforts to capture a 12-year-old male tiger that escaped from an enclosure at the rescue and rehabilitation centre near the Arignar Anna Zoological Park in Vandalur, on the outskirts of Chennai, in the early hours of December 5, the incident brings back memories of several encounters involving big cats in and around the city, particularly in connection with the zoo.",
+      "keyPoints": "• As Forest Department and zoo authorities in Chennai continue their efforts to capture a 12-year-old male tiger that escaped from an enclosure at the rescue and rehabilitation centre near the Arignar Anna Zoological Park in Vandalur, on the outskirts of Chennai, in the early hours of December 5, the incident brings back memories of several encounters involving big cats in and around the city, particularly in connection with the zoo.<br>• Reports in The Hindu archives over the decades recall instances of animals escaping from enclosures, rumours of big cats on the loose, elusive predators being captured, and even a panther being shot dead after attacking villagers."
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Centre working to ensure mine operated entirely by women, says Union Minister Kishan Reddy",
+      "link": "https://www.thehindu.com/news/national/centre-working-to-ensure-mine-operated-entirely-by-women-says-union-minister-kishan-reddy/article71790691.ece",
+      "pubDate": "Wed, 09 Dec 2026 05:03:06 +0530",
+      "dateIso": "2026-12-09",
+      "dateDisplay": "09 Dec 2026",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "imageUrl": "https://th-i.thgim.com/public/incoming/yap4sm/article71790696.ece/alternates/LANDSCAPE_1200/Telangana%20Global%20Summit%20%2018.jpg",
+      "fullParagraphs": [
+        "India is aiming to be self-reliant in critical mineral exploration, processing and production with rapid reformation of the mining policies and reduction in import dependency, said the Union Minister of Mines, G. Kishan Reddy, in Kolkata on Tuesday (December 8, 2026).",
+        "Inaugurating the 18th International Mining & Machinery Exhibition (IMME) and Global Mining Summit (GMS) organised by the Confederation of Indian Industry (Eastern Region) in Kolkata’s Eco Park, Mr. Reddy, said that India has four key strengths in the mining sector: its mineral wealth, a strong domestic market, a robust policy framework and world-class engineering talent.",
+        "“We do not need to depend on foreign resources or expertise, as we have a talented young workforce of our own. We believe in the ‘Reforms Express’ and not just reforms. Through amendments to the Mines and Minerals (Development and Regulation) Act, 1957 (MMDR Act), we are encouraging private sector participation and startups in mineral exploration,” he said.",
+        "He further added that the government is also looking to strengthen its domestic capabilities in critical mineral exploration, processing and production with more participation of the private players and startups in the mining sector. The Government of India is also providing financial support for exploration for the first time.",
+        "The first phase of the Critical Mineral Processing Plant initiative has begun in coordination with the State Governments of Andhra Pradesh, Odisha, Gujarat, and Maharashtra. He also announced that the first permanent magnet production facility of India will soon be inaugurated in Hyderabad.",
+        "The minister also asserted that the Centre is working towards a plan to have a mine operated entirely by women staffers, and such an initiative will be implemented within the next two to three years.",
+        "“We wanted permission for women to work night shifts. The permission to work night shifts in mines has been provided under the labour codes. The rural women have been trained to operate heavy machinery are successfully working in mines. Women are operating heavy mining machines and shouldering key responsibilities in organisations such as the GSI (Geological Survey of India) and Coal India,” said Mr. Reddy.",
+        "He said the aim is to create an environment for women to work at every level of the mining value chain.",
+        "On mine closure and rehabilitation, he stressed the importance of restoring mined areas and safeguarding the interests of communities whose land is acquired for mining. He highlighted the GoI’s investment in scientific mine closure, with a focus on community development and converting restored mining sites into tourism destinations, and urged CII to contribute to these efforts.",
+        "Addressing the gathering, the West Bengal Industry Minister, Tapas Roy, said that the future of mining will rest on three key pillars: securing critical minerals, embracing automation, and promoting sustainability and a strong mineral economy.",
+        "“With its rich coal reserves, established industrial infrastructure, strategic location and strong engineering base, West Bengal is uniquely positioned to benefit from the next phase of growth in mining and mineral development,” he said.",
+        "He also added that an event like IMME will position West Bengal as a gateway to the East. The initiative will also create immediate opportunities for local vendors and allied sectors involved in organising the event."
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> India is aiming to be self-reliant in critical mineral exploration, processing and production with rapid reformation of the mining policies and reduction in import dependency, said the Union Minister of Mines, G.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Kishan Reddy, in Kolkata on Tuesday (December 8, 2026). Inaugurating the 18th International Mining & Machinery Exhibition (IMME) and Global Mining Summit (GMS) organised by the Confederation of Indian Industry (Eastern Region) in Kolkata’s Eco Park, Mr.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The initiative will also create immediate opportunities for local vendors and allied sectors involved in organising the event.",
+      "vocabList": [
+        "Critical",
+        "Exploration",
+        "Processing",
+        "Production",
+        "Reformation",
+        "Policies"
+      ],
+      "summary": "India is aiming to be self-reliant in critical mineral exploration, processing and production with rapid reformation of the mining policies and reduction in import dependency, said the Union Minister of Mines, G. Kishan Reddy, in Kolkata on Tuesday (December 8, 2026).",
+      "keyPoints": "• India is aiming to be self-reliant in critical mineral exploration, processing and production with rapid reformation of the mining policies and reduction in import dependency, said the Union Minister of Mines, G. Kishan Reddy, in Kolkata on Tuesday (December 8, 2026).<br>• Inaugurating the 18th International Mining & Machinery Exhibition (IMME) and Global Mining Summit (GMS) organised by the Confederation of Indian Industry (Eastern Region) in Kolkata’s Eco Park, Mr. Reddy, said that India has four key strengths in the mining sector: its mineral wealth, a strong domestic market, a robust policy framework and world-class engineering talent.<br>• “We do not need to depend on foreign resources or expertise, as we have a talented young workforce of our own. We believe in the ‘Reforms Express’ and not just reforms. Through amendments to the Mines and Minerals (Development and Regulation) Act, 1957 (MMDR Act), we are encouraging private sector participation and startups in mineral exploration,” he said."
+    },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
@@ -120,93 +211,6 @@
       ],
       "summary": "Maharashtra Revenue Minister Chandrashekhar Bawankule on Tuesday (December 8, 2026) declared to issue a joint Standard Operating Procedure (SOP), providing protection to revenue and police personnel facing attacks from illegal sand and minor mineral smugglers.",
       "keyPoints": "• Maharashtra Revenue Minister Chandrashekhar Bawankule on Tuesday (December 8, 2026) declared to issue a joint Standard Operating Procedure (SOP), providing protection to revenue and police personnel facing attacks from illegal sand and minor mineral smugglers.<br>• Mr. Bawankule made the announcement in the Maharashtra Legislative Council while responding to a question raised by MLC Neelam Gorhe. Mr. Bawankule also referred to Mhaswad incident in Satara district, where Police Constable Kokare was injured while stopping the illegal sand transport vehicle.<br>• “The case has been registered. Among the 31 cases registered across the state curbing illegal sand and minor mineral transport, chargesheets have been filed in 25 cases and rest are underway, “said Mr. Bawankule, adding that SOP concerning the safety precautions during raids is under way and accused will be booked under Maharashtra Control of Organised Crime Act, 1999 (MCOCA), and the Maharashtra Prevention of Dangerous Activities Act (MPDA)."
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Two Bills pertaining to innovation authority and AI university passed in Karnataka Legislative Council",
-      "link": "https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece",
-      "pubDate": "Wed, 09 Dec 2026 02:03:58 +0530",
-      "dateIso": "2026-12-09",
-      "dateDisplay": "09 Dec 2026",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/6voo44/article71793127.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-08%20at%2011.53.47.JPEG",
-      "fullParagraphs": [
-        "The Karnataka Legislative Council on Tuesday passed two Bills namely The Karnataka Innovation Authority (Amendment) Bill, 2026 and Karnataka Artificial Intelligence University Bill, 2026, which were earlier passed by the Legislative Assembly.",
-        "After Minister Priyank Kharge tabled the Bill, BJP members K.S. Naveen and Keshav Prasad sought clarification on the composition and work of the authority and emphasised the need for involving various departments connected with innovation. The Bill was passed after Mr. Kharge clarified the issues raised by the members.",
-        "However, the BJP members were not satisfied by the clarification given by Mr. Kharge on the issues raised by them regarding the contents of the Karnataka Artificial Intelligence University Bill and wanted more time for elaborate discussion on the Bill.",
-        "While BJP member C.T. Ravi seemed not convinced about the need for establishing another university, and sought to know how it would function, when the existing universities were finding it difficult to mobilise resources.",
-        "BJP member A.P. Ranganath too was not convinced about the clarification by the Minister on the role of the Governor and the law governing the establishment of the university. He demanded a detailed discussion on the Bill before passing it.",
-        "Congress member Mohan Kondajji suggested giving the Bill to the Floor Committee for further evaluation expressing unhappiness over government representatives being kept out of the board of governors of the new universities.",
-        "Minister M.B. Patil too intervened in the discussion. Ultimately the Bill was passed by the Council, even as a few members sought more time for discussion."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> The Karnataka Legislative Council on Tuesday passed two Bills namely The Karnataka Innovation Authority (Amendment) Bill, 2026 and Karnataka Artificial Intelligence University Bill, 2026, which were earlier passed by the Legislative Assembly.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> After Minister Priyank Kharge tabled the Bill, BJP members K.S. Naveen and Keshav Prasad sought clarification on the composition and work of the authority and emphasised the need for involving various departments connected with innovation.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Ultimately the Bill was passed by the Council, even as a few members sought more time for discussion.",
-      "vocabList": [
-        "Karnataka",
-        "Legislative",
-        "Innovation",
-        "Authority",
-        "Amendment",
-        "Artificial"
-      ],
-      "summary": "The Karnataka Legislative Council on Tuesday passed two Bills namely The Karnataka Innovation Authority (Amendment) Bill, 2026 and Karnataka Artificial Intelligence University Bill, 2026, which were earlier passed by the Legislative Assembly.",
-      "keyPoints": "• The Karnataka Legislative Council on Tuesday passed two Bills namely The Karnataka Innovation Authority (Amendment) Bill, 2026 and Karnataka Artificial Intelligence University Bill, 2026, which were earlier passed by the Legislative Assembly.<br>• After Minister Priyank Kharge tabled the Bill, BJP members K.S. Naveen and Keshav Prasad sought clarification on the composition and work of the authority and emphasised the need for involving various departments connected with innovation. The Bill was passed after Mr. Kharge clarified the issues raised by the members.<br>• However, the BJP members were not satisfied by the clarification given by Mr. Kharge on the issues raised by them regarding the contents of the Karnataka Artificial Intelligence University Bill and wanted more time for elaborate discussion on the Bill."
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for supporting Delimitation Bill",
-      "link": "https://www.thehindu.com/news/national/rahul-gandhi-meets-youth-congress-protestors-who-targeted-opposition-mps-for-supporting-delimitation-bill/article71792459.ece",
-      "pubDate": "Wed, 09 Dec 2026 01:48:32 +0530",
-      "dateIso": "2026-12-09",
-      "dateDisplay": "09 Dec 2026",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/bvhl7s/article71793123.ece/alternates/LANDSCAPE_1200/HZA3PyTa8AEwQvG.jpg",
-      "fullParagraphs": [
-        "Leader of the Opposition in the Lok Sabha Rahul Gandhi on Tuesday (December 8, 2026) met Indian Youth Congress (IYC) workers detained during protests against MPs who voted in favour of the Delimitation Bill, signalling the party leadership’s backing for the aggressive campaign despite reservations within the Congress over its targeting of former allies.",
-        "There is no official word on what transpired in the meeting but sources indicated Mr. Gandhi asked the IYC workers and protestors to stay firm in protecting the Constitution.",
-        "The meeting assumes significance as the Youth Congress campaign had targeted MPs from Opposition parties that broke ranks to support the Bill, including the Dravida Munnetra Kazhagam (DMK), the Nationalist Congress Party (Sharadchandra Pawar) and the Rashtriya Janata Dal.",
-        "Youth Congress workers staged demonstrations outside the residences of DMK MP Kanimozhi, NCP (SP) MP Supriya Sule and RJD MP Misa Bharti. Some protesters were detained following a demonstration outside Ms. Kanimozhi’s residence in Delhi when they had defaced the nameplate outside her official residence by spraying black paint.",
-        "Backing the protestors, the Opposition leader is said to have made it clear that those who “switched” sides betrayed the cause of the Constitution."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> Leader of the Opposition in the Lok Sabha Rahul Gandhi on Tuesday (December 8, 2026) met Indian Youth Congress (IYC) workers detained during protests against MPs who voted in favour of the Delimitation Bill, signalling the party leadership’s backing for the aggressive campaign despite reservations within the Congress over its targeting of former allies.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> There is no official word on what transpired in the meeting but sources indicated Mr. Gandhi asked the IYC workers and protestors to stay firm in protecting the Constitution.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Backing the protestors, the Opposition leader is said to have made it clear that those who “switched” sides betrayed the cause of the Constitution.",
-      "vocabList": [
-        "Opposition",
-        "December",
-        "Congress",
-        "Detained",
-        "Protests",
-        "Delimitation"
-      ],
-      "summary": "Leader of the Opposition in the Lok Sabha Rahul Gandhi on Tuesday (December 8, 2026) met Indian Youth Congress (IYC) workers detained during protests against MPs who voted in favour of the Delimitation Bill, signalling the party leadership’s backing for the aggressive campaign despite reservations within the Congress over its targeting of former allies.",
-      "keyPoints": "• Leader of the Opposition in the Lok Sabha Rahul Gandhi on Tuesday (December 8, 2026) met Indian Youth Congress (IYC) workers detained during protests against MPs who voted in favour of the Delimitation Bill, signalling the party leadership’s backing for the aggressive campaign despite reservations within the Congress over its targeting of former allies.<br>• There is no official word on what transpired in the meeting but sources indicated Mr. Gandhi asked the IYC workers and protestors to stay firm in protecting the Constitution.<br>• The meeting assumes significance as the Youth Congress campaign had targeted MPs from Opposition parties that broke ranks to support the Bill, including the Dravida Munnetra Kazhagam (DMK), the Nationalist Congress Party (Sharadchandra Pawar) and the Rashtriya Janata Dal."
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Two CPOs suspended over bribery charges in Keralam’s Kochi",
-      "link": "https://www.thehindu.com/news/national/kerala/two-cpos-suspended-over-bribery-charges-in-keralams-kochi/article71790743.ece",
-      "pubDate": "Wed, 09 Dec 2026 01:44:07 +0530",
-      "dateIso": "2026-12-09",
-      "dateDisplay": "09 Dec 2026",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
-      "fullParagraphs": [
-        "Two civil police officers (CPOs) attached to the Kalamassery police station here were suspended pending inquiry over allegations of bribery.",
-        "The Thrikkakara Assistant Commissioner of police submitted an inquiry report recommending departmental action after CCTV footage surfaced reportedly showing them collecting bribes from a bar. The suspended officers were identified as M.S. Sreejith and K.P. Vinu.",
-        "Deputy Commissioner of Police (Kochi City) Arun K. Pavithran had earlier in the day confirmed that the visuals had come to the notice of the department, and that the inquiry report had recommended action against the accused officers."
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> Two civil police officers (CPOs) attached to the Kalamassery police station here were suspended pending inquiry over allegations of bribery.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The Thrikkakara Assistant Commissioner of police submitted an inquiry report recommending departmental action after CCTV footage surfaced reportedly showing them collecting bribes from a bar. The suspended officers were identified as M.S.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Pavithran had earlier in the day confirmed that the visuals had come to the notice of the department, and that the inquiry report had recommended action against the accused officers.",
-      "vocabList": [
-        "Officers",
-        "Attached",
-        "Kalamassery",
-        "Suspended",
-        "Allegations",
-        "Thrikkakara"
-      ],
-      "summary": "Two civil police officers (CPOs) attached to the Kalamassery police station here were suspended pending inquiry over allegations of bribery.",
-      "keyPoints": "• Two civil police officers (CPOs) attached to the Kalamassery police station here were suspended pending inquiry over allegations of bribery.<br>• The Thrikkakara Assistant Commissioner of police submitted an inquiry report recommending departmental action after CCTV footage surfaced reportedly showing them collecting bribes from a bar. The suspended officers were identified as M.S. Sreejith and K.P. Vinu.<br>• Deputy Commissioner of Police (Kochi City) Arun K. Pavithran had earlier in the day confirmed that the visuals had come to the notice of the department, and that the inquiry report had recommended action against the accused officers."
     },
     {
       "category": "economy",
@@ -412,6 +416,39 @@
     {
       "category": "ir",
       "categoryLabel": "🌐 International Relations",
+      "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower",
+      "link": "https://www.thehindu.com/news/international/houthi-drone-hits-saudi-gas-facility-as-group-threatens-famous-riyadh-tower/article71793959.ece",
+      "pubDate": "Wed, 09 Dec 2026 06:30:59 +0530",
+      "dateIso": "2026-12-09",
+      "dateDisplay": "09 Dec 2026",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+      "fullParagraphs": [
+        "A drone launched by Yemen's ​Houthis struck a gas facility in the southern Saudi city of ‌Khamis Mushait, the Saudi-led coalition said on Tuesday (December 8, 2036), ​as the Iran-aligned group issued an evacuation warning ⁠for Riyadh's landmark Kingdom Tower, calling it a \"legitimate target.\"",
+        "The gas facility attack injured four people, started a fire and caused a ‌temporary halt to operations, according to the Saudi state news agency, citing an Energy Ministry official. ‌The fire was brought under control.",
+        "The official said ‌authorities ⁠were assessing the damage caused and seeking to ⁠resume operations at the facility.",
+        "In Riyadh, the 99-storey Kingdom Tower, which houses a hotel, mosque and shopping centre and is famous for ​its inverted pinnacle arch and ‌skybridge, was the latest skyscraper to come under threat from the Houthis. Earlier this week, the militant group struck the Faisaliah Tower in the fifth Houthi strike ‌on an office tower in the Saudi capital ​since November.",
+        "Houthi military spokesperson Yahya Saree urged people to stay away from Kingdom Tower for ⁠their safety. \"This is because the tower has become a legitimate target for our forces in response to the crimes committed ‌by the Saudi enemy against the people of our beloved Yemen,\" he said on Telegram.",
+        "Fighting resumed between the Houthis and the Saudi-backed, internationally recognised Yemeni government over the summer after a years-long truce, and the Iran-aligned group has made sweeping gains on the ground, while also ‌firing at Saudi cities.",
+        "In a separate statement on Tuesday (December 8, 2026), the coalition ​said the Jazan region came under a missile attack from the Houthis, with no injuries reported.",
+        "The coalition ⁠also said Saudi air defences had intercepted and destroyed a ⁠drone launched by the Houthis towards the kingdom's western region.",
+        "There was no immediate comment from the ‌Houthis on the drone and missile incidents cited by Saudi authorities."
+      ],
+      "deepExplanation": "<strong>1. Core Context & Background:</strong> A drone launched by Yemen's ​Houthis struck a gas facility in the southern Saudi city of ‌Khamis Mushait, the Saudi-led coalition said on Tuesday (December 8, 2036), ​as the Iran-aligned group issued an evacuation warning ⁠for Riyadh's landmark Kingdom Tower, calling it a \"legitimate target.\" The gas facility attack injured four people, started a fire and caused a ‌temporary halt to operations, according to the Saudi state news agency, citing an Energy Ministry official.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> ‌The fire was brought under control. The official said ‌authorities ⁠were assessing the damage caused and seeking to ⁠resume operations at the facility.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> There was no immediate comment from the ‌Houthis on the drone and missile incidents cited by Saudi authorities.",
+      "vocabList": [
+        "Launched",
+        "Facility",
+        "Southern",
+        "Coalition",
+        "December",
+        "Evacuation"
+      ],
+      "summary": "A drone launched by Yemen's ​Houthis struck a gas facility in the southern Saudi city of ‌Khamis Mushait, the Saudi-led coalition said on Tuesday (December 8, 2036), ​as the Iran-aligned group issued an evacuation warning ⁠for Riyadh's landmark Kingdom Tower, calling it a \"legitimate target.\"",
+      "keyPoints": "• A drone launched by Yemen's ​Houthis struck a gas facility in the southern Saudi city of ‌Khamis Mushait, the Saudi-led coalition said on Tuesday (December 8, 2036), ​as the Iran-aligned group issued an evacuation warning ⁠for Riyadh's landmark Kingdom Tower, calling it a \"legitimate target.\"<br>• The gas facility attack injured four people, started a fire and caused a ‌temporary halt to operations, according to the Saudi state news agency, citing an Energy Ministry official. ‌The fire was brought under control.<br>• The official said ‌authorities ⁠were assessing the damage caused and seeking to ⁠resume operations at the facility."
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
       "title": "Cuba calls on U.S. to prevent unauthorised incursions into its airspace",
       "link": "https://www.thehindu.com/news/international/cuba-calls-on-us-to-prevent-unauthorised-incursions-into-its-airspace/article71793281.ece",
       "pubDate": "Wed, 09 Dec 2026 04:18:51 +0530",
@@ -573,41 +610,6 @@
       ],
       "summary": "The U.K. government announced Tuesday (December 8, 2026) legal reforms raising the punishment to a life sentence for adults who have penetrative sex with a child under 16, prompted by the country's \"grooming gangs\" scandal.",
       "keyPoints": "• The U.K. government announced Tuesday (December 8, 2026) legal reforms raising the punishment to a life sentence for adults who have penetrative sex with a child under 16, prompted by the country's \"grooming gangs\" scandal.<br>• Under the new legislation, an adult aged 18 and over convicted of sexually penetrating a child aged under 16 will face life in jail.<br>• Currently, the maximum prison sentence for an adult for having sex with a child aged 13 to 15 is 14 years."
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Iran declares December 9 a public holiday to conserve fuel",
-      "link": "https://www.thehindu.com/news/international/iran-declares-december-9-a-public-holiday-to-conserve-fuel/article71792905.ece",
-      "pubDate": "Tue, 08 Dec 2026 23:03:56 +0530",
-      "dateIso": "2026-12-09",
-      "dateDisplay": "09 Dec 2026",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "imageUrl": "https://th-i.thgim.com/public/incoming/h12g7d/article71792912.ece/alternates/LANDSCAPE_1200/2026-11-24T114809Z_325563367_RC2L3LAZPF22_RTRMADP_3_IRAN-CRISIS-TANKERS-CMBTECH.JPG",
-      "fullParagraphs": [
-        "Iran declared Wednesday (December 9, 2026) a public holiday to conserve energy, as officials warned of substantial natural gas shortfalls due in part to the war with the United States and Israel.",
-        "Despite being a major gas producer, Iran has long suffered shortages of natural gas, used in heating, and has called on businesses to close in previous winters to reduce heating demand from businesses and public facilities.",
-        "The gas shortage has been exacerbated by the war that began in February, which saw U.S.-Israeli strikes hit key infrastructure, including natural gas facilities.",
-        "\"Given the spread of influenza, as well as the need to conserve fuel, tomorrow, Wednesday... will be a nationwide public holiday,\" said government spokeswoman Fatemeh Mohajerani during a press conference broadcast on state television.",
-        "Temperatures in Iran often drop below freezing in winter, particularly in the country's north.",
-        "\"The country's gas supply-demand imbalance reaches around 250 to 300 million cubic metres per day during peak consumption periods,\" Saeed Tavakoli, managing director of the National Iranian Gas Company, told ISNA news agency in November.",
-        "He warned that the daily shortfall could reach 430 million cubic metres on the coldest winter days.",
-        "Officials have in recent weeks urged Iranians to reduce consumption to ensure stable supplies.",
-        "Mr. Mohajerani called for \"the cooperation of our dear people\" to maintain the stability of the network and prevent disruptions to gas supplies, particularly in northern provinces, adding that homes accounted for the largest share of gas consumption.",
-        "Following the initial intense phase of the fighting, Washington has shifted to a strategy of economic pressure, expanding sanctions on the Islamic republic and maintaining a naval blockade to choke off its fuel revenues.",
-        "World / Iran / war / oil and gas - upstream activities / oil and gas - downstream activities"
-      ],
-      "deepExplanation": "<strong>1. Core Context & Background:</strong> Iran declared Wednesday (December 9, 2026) a public holiday to conserve energy, as officials warned of substantial natural gas shortfalls due in part to the war with the United States and Israel.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Despite being a major gas producer, Iran has long suffered shortages of natural gas, used in heating, and has called on businesses to close in previous winters to reduce heating demand from businesses and public facilities. The gas shortage has been exacerbated by the war that began in February, which saw U.S.-Israeli strikes hit key infrastructure, including natural gas facilities.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> World / Iran / war / oil and gas - upstream activities / oil and gas - downstream activities",
-      "vocabList": [
-        "Declared",
-        "Wednesday",
-        "December",
-        "Conserve",
-        "Officials",
-        "Substantial"
-      ],
-      "summary": "Iran declared Wednesday (December 9, 2026) a public holiday to conserve energy, as officials warned of substantial natural gas shortfalls due in part to the war with the United States and Israel.",
-      "keyPoints": "• Iran declared Wednesday (December 9, 2026) a public holiday to conserve energy, as officials warned of substantial natural gas shortfalls due in part to the war with the United States and Israel.<br>• Despite being a major gas producer, Iran has long suffered shortages of natural gas, used in heating, and has called on businesses to close in previous winters to reduce heating demand from businesses and public facilities.<br>• The gas shortage has been exacerbated by the war that began in February, which saw U.S.-Israeli strikes hit key infrastructure, including natural gas facilities."
     },
     {
       "category": "scitech",
@@ -970,8 +972,99 @@
     "2026-12-09": {
       "dateIso": "2026-12-09",
       "dateDisplay": "09 Dec 2026",
-      "updatedAt": "09 Dec 2026, 05:32 AM IST",
+      "updatedAt": "09 Dec 2026, 06:57 AM IST",
       "articles": [
+        {
+          "category": "national",
+          "categoryLabel": "🏛️ National & Polity",
+          "title": "All cost and no living in Telangana",
+          "link": "https://www.thehindu.com/news/national/telangana/all-cost-and-no-living-in-telangana/article71792193.ece",
+          "pubDate": "Wed, 09 Dec 2026 06:39:01 +0530",
+          "dateIso": "2026-12-09",
+          "dateDisplay": "09 Dec 2026",
+          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/9lzcro/article71792984.ece/alternates/LANDSCAPE_1200/DSC_1022.JPG",
+          "fullParagraphs": [
+            "Chanti Mess in Hyderabad’s Srinagar Colony does not sell idli, vada and dosa for breakfast anymore.",
+            "“It is no longer profitable. The prices of all the ingredients like rice, dal, oil and cooking gas have gone up... We cannot increase the price of these tiffin items beyond a point,” says Prasad, the restaurant’s manager.",
+            "Mr. Prasad, whose customers are hostellers and middle-class households in the area, gave a back-of-the-envelope calculation and explained why business has been bad. “A 15-kg tin of oil (palmolein) that used to cost ₹1,100 a year ago is now ₹2,100 or more. The price of fine rice is up by ₹200 to ₹300 per bag (50 kg); tur dal (used for sambar) is now ₹140 a kilo. The price of spices, including jeera (cumin), has gone up. You already know about the price of LPG cylinder,” he said.",
+            "While the price of a 19-kg commercial LPG cylinder is ₹3,094 at a dealer’s outlet, people like Mr. Prasad end up paying ₹3,500 through brokers. Last December, a cylinder cost ₹1800. After the Iran war, the price jumped and stayed 71% above that level, eroding the thin margins on which eateries operate and making businesses almost unviable.",
+            "Telangana is among the six States that breached the 7% inflation marker, recording 7.26% in October, up from 6.64% in September. The jump in prices of food items has sent household budgets soaring, leaving little to save and fall back on during emergencies."
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> Chanti Mess in Hyderabad’s Srinagar Colony does not sell idli, vada and dosa for breakfast anymore.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The prices of all the ingredients like rice, dal, oil and cooking gas have gone up... We cannot increase the price of these tiffin items beyond a point,” says Prasad, the restaurant’s manager.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The jump in prices of food items has sent household budgets soaring, leaving little to save and fall back on during emergencies.",
+          "vocabList": [
+            "Hyderabad",
+            "Srinagar",
+            "Breakfast",
+            "Profitable",
+            "Ingredients",
+            "Increase"
+          ],
+          "summary": "Chanti Mess in Hyderabad’s Srinagar Colony does not sell idli, vada and dosa for breakfast anymore.",
+          "keyPoints": "• Chanti Mess in Hyderabad’s Srinagar Colony does not sell idli, vada and dosa for breakfast anymore.<br>• “It is no longer profitable. The prices of all the ingredients like rice, dal, oil and cooking gas have gone up... We cannot increase the price of these tiffin items beyond a point,” says Prasad, the restaurant’s manager.<br>• Mr. Prasad, whose customers are hostellers and middle-class households in the area, gave a back-of-the-envelope calculation and explained why business has been bad. “A 15-kg tin of oil (palmolein) that used to cost ₹1,100 a year ago is now ₹2,100 or more. The price of fine rice is up by ₹200 to ₹300 per bag (50 kg); tur dal (used for sambar) is now ₹140 a kilo. The price of spices, including jeera (cumin), has gone up. You already know about the price of LPG cylinder,” he said."
+        },
+        {
+          "category": "national",
+          "categoryLabel": "🏛️ National & Polity",
+          "title": "When a black panther was shot dead by police in Chennai",
+          "link": "https://www.thehindu.com/news/national/tamil-nadu/when-a-black-panther-was-shot-dead-by-police-in-chennai/article71793062.ece",
+          "pubDate": "Wed, 09 Dec 2026 06:37:50 +0530",
+          "dateIso": "2026-12-09",
+          "dateDisplay": "09 Dec 2026",
+          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/qc62uz/article71793117.ece/alternates/LANDSCAPE_1200/DSC_2559.jpg",
+          "fullParagraphs": [
+            "As Forest Department and zoo authorities in Chennai continue their efforts to capture a 12-year-old male tiger that escaped from an enclosure at the rescue and rehabilitation centre near the Arignar Anna Zoological Park in Vandalur, on the outskirts of Chennai, in the early hours of December 5, the incident brings back memories of several encounters involving big cats in and around the city, particularly in connection with the zoo.",
+            "Reports in The Hindu archives over the decades recall instances of animals escaping from enclosures, rumours of big cats on the loose, elusive predators being captured, and even a panther being shot dead after attacking villagers."
+          ],
+          "deepExplanation": "<strong>Detailed Editorial Analysis:</strong> As Forest Department and zoo authorities in Chennai continue their efforts to capture a 12-year-old male tiger that escaped from an enclosure at the rescue and rehabilitation centre near the Arignar Anna Zoological Park in Vandalur, on the outskirts of Chennai, in the early hours of December 5, the incident brings back memories of several encounters involving big cats in and around the city, particularly in connection with the zoo. Reports in The Hindu archives over the decades recall instances of animals escaping from enclosures, rumours of big cats on the loose, elusive predators being captured, and even a panther being shot dead after attacking villagers.",
+          "vocabList": [
+            "Authorities",
+            "Continue",
+            "Enclosure",
+            "Rehabilitation",
+            "Zoological",
+            "Vandalur"
+          ],
+          "summary": "As Forest Department and zoo authorities in Chennai continue their efforts to capture a 12-year-old male tiger that escaped from an enclosure at the rescue and rehabilitation centre near the Arignar Anna Zoological Park in Vandalur, on the outskirts of Chennai, in the early hours of December 5, the incident brings back memories of several encounters involving big cats in and around the city, particularly in connection with the zoo.",
+          "keyPoints": "• As Forest Department and zoo authorities in Chennai continue their efforts to capture a 12-year-old male tiger that escaped from an enclosure at the rescue and rehabilitation centre near the Arignar Anna Zoological Park in Vandalur, on the outskirts of Chennai, in the early hours of December 5, the incident brings back memories of several encounters involving big cats in and around the city, particularly in connection with the zoo.<br>• Reports in The Hindu archives over the decades recall instances of animals escaping from enclosures, rumours of big cats on the loose, elusive predators being captured, and even a panther being shot dead after attacking villagers."
+        },
+        {
+          "category": "national",
+          "categoryLabel": "🏛️ National & Polity",
+          "title": "Centre working to ensure mine operated entirely by women, says Union Minister Kishan Reddy",
+          "link": "https://www.thehindu.com/news/national/centre-working-to-ensure-mine-operated-entirely-by-women-says-union-minister-kishan-reddy/article71790691.ece",
+          "pubDate": "Wed, 09 Dec 2026 05:03:06 +0530",
+          "dateIso": "2026-12-09",
+          "dateDisplay": "09 Dec 2026",
+          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+          "imageUrl": "https://th-i.thgim.com/public/incoming/yap4sm/article71790696.ece/alternates/LANDSCAPE_1200/Telangana%20Global%20Summit%20%2018.jpg",
+          "fullParagraphs": [
+            "India is aiming to be self-reliant in critical mineral exploration, processing and production with rapid reformation of the mining policies and reduction in import dependency, said the Union Minister of Mines, G. Kishan Reddy, in Kolkata on Tuesday (December 8, 2026).",
+            "Inaugurating the 18th International Mining & Machinery Exhibition (IMME) and Global Mining Summit (GMS) organised by the Confederation of Indian Industry (Eastern Region) in Kolkata’s Eco Park, Mr. Reddy, said that India has four key strengths in the mining sector: its mineral wealth, a strong domestic market, a robust policy framework and world-class engineering talent.",
+            "“We do not need to depend on foreign resources or expertise, as we have a talented young workforce of our own. We believe in the ‘Reforms Express’ and not just reforms. Through amendments to the Mines and Minerals (Development and Regulation) Act, 1957 (MMDR Act), we are encouraging private sector participation and startups in mineral exploration,” he said.",
+            "He further added that the government is also looking to strengthen its domestic capabilities in critical mineral exploration, processing and production with more participation of the private players and startups in the mining sector. The Government of India is also providing financial support for exploration for the first time.",
+            "The first phase of the Critical Mineral Processing Plant initiative has begun in coordination with the State Governments of Andhra Pradesh, Odisha, Gujarat, and Maharashtra. He also announced that the first permanent magnet production facility of India will soon be inaugurated in Hyderabad.",
+            "The minister also asserted that the Centre is working towards a plan to have a mine operated entirely by women staffers, and such an initiative will be implemented within the next two to three years.",
+            "“We wanted permission for women to work night shifts. The permission to work night shifts in mines has been provided under the labour codes. The rural women have been trained to operate heavy machinery are successfully working in mines. Women are operating heavy mining machines and shouldering key responsibilities in organisations such as the GSI (Geological Survey of India) and Coal India,” said Mr. Reddy.",
+            "He said the aim is to create an environment for women to work at every level of the mining value chain.",
+            "On mine closure and rehabilitation, he stressed the importance of restoring mined areas and safeguarding the interests of communities whose land is acquired for mining. He highlighted the GoI’s investment in scientific mine closure, with a focus on community development and converting restored mining sites into tourism destinations, and urged CII to contribute to these efforts.",
+            "Addressing the gathering, the West Bengal Industry Minister, Tapas Roy, said that the future of mining will rest on three key pillars: securing critical minerals, embracing automation, and promoting sustainability and a strong mineral economy.",
+            "“With its rich coal reserves, established industrial infrastructure, strategic location and strong engineering base, West Bengal is uniquely positioned to benefit from the next phase of growth in mining and mineral development,” he said.",
+            "He also added that an event like IMME will position West Bengal as a gateway to the East. The initiative will also create immediate opportunities for local vendors and allied sectors involved in organising the event."
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> India is aiming to be self-reliant in critical mineral exploration, processing and production with rapid reformation of the mining policies and reduction in import dependency, said the Union Minister of Mines, G.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Kishan Reddy, in Kolkata on Tuesday (December 8, 2026). Inaugurating the 18th International Mining & Machinery Exhibition (IMME) and Global Mining Summit (GMS) organised by the Confederation of Indian Industry (Eastern Region) in Kolkata’s Eco Park, Mr.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The initiative will also create immediate opportunities for local vendors and allied sectors involved in organising the event.",
+          "vocabList": [
+            "Critical",
+            "Exploration",
+            "Processing",
+            "Production",
+            "Reformation",
+            "Policies"
+          ],
+          "summary": "India is aiming to be self-reliant in critical mineral exploration, processing and production with rapid reformation of the mining policies and reduction in import dependency, said the Union Minister of Mines, G. Kishan Reddy, in Kolkata on Tuesday (December 8, 2026).",
+          "keyPoints": "• India is aiming to be self-reliant in critical mineral exploration, processing and production with rapid reformation of the mining policies and reduction in import dependency, said the Union Minister of Mines, G. Kishan Reddy, in Kolkata on Tuesday (December 8, 2026).<br>• Inaugurating the 18th International Mining & Machinery Exhibition (IMME) and Global Mining Summit (GMS) organised by the Confederation of Indian Industry (Eastern Region) in Kolkata’s Eco Park, Mr. Reddy, said that India has four key strengths in the mining sector: its mineral wealth, a strong domestic market, a robust policy framework and world-class engineering talent.<br>• “We do not need to depend on foreign resources or expertise, as we have a talented young workforce of our own. We believe in the ‘Reforms Express’ and not just reforms. Through amendments to the Mines and Minerals (Development and Regulation) Act, 1957 (MMDR Act), we are encouraging private sector participation and startups in mineral exploration,” he said."
+        },
         {
           "category": "national",
           "categoryLabel": "🏛️ National & Polity",
@@ -1066,93 +1159,6 @@
           ],
           "summary": "Maharashtra Revenue Minister Chandrashekhar Bawankule on Tuesday (December 8, 2026) declared to issue a joint Standard Operating Procedure (SOP), providing protection to revenue and police personnel facing attacks from illegal sand and minor mineral smugglers.",
           "keyPoints": "• Maharashtra Revenue Minister Chandrashekhar Bawankule on Tuesday (December 8, 2026) declared to issue a joint Standard Operating Procedure (SOP), providing protection to revenue and police personnel facing attacks from illegal sand and minor mineral smugglers.<br>• Mr. Bawankule made the announcement in the Maharashtra Legislative Council while responding to a question raised by MLC Neelam Gorhe. Mr. Bawankule also referred to Mhaswad incident in Satara district, where Police Constable Kokare was injured while stopping the illegal sand transport vehicle.<br>• “The case has been registered. Among the 31 cases registered across the state curbing illegal sand and minor mineral transport, chargesheets have been filed in 25 cases and rest are underway, “said Mr. Bawankule, adding that SOP concerning the safety precautions during raids is under way and accused will be booked under Maharashtra Control of Organised Crime Act, 1999 (MCOCA), and the Maharashtra Prevention of Dangerous Activities Act (MPDA)."
-        },
-        {
-          "category": "national",
-          "categoryLabel": "🏛️ National & Polity",
-          "title": "Two Bills pertaining to innovation authority and AI university passed in Karnataka Legislative Council",
-          "link": "https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece",
-          "pubDate": "Wed, 09 Dec 2026 02:03:58 +0530",
-          "dateIso": "2026-12-09",
-          "dateDisplay": "09 Dec 2026",
-          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/6voo44/article71793127.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-08%20at%2011.53.47.JPEG",
-          "fullParagraphs": [
-            "The Karnataka Legislative Council on Tuesday passed two Bills namely The Karnataka Innovation Authority (Amendment) Bill, 2026 and Karnataka Artificial Intelligence University Bill, 2026, which were earlier passed by the Legislative Assembly.",
-            "After Minister Priyank Kharge tabled the Bill, BJP members K.S. Naveen and Keshav Prasad sought clarification on the composition and work of the authority and emphasised the need for involving various departments connected with innovation. The Bill was passed after Mr. Kharge clarified the issues raised by the members.",
-            "However, the BJP members were not satisfied by the clarification given by Mr. Kharge on the issues raised by them regarding the contents of the Karnataka Artificial Intelligence University Bill and wanted more time for elaborate discussion on the Bill.",
-            "While BJP member C.T. Ravi seemed not convinced about the need for establishing another university, and sought to know how it would function, when the existing universities were finding it difficult to mobilise resources.",
-            "BJP member A.P. Ranganath too was not convinced about the clarification by the Minister on the role of the Governor and the law governing the establishment of the university. He demanded a detailed discussion on the Bill before passing it.",
-            "Congress member Mohan Kondajji suggested giving the Bill to the Floor Committee for further evaluation expressing unhappiness over government representatives being kept out of the board of governors of the new universities.",
-            "Minister M.B. Patil too intervened in the discussion. Ultimately the Bill was passed by the Council, even as a few members sought more time for discussion."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> The Karnataka Legislative Council on Tuesday passed two Bills namely The Karnataka Innovation Authority (Amendment) Bill, 2026 and Karnataka Artificial Intelligence University Bill, 2026, which were earlier passed by the Legislative Assembly.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> After Minister Priyank Kharge tabled the Bill, BJP members K.S. Naveen and Keshav Prasad sought clarification on the composition and work of the authority and emphasised the need for involving various departments connected with innovation.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Ultimately the Bill was passed by the Council, even as a few members sought more time for discussion.",
-          "vocabList": [
-            "Karnataka",
-            "Legislative",
-            "Innovation",
-            "Authority",
-            "Amendment",
-            "Artificial"
-          ],
-          "summary": "The Karnataka Legislative Council on Tuesday passed two Bills namely The Karnataka Innovation Authority (Amendment) Bill, 2026 and Karnataka Artificial Intelligence University Bill, 2026, which were earlier passed by the Legislative Assembly.",
-          "keyPoints": "• The Karnataka Legislative Council on Tuesday passed two Bills namely The Karnataka Innovation Authority (Amendment) Bill, 2026 and Karnataka Artificial Intelligence University Bill, 2026, which were earlier passed by the Legislative Assembly.<br>• After Minister Priyank Kharge tabled the Bill, BJP members K.S. Naveen and Keshav Prasad sought clarification on the composition and work of the authority and emphasised the need for involving various departments connected with innovation. The Bill was passed after Mr. Kharge clarified the issues raised by the members.<br>• However, the BJP members were not satisfied by the clarification given by Mr. Kharge on the issues raised by them regarding the contents of the Karnataka Artificial Intelligence University Bill and wanted more time for elaborate discussion on the Bill."
-        },
-        {
-          "category": "national",
-          "categoryLabel": "🏛️ National & Polity",
-          "title": "Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for supporting Delimitation Bill",
-          "link": "https://www.thehindu.com/news/national/rahul-gandhi-meets-youth-congress-protestors-who-targeted-opposition-mps-for-supporting-delimitation-bill/article71792459.ece",
-          "pubDate": "Wed, 09 Dec 2026 01:48:32 +0530",
-          "dateIso": "2026-12-09",
-          "dateDisplay": "09 Dec 2026",
-          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/bvhl7s/article71793123.ece/alternates/LANDSCAPE_1200/HZA3PyTa8AEwQvG.jpg",
-          "fullParagraphs": [
-            "Leader of the Opposition in the Lok Sabha Rahul Gandhi on Tuesday (December 8, 2026) met Indian Youth Congress (IYC) workers detained during protests against MPs who voted in favour of the Delimitation Bill, signalling the party leadership’s backing for the aggressive campaign despite reservations within the Congress over its targeting of former allies.",
-            "There is no official word on what transpired in the meeting but sources indicated Mr. Gandhi asked the IYC workers and protestors to stay firm in protecting the Constitution.",
-            "The meeting assumes significance as the Youth Congress campaign had targeted MPs from Opposition parties that broke ranks to support the Bill, including the Dravida Munnetra Kazhagam (DMK), the Nationalist Congress Party (Sharadchandra Pawar) and the Rashtriya Janata Dal.",
-            "Youth Congress workers staged demonstrations outside the residences of DMK MP Kanimozhi, NCP (SP) MP Supriya Sule and RJD MP Misa Bharti. Some protesters were detained following a demonstration outside Ms. Kanimozhi’s residence in Delhi when they had defaced the nameplate outside her official residence by spraying black paint.",
-            "Backing the protestors, the Opposition leader is said to have made it clear that those who “switched” sides betrayed the cause of the Constitution."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> Leader of the Opposition in the Lok Sabha Rahul Gandhi on Tuesday (December 8, 2026) met Indian Youth Congress (IYC) workers detained during protests against MPs who voted in favour of the Delimitation Bill, signalling the party leadership’s backing for the aggressive campaign despite reservations within the Congress over its targeting of former allies.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> There is no official word on what transpired in the meeting but sources indicated Mr. Gandhi asked the IYC workers and protestors to stay firm in protecting the Constitution.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Backing the protestors, the Opposition leader is said to have made it clear that those who “switched” sides betrayed the cause of the Constitution.",
-          "vocabList": [
-            "Opposition",
-            "December",
-            "Congress",
-            "Detained",
-            "Protests",
-            "Delimitation"
-          ],
-          "summary": "Leader of the Opposition in the Lok Sabha Rahul Gandhi on Tuesday (December 8, 2026) met Indian Youth Congress (IYC) workers detained during protests against MPs who voted in favour of the Delimitation Bill, signalling the party leadership’s backing for the aggressive campaign despite reservations within the Congress over its targeting of former allies.",
-          "keyPoints": "• Leader of the Opposition in the Lok Sabha Rahul Gandhi on Tuesday (December 8, 2026) met Indian Youth Congress (IYC) workers detained during protests against MPs who voted in favour of the Delimitation Bill, signalling the party leadership’s backing for the aggressive campaign despite reservations within the Congress over its targeting of former allies.<br>• There is no official word on what transpired in the meeting but sources indicated Mr. Gandhi asked the IYC workers and protestors to stay firm in protecting the Constitution.<br>• The meeting assumes significance as the Youth Congress campaign had targeted MPs from Opposition parties that broke ranks to support the Bill, including the Dravida Munnetra Kazhagam (DMK), the Nationalist Congress Party (Sharadchandra Pawar) and the Rashtriya Janata Dal."
-        },
-        {
-          "category": "national",
-          "categoryLabel": "🏛️ National & Polity",
-          "title": "Two CPOs suspended over bribery charges in Keralam’s Kochi",
-          "link": "https://www.thehindu.com/news/national/kerala/two-cpos-suspended-over-bribery-charges-in-keralams-kochi/article71790743.ece",
-          "pubDate": "Wed, 09 Dec 2026 01:44:07 +0530",
-          "dateIso": "2026-12-09",
-          "dateDisplay": "09 Dec 2026",
-          "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-          "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
-          "fullParagraphs": [
-            "Two civil police officers (CPOs) attached to the Kalamassery police station here were suspended pending inquiry over allegations of bribery.",
-            "The Thrikkakara Assistant Commissioner of police submitted an inquiry report recommending departmental action after CCTV footage surfaced reportedly showing them collecting bribes from a bar. The suspended officers were identified as M.S. Sreejith and K.P. Vinu.",
-            "Deputy Commissioner of Police (Kochi City) Arun K. Pavithran had earlier in the day confirmed that the visuals had come to the notice of the department, and that the inquiry report had recommended action against the accused officers."
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> Two civil police officers (CPOs) attached to the Kalamassery police station here were suspended pending inquiry over allegations of bribery.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The Thrikkakara Assistant Commissioner of police submitted an inquiry report recommending departmental action after CCTV footage surfaced reportedly showing them collecting bribes from a bar. The suspended officers were identified as M.S.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Pavithran had earlier in the day confirmed that the visuals had come to the notice of the department, and that the inquiry report had recommended action against the accused officers.",
-          "vocabList": [
-            "Officers",
-            "Attached",
-            "Kalamassery",
-            "Suspended",
-            "Allegations",
-            "Thrikkakara"
-          ],
-          "summary": "Two civil police officers (CPOs) attached to the Kalamassery police station here were suspended pending inquiry over allegations of bribery.",
-          "keyPoints": "• Two civil police officers (CPOs) attached to the Kalamassery police station here were suspended pending inquiry over allegations of bribery.<br>• The Thrikkakara Assistant Commissioner of police submitted an inquiry report recommending departmental action after CCTV footage surfaced reportedly showing them collecting bribes from a bar. The suspended officers were identified as M.S. Sreejith and K.P. Vinu.<br>• Deputy Commissioner of Police (Kochi City) Arun K. Pavithran had earlier in the day confirmed that the visuals had come to the notice of the department, and that the inquiry report had recommended action against the accused officers."
         },
         {
           "category": "economy",
@@ -1358,6 +1364,39 @@
         {
           "category": "ir",
           "categoryLabel": "🌐 International Relations",
+          "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower",
+          "link": "https://www.thehindu.com/news/international/houthi-drone-hits-saudi-gas-facility-as-group-threatens-famous-riyadh-tower/article71793959.ece",
+          "pubDate": "Wed, 09 Dec 2026 06:30:59 +0530",
+          "dateIso": "2026-12-09",
+          "dateDisplay": "09 Dec 2026",
+          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+          "imageUrl": "https://www.thehindu.com/theme/images/og-image.png",
+          "fullParagraphs": [
+            "A drone launched by Yemen's ​Houthis struck a gas facility in the southern Saudi city of ‌Khamis Mushait, the Saudi-led coalition said on Tuesday (December 8, 2036), ​as the Iran-aligned group issued an evacuation warning ⁠for Riyadh's landmark Kingdom Tower, calling it a \"legitimate target.\"",
+            "The gas facility attack injured four people, started a fire and caused a ‌temporary halt to operations, according to the Saudi state news agency, citing an Energy Ministry official. ‌The fire was brought under control.",
+            "The official said ‌authorities ⁠were assessing the damage caused and seeking to ⁠resume operations at the facility.",
+            "In Riyadh, the 99-storey Kingdom Tower, which houses a hotel, mosque and shopping centre and is famous for ​its inverted pinnacle arch and ‌skybridge, was the latest skyscraper to come under threat from the Houthis. Earlier this week, the militant group struck the Faisaliah Tower in the fifth Houthi strike ‌on an office tower in the Saudi capital ​since November.",
+            "Houthi military spokesperson Yahya Saree urged people to stay away from Kingdom Tower for ⁠their safety. \"This is because the tower has become a legitimate target for our forces in response to the crimes committed ‌by the Saudi enemy against the people of our beloved Yemen,\" he said on Telegram.",
+            "Fighting resumed between the Houthis and the Saudi-backed, internationally recognised Yemeni government over the summer after a years-long truce, and the Iran-aligned group has made sweeping gains on the ground, while also ‌firing at Saudi cities.",
+            "In a separate statement on Tuesday (December 8, 2026), the coalition ​said the Jazan region came under a missile attack from the Houthis, with no injuries reported.",
+            "The coalition ⁠also said Saudi air defences had intercepted and destroyed a ⁠drone launched by the Houthis towards the kingdom's western region.",
+            "There was no immediate comment from the ‌Houthis on the drone and missile incidents cited by Saudi authorities."
+          ],
+          "deepExplanation": "<strong>1. Core Context & Background:</strong> A drone launched by Yemen's ​Houthis struck a gas facility in the southern Saudi city of ‌Khamis Mushait, the Saudi-led coalition said on Tuesday (December 8, 2036), ​as the Iran-aligned group issued an evacuation warning ⁠for Riyadh's landmark Kingdom Tower, calling it a \"legitimate target.\" The gas facility attack injured four people, started a fire and caused a ‌temporary halt to operations, according to the Saudi state news agency, citing an Energy Ministry official.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> ‌The fire was brought under control. The official said ‌authorities ⁠were assessing the damage caused and seeking to ⁠resume operations at the facility.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> There was no immediate comment from the ‌Houthis on the drone and missile incidents cited by Saudi authorities.",
+          "vocabList": [
+            "Launched",
+            "Facility",
+            "Southern",
+            "Coalition",
+            "December",
+            "Evacuation"
+          ],
+          "summary": "A drone launched by Yemen's ​Houthis struck a gas facility in the southern Saudi city of ‌Khamis Mushait, the Saudi-led coalition said on Tuesday (December 8, 2036), ​as the Iran-aligned group issued an evacuation warning ⁠for Riyadh's landmark Kingdom Tower, calling it a \"legitimate target.\"",
+          "keyPoints": "• A drone launched by Yemen's ​Houthis struck a gas facility in the southern Saudi city of ‌Khamis Mushait, the Saudi-led coalition said on Tuesday (December 8, 2036), ​as the Iran-aligned group issued an evacuation warning ⁠for Riyadh's landmark Kingdom Tower, calling it a \"legitimate target.\"<br>• The gas facility attack injured four people, started a fire and caused a ‌temporary halt to operations, according to the Saudi state news agency, citing an Energy Ministry official. ‌The fire was brought under control.<br>• The official said ‌authorities ⁠were assessing the damage caused and seeking to ⁠resume operations at the facility."
+        },
+        {
+          "category": "ir",
+          "categoryLabel": "🌐 International Relations",
           "title": "Cuba calls on U.S. to prevent unauthorised incursions into its airspace",
           "link": "https://www.thehindu.com/news/international/cuba-calls-on-us-to-prevent-unauthorised-incursions-into-its-airspace/article71793281.ece",
           "pubDate": "Wed, 09 Dec 2026 04:18:51 +0530",
@@ -1519,41 +1558,6 @@
           ],
           "summary": "The U.K. government announced Tuesday (December 8, 2026) legal reforms raising the punishment to a life sentence for adults who have penetrative sex with a child under 16, prompted by the country's \"grooming gangs\" scandal.",
           "keyPoints": "• The U.K. government announced Tuesday (December 8, 2026) legal reforms raising the punishment to a life sentence for adults who have penetrative sex with a child under 16, prompted by the country's \"grooming gangs\" scandal.<br>• Under the new legislation, an adult aged 18 and over convicted of sexually penetrating a child aged under 16 will face life in jail.<br>• Currently, the maximum prison sentence for an adult for having sex with a child aged 13 to 15 is 14 years."
-        },
-        {
-          "category": "ir",
-          "categoryLabel": "🌐 International Relations",
-          "title": "Iran declares December 9 a public holiday to conserve fuel",
-          "link": "https://www.thehindu.com/news/international/iran-declares-december-9-a-public-holiday-to-conserve-fuel/article71792905.ece",
-          "pubDate": "Tue, 08 Dec 2026 23:03:56 +0530",
-          "dateIso": "2026-12-09",
-          "dateDisplay": "09 Dec 2026",
-          "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-          "imageUrl": "https://th-i.thgim.com/public/incoming/h12g7d/article71792912.ece/alternates/LANDSCAPE_1200/2026-11-24T114809Z_325563367_RC2L3LAZPF22_RTRMADP_3_IRAN-CRISIS-TANKERS-CMBTECH.JPG",
-          "fullParagraphs": [
-            "Iran declared Wednesday (December 9, 2026) a public holiday to conserve energy, as officials warned of substantial natural gas shortfalls due in part to the war with the United States and Israel.",
-            "Despite being a major gas producer, Iran has long suffered shortages of natural gas, used in heating, and has called on businesses to close in previous winters to reduce heating demand from businesses and public facilities.",
-            "The gas shortage has been exacerbated by the war that began in February, which saw U.S.-Israeli strikes hit key infrastructure, including natural gas facilities.",
-            "\"Given the spread of influenza, as well as the need to conserve fuel, tomorrow, Wednesday... will be a nationwide public holiday,\" said government spokeswoman Fatemeh Mohajerani during a press conference broadcast on state television.",
-            "Temperatures in Iran often drop below freezing in winter, particularly in the country's north.",
-            "\"The country's gas supply-demand imbalance reaches around 250 to 300 million cubic metres per day during peak consumption periods,\" Saeed Tavakoli, managing director of the National Iranian Gas Company, told ISNA news agency in November.",
-            "He warned that the daily shortfall could reach 430 million cubic metres on the coldest winter days.",
-            "Officials have in recent weeks urged Iranians to reduce consumption to ensure stable supplies.",
-            "Mr. Mohajerani called for \"the cooperation of our dear people\" to maintain the stability of the network and prevent disruptions to gas supplies, particularly in northern provinces, adding that homes accounted for the largest share of gas consumption.",
-            "Following the initial intense phase of the fighting, Washington has shifted to a strategy of economic pressure, expanding sanctions on the Islamic republic and maintaining a naval blockade to choke off its fuel revenues.",
-            "World / Iran / war / oil and gas - upstream activities / oil and gas - downstream activities"
-          ],
-          "deepExplanation": "<strong>1. Core Context & Background:</strong> Iran declared Wednesday (December 9, 2026) a public holiday to conserve energy, as officials warned of substantial natural gas shortfalls due in part to the war with the United States and Israel.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Despite being a major gas producer, Iran has long suffered shortages of natural gas, used in heating, and has called on businesses to close in previous winters to reduce heating demand from businesses and public facilities. The gas shortage has been exacerbated by the war that began in February, which saw U.S.-Israeli strikes hit key infrastructure, including natural gas facilities.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> World / Iran / war / oil and gas - upstream activities / oil and gas - downstream activities",
-          "vocabList": [
-            "Declared",
-            "Wednesday",
-            "December",
-            "Conserve",
-            "Officials",
-            "Substantial"
-          ],
-          "summary": "Iran declared Wednesday (December 9, 2026) a public holiday to conserve energy, as officials warned of substantial natural gas shortfalls due in part to the war with the United States and Israel.",
-          "keyPoints": "• Iran declared Wednesday (December 9, 2026) a public holiday to conserve energy, as officials warned of substantial natural gas shortfalls due in part to the war with the United States and Israel.<br>• Despite being a major gas producer, Iran has long suffered shortages of natural gas, used in heating, and has called on businesses to close in previous winters to reduce heating demand from businesses and public facilities.<br>• The gas shortage has been exacerbated by the war that began in February, which saw U.S.-Israeli strikes hit key infrastructure, including natural gas facilities."
         },
         {
           "category": "scitech",
@@ -3831,169 +3835,169 @@
       "id": "gk_09 Dec 2026_1",
       "cat": "🏛️ National & Polity",
       "date": "09 Dec 2026",
-      "qEn": "[09 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Four deaths have been confirmed as Nipah-related, two each from Jagtial and Karimnagar....\"?",
-      "qHi": "[09 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Four deaths have been confirmed as Nipah-related, two each from Jagtial and Karimnagar....\"?",
-      "qMr": "[09 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Four deaths have been confirmed as Nipah-related, two each from Jagtial and Karimnagar....\"?",
+      "qEn": "[09 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Chanti Mess in Hyderabad’s Srinagar Colony does not sell idli, vada and dosa for breakfast anymore....\"?",
+      "qHi": "[09 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Chanti Mess in Hyderabad’s Srinagar Colony does not sell idli, vada and dosa for breakfast anymore....\"?",
+      "qMr": "[09 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Chanti Mess in Hyderabad’s Srinagar Colony does not sell idli, vada and dosa for breakfast anymore....\"?",
       "optsEn": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel",
+        "All cost and no living in Telangana"
+      ],
+      "optsHi": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel",
+        "All cost and no living in Telangana"
+      ],
+      "optsMr": [
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel",
+        "All cost and no living in Telangana"
+      ],
+      "ans": 3,
+      "explanation": "<strong>1. Core Context & Background:</strong> Chanti Mess in Hyderabad’s Srinagar Colony does not sell idli, vada and dosa for breakfast anymore.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The prices of all the ingredients like rice, dal, oil and cooking gas have gone up... We cannot increase the price of these tiffin items beyond a point,” says Prasad, the restaurant’s manager.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The jump in prices of food items has sent household budgets soaring, leaving little to save and fall back on during emergencies."
+    },
+    {
+      "id": "gk_09 Dec 2026_2",
+      "cat": "🏛️ National & Polity",
+      "date": "09 Dec 2026",
+      "qEn": "[09 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"As Forest Department and zoo authorities in Chennai continue their efforts to capture a 12-year-old male tiger that escaped from a...\"?",
+      "qHi": "[09 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"As Forest Department and zoo authorities in Chennai continue their efforts to capture a 12-year-old male tiger that escaped from a...\"?",
+      "qMr": "[09 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"As Forest Department and zoo authorities in Chennai continue their efforts to capture a 12-year-old male tiger that escaped from a...\"?",
+      "optsEn": [
+        "When a black panther was shot dead by police in Chennai",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsHi": [
+        "When a black panther was shot dead by police in Chennai",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
       "optsMr": [
+        "When a black panther was shot dead by police in Chennai",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel"
       ],
-      "ans": 1,
+      "ans": 0,
+      "explanation": "<strong>Detailed Editorial Analysis:</strong> As Forest Department and zoo authorities in Chennai continue their efforts to capture a 12-year-old male tiger that escaped from an enclosure at the rescue and rehabilitation centre near the Arignar Anna Zoological Park in Vandalur, on the outskirts of Chennai, in the early hours of December 5, the incident brings back memories of several encounters involving big cats in and around the city, particularly in connection with the zoo. Reports in The Hindu archives over the decades recall instances of animals escaping from enclosures, rumours of big cats on the loose, elusive predators being captured, and even a panther being shot dead after attacking villagers."
+    },
+    {
+      "id": "gk_09 Dec 2026_3",
+      "cat": "🏛️ National & Polity",
+      "date": "09 Dec 2026",
+      "qEn": "[09 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"India is aiming to be self-reliant in critical mineral exploration, processing and production with rapid reformation of the mining...\"?",
+      "qHi": "[09 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"India is aiming to be self-reliant in critical mineral exploration, processing and production with rapid reformation of the mining...\"?",
+      "qMr": "[09 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"India is aiming to be self-reliant in critical mineral exploration, processing and production with rapid reformation of the mining...\"?",
+      "optsEn": [
+        "Centre working to ensure mine operated entirely by women, says Union Minister Kish...",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsHi": [
+        "Centre working to ensure mine operated entirely by women, says Union Minister Kish...",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsMr": [
+        "Centre working to ensure mine operated entirely by women, says Union Minister Kish...",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "ans": 0,
+      "explanation": "<strong>1. Core Context & Background:</strong> India is aiming to be self-reliant in critical mineral exploration, processing and production with rapid reformation of the mining policies and reduction in import dependency, said the Union Minister of Mines, G.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Kishan Reddy, in Kolkata on Tuesday (December 8, 2026). Inaugurating the 18th International Mining & Machinery Exhibition (IMME) and Global Mining Summit (GMS) organised by the Confederation of Indian Industry (Eastern Region) in Kolkata’s Eco Park, Mr.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> The initiative will also create immediate opportunities for local vendors and allied sectors involved in organising the event."
+    },
+    {
+      "id": "gk_09 Dec 2026_4",
+      "cat": "🏛️ National & Polity",
+      "date": "09 Dec 2026",
+      "qEn": "[09 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Four deaths have been confirmed as Nipah-related, two each from Jagtial and Karimnagar....\"?",
+      "qHi": "[09 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Four deaths have been confirmed as Nipah-related, two each from Jagtial and Karimnagar....\"?",
+      "qMr": "[09 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Four deaths have been confirmed as Nipah-related, two each from Jagtial and Karimnagar....\"?",
+      "optsEn": [
+        "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsHi": [
+        "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "optsMr": [
+        "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
+        "Ministry of Home Affairs & NITI Aayog Joint Directive",
+        "15th Finance Commission Special State Grant",
+        "Inter-State Council Constitutional Review Panel"
+      ],
+      "ans": 0,
       "explanation": "<strong>1. Core Context & Background:</strong> Four deaths have been confirmed as Nipah-related, two each from Jagtial and Karimnagar.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> While two other persons are under treatment in Jagtial, 16 are mildly symptomatic but tested negative and are kept in isolation. They will be tested again after 21 days.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Damodar Rajanarasimha directed officials to isolate people with Acute Encephalitis Syndrome and Acute Respiratory Distress Syndrome, in erstwhile Karimnagar and Nizamabad districts."
     },
     {
-      "id": "gk_09 Dec 2026_2",
+      "id": "gk_09 Dec 2026_5",
       "cat": "🏛️ National & Polity",
       "date": "09 Dec 2026",
       "qEn": "[09 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Sreerampur MP and Mamata All India Trinamool Congress leader Kalyan Banerjee on Tuesday (December 8, 2026) met the Leader of Oppos...\"?",
       "qHi": "[09 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Sreerampur MP and Mamata All India Trinamool Congress leader Kalyan Banerjee on Tuesday (December 8, 2026) met the Leader of Oppos...\"?",
       "qMr": "[09 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Sreerampur MP and Mamata All India Trinamool Congress leader Kalyan Banerjee on Tuesday (December 8, 2026) met the Leader of Oppos...\"?",
       "optsEn": [
-        "Kalyan Banerjee meets Rahul Gandhi, lauds his fight against BJP",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Kalyan Banerjee meets Rahul Gandhi, lauds his fight against BJP"
       ],
       "optsHi": [
-        "Kalyan Banerjee meets Rahul Gandhi, lauds his fight against BJP",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Kalyan Banerjee meets Rahul Gandhi, lauds his fight against BJP"
       ],
       "optsMr": [
-        "Kalyan Banerjee meets Rahul Gandhi, lauds his fight against BJP",
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
+        "Inter-State Council Constitutional Review Panel",
+        "Kalyan Banerjee meets Rahul Gandhi, lauds his fight against BJP"
       ],
-      "ans": 0,
+      "ans": 3,
       "explanation": "<strong>1. Core Context & Background:</strong> Sreerampur MP and Mamata All India Trinamool Congress leader Kalyan Banerjee on Tuesday (December 8, 2026) met the Leader of Opposition in Lok Sabha and Congress leader Rahul Gandhi.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The meeting days after the Delimitation Bill was passed in both the Houses of Parliament, sparked speculation whether the four term Trinamool MP was trying to align with the grand old party. Banerjee could not participate in the voting process in the Lok Sabha because of his suspension.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> “Whatever I say turns out to be true, but Didi does not heed to my advice,” he had said."
     },
     {
-      "id": "gk_09 Dec 2026_3",
+      "id": "gk_09 Dec 2026_6",
       "cat": "🏛️ National & Polity",
       "date": "09 Dec 2026",
       "qEn": "[09 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Maharashtra Revenue Minister Chandrashekhar Bawankule on Tuesday (December 8, 2026) declared to issue a joint Standard Operating P...\"?",
       "qHi": "[09 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Maharashtra Revenue Minister Chandrashekhar Bawankule on Tuesday (December 8, 2026) declared to issue a joint Standard Operating P...\"?",
       "qMr": "[09 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Maharashtra Revenue Minister Chandrashekhar Bawankule on Tuesday (December 8, 2026) declared to issue a joint Standard Operating P...\"?",
       "optsEn": [
-        "Maharashtra govt to issue joint SOP to protect revenue and police personnel facing...",
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsHi": [
-        "Maharashtra govt to issue joint SOP to protect revenue and police personnel facing...",
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsMr": [
-        "Maharashtra govt to issue joint SOP to protect revenue and police personnel facing...",
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "ans": 0,
-      "explanation": "<strong>1. Core Context & Background:</strong> Maharashtra Revenue Minister Chandrashekhar Bawankule on Tuesday (December 8, 2026) declared to issue a joint Standard Operating Procedure (SOP), providing protection to revenue and police personnel facing attacks from illegal sand and minor mineral smugglers.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Bawankule made the announcement in the Maharashtra Legislative Council while responding to a question raised by MLC Neelam Gorhe. Bawankule also referred to Mhaswad incident in Satara district, where Police Constable Kokare was injured while stopping the illegal sand transport vehicle.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> I have asked officials not to send the proposals for a year, it has been ignored.”"
-    },
-    {
-      "id": "gk_09 Dec 2026_4",
-      "cat": "🏛️ National & Polity",
-      "date": "09 Dec 2026",
-      "qEn": "[09 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"The Karnataka Legislative Council on Tuesday passed two Bills namely The Karnataka Innovation Authority (Amendment) Bill, 2026 and...\"?",
-      "qHi": "[09 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"The Karnataka Legislative Council on Tuesday passed two Bills namely The Karnataka Innovation Authority (Amendment) Bill, 2026 and...\"?",
-      "qMr": "[09 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"The Karnataka Legislative Council on Tuesday passed two Bills namely The Karnataka Innovation Authority (Amendment) Bill, 2026 and...\"?",
-      "optsEn": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Two Bills pertaining to innovation authority and AI university passed in Karnataka...",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsHi": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Two Bills pertaining to innovation authority and AI university passed in Karnataka...",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsMr": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Two Bills pertaining to innovation authority and AI university passed in Karnataka...",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "ans": 1,
-      "explanation": "<strong>1. Core Context & Background:</strong> The Karnataka Legislative Council on Tuesday passed two Bills namely The Karnataka Innovation Authority (Amendment) Bill, 2026 and Karnataka Artificial Intelligence University Bill, 2026, which were earlier passed by the Legislative Assembly.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> After Minister Priyank Kharge tabled the Bill, BJP members K.S. Naveen and Keshav Prasad sought clarification on the composition and work of the authority and emphasised the need for involving various departments connected with innovation.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Ultimately the Bill was passed by the Council, even as a few members sought more time for discussion."
-    },
-    {
-      "id": "gk_09 Dec 2026_5",
-      "cat": "🏛️ National & Polity",
-      "date": "09 Dec 2026",
-      "qEn": "[09 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Leader of the Opposition in the Lok Sabha Rahul Gandhi on Tuesday (December 8, 2026) met Indian Youth Congress (IYC) workers detai...\"?",
-      "qHi": "[09 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Leader of the Opposition in the Lok Sabha Rahul Gandhi on Tuesday (December 8, 2026) met Indian Youth Congress (IYC) workers detai...\"?",
-      "qMr": "[09 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Leader of the Opposition in the Lok Sabha Rahul Gandhi on Tuesday (December 8, 2026) met Indian Youth Congress (IYC) workers detai...\"?",
-      "optsEn": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for suppo...",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsHi": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for suppo...",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "optsMr": [
-        "Ministry of Home Affairs & NITI Aayog Joint Directive",
-        "Rahul Gandhi meets Youth Congress protestors who targeted Opposition MPs for suppo...",
-        "15th Finance Commission Special State Grant",
-        "Inter-State Council Constitutional Review Panel"
-      ],
-      "ans": 1,
-      "explanation": "<strong>1. Core Context & Background:</strong> Leader of the Opposition in the Lok Sabha Rahul Gandhi on Tuesday (December 8, 2026) met Indian Youth Congress (IYC) workers detained during protests against MPs who voted in favour of the Delimitation Bill, signalling the party leadership’s backing for the aggressive campaign despite reservations within the Congress over its targeting of former allies.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> There is no official word on what transpired in the meeting but sources indicated Mr. Gandhi asked the IYC workers and protestors to stay firm in protecting the Constitution.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Backing the protestors, the Opposition leader is said to have made it clear that those who “switched” sides betrayed the cause of the Constitution."
-    },
-    {
-      "id": "gk_09 Dec 2026_6",
-      "cat": "🏛️ National & Polity",
-      "date": "09 Dec 2026",
-      "qEn": "[09 Dec 2026 | 🏛️ National & Polity] With reference to today's current affairs, which of the following headlines/developments is highlighted in the news: \"Two civil police officers (CPOs) attached to the Kalamassery police station here were suspended pending inquiry over allegations o...\"?",
-      "qHi": "[09 Dec 2026 | 🏛️ National & Polity] आज के समसामयिक घटनाक्रम (Current Affairs) के संदर्भ में, निम्नलिखित में से कौन-सा प्रमुख विषय चर्चा में है: \"Two civil police officers (CPOs) attached to the Kalamassery police station here were suspended pending inquiry over allegations o...\"?",
-      "qMr": "[09 Dec 2026 | 🏛️ National & Polity] आजच्या चालू घडामोडींच्या संदर्भात खालीलपैकी कोणता महत्त्वाचा विषय चर्चेत आहे: \"Two civil police officers (CPOs) attached to the Kalamassery police station here were suspended pending inquiry over allegations o...\"?",
-      "optsEn": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel",
-        "Two CPOs suspended over bribery charges in Keralam’s Kochi"
+        "Maharashtra govt to issue joint SOP to protect revenue and police personnel facing..."
       ],
       "optsHi": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel",
-        "Two CPOs suspended over bribery charges in Keralam’s Kochi"
+        "Maharashtra govt to issue joint SOP to protect revenue and police personnel facing..."
       ],
       "optsMr": [
         "Ministry of Home Affairs & NITI Aayog Joint Directive",
         "15th Finance Commission Special State Grant",
         "Inter-State Council Constitutional Review Panel",
-        "Two CPOs suspended over bribery charges in Keralam’s Kochi"
+        "Maharashtra govt to issue joint SOP to protect revenue and police personnel facing..."
       ],
       "ans": 3,
-      "explanation": "<strong>1. Core Context & Background:</strong> Two civil police officers (CPOs) attached to the Kalamassery police station here were suspended pending inquiry over allegations of bribery.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> The Thrikkakara Assistant Commissioner of police submitted an inquiry report recommending departmental action after CCTV footage surfaced reportedly showing them collecting bribes from a bar. The suspended officers were identified as M.S.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> Pavithran had earlier in the day confirmed that the visuals had come to the notice of the department, and that the inquiry report had recommended action against the accused officers."
+      "explanation": "<strong>1. Core Context & Background:</strong> Maharashtra Revenue Minister Chandrashekhar Bawankule on Tuesday (December 8, 2026) declared to issue a joint Standard Operating Procedure (SOP), providing protection to revenue and police personnel facing attacks from illegal sand and minor mineral smugglers.<br><br><strong>2. Key Constitutional / Economic / Policy Analysis:</strong> Bawankule made the announcement in the Maharashtra Legislative Council while responding to a question raised by MLC Neelam Gorhe. Bawankule also referred to Mhaswad incident in Satara district, where Police Constable Kokare was injured while stopping the illegal sand transport vehicle.<br><br><strong>3. Way Forward & Exam Conclusion:</strong> I have asked officials not to send the proposals for a year, it has been ignored.”"
     },
     {
       "id": "gk_09 Dec 2026_7",
