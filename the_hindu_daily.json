@@ -1,12 +1,12 @@
 {
-  "updatedAt": "09 Dec 2026, 04:59 AM IST",
+  "updatedAt": "09 Dec 2026, 05:32 AM IST",
   "currentDateIso": "2026-12-09",
   "currentDateDisplay": "09 Dec 2026",
   "availableDates": [
     {
       "dateIso": "2026-12-09",
       "dateDisplay": "09 Dec 2026",
-      "updatedAt": "09 Dec 2026, 04:59 AM IST",
+      "updatedAt": "09 Dec 2026, 05:32 AM IST",
       "articleCount": 30
     },
     {
@@ -23,7 +23,7 @@
     }
   ],
   "hookLine1": "The Hindu Printed Broadsheet & Editorial Digest (09 Dec 2026)",
-  "hookLine2": "100% In-App Full Newspaper Pages & Deep Editorial Analysis • Updated: 09 Dec 2026, 04:59 AM IST",
+  "hookLine2": "100% In-App Full Newspaper Pages & Deep Editorial Analysis • Updated: 09 Dec 2026, 05:32 AM IST",
   "totalArticles": 30,
   "articles": [
     {
@@ -970,7 +970,7 @@
     "2026-12-09": {
       "dateIso": "2026-12-09",
       "dateDisplay": "09 Dec 2026",
-      "updatedAt": "09 Dec 2026, 04:59 AM IST",
+      "updatedAt": "09 Dec 2026, 05:32 AM IST",
       "articles": [
         {
           "category": "national",
