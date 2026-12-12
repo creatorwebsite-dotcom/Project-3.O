@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11 22:25:01",
+  "updated_at": "2026-12-12 01:34:05",
   "window_days": 15,
   "category_counts": {
-    "latest_jobs": 250,
-    "results": 44,
-    "admit_cards": 63,
-    "answer_keys": 53,
+    "latest_jobs": 233,
+    "results": 42,
+    "admit_cards": 49,
+    "answer_keys": 52,
     "syllabus": 12,
-    "admissions": 16
+    "admissions": 15
   },
   "trending_top_6": [
     {
@@ -38,29 +38,29 @@
       "active": true
     },
     {
-      "id": "fa0c35ccbbaf",
-      "title": "UPPSC Pre 2026 Admit Card",
-      "sub": "Date Extended",
-      "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
-      "details": "Name Of Post : UPPSC Combined State / Upper Subordinate Services (PCS) (GEN./SPL.) Examination 2026 Pre Exam City / Admit Card for 500 Post Post Date / Update : 27 November 2026 | 03:00 PM Short Information Uttar Pradesh Public Service Commission UPPSC has released the Combined State Upper Subordinate Services Examination 2026 Notification. Those candidates who are Enrolled in this UPPSC Pre Recruitment 2026 Exam can Download Admit Card. Read the notification for UPPSC Prelim 2026 Exam, eligibility, Subject Details information, Document Required, age limit, How to Apply and all other information.",
-      "rushScore": 123,
-      "active": true
-    },
-    {
-      "id": "a427bc919bcf",
-      "title": "UPPSC Pre 2026 Exam City Details",
-      "sub": "Date Extended",
-      "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
-      "details": "Name Of Post : UPPSC Combined State / Upper Subordinate Services (PCS) (GEN./SPL.) Examination 2026 Pre Exam City / Admit Card for 500 Post Post Date / Update : 27 November 2026 | 03:00 PM Short Information Uttar Pradesh Public Service Commission UPPSC has released the Combined State Upper Subordinate Services Examination 2026 Notification. Those candidates who are Enrolled in this UPPSC Pre Recruitment 2026 Exam can Download Admit Card. Read the notification for UPPSC Prelim 2026 Exam, eligibility, Subject Details information, Document Required, age limit, How to Apply and all other information.",
-      "rushScore": 123,
-      "active": true
-    },
-    {
       "id": "8c29c354b4fd",
       "title": "UP Police Constable Form (2954 Posts)",
       "sub": "Latest Jobs",
       "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
       "details": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) , has released a Notification on its official website for the recruitment of UP Police Constable Posts. This recruitment is for 2954 posts . UP Police Application Form will start on 11 December 2026 & the candidates can apply until 10 January 2027 . The Minimum age required is 18 Years & The Maximum Age Is 22 – 25 Years as on 01 July 2026. Candidates must check the complete details for UP Police Constable Recruitment 2026 which has given below. ( Advt. No. PRPB-B 18/2026 )",
+      "rushScore": 118,
+      "active": true
+    },
+    {
+      "id": "a797554c1a88",
+      "title": "UP Police Constable Online Form 2026 (2954 Posts)",
+      "sub": "Latest Jobs",
+      "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+      "details": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) , has released a Notification on its official website for the recruitment of UP Police Constable Posts. This recruitment is for 2954 posts . UP Police Application Form will start on 11 December 2026 & the candidates can apply until 10 January 2027 . The Minimum age required is 18 Years & The Maximum Age Is 22 – 25 Years as on 01 July 2026. Candidates must check the complete details for UP Police Constable Recruitment 2026 which has given below. ( Advt. No. PRPB-B 18/2026 )",
+      "rushScore": 118,
+      "active": true
+    },
+    {
+      "id": "bac0cc32fa5b",
+      "title": "UP Police Constable Online Form 2026",
+      "sub": "Latest Jobs",
+      "url": "https://www.upprpb.in/",
+      "details": "Name Of Post : UP Police UPPRPB Constable Recruitment 2026-27 Apply Online for 2954 Post Post Date / Update : 10 December 2026 | 01:02 PM Short Information Uttar Pradesh Police Recruitment & Promotion Board UPPRPB has released the notification for the recruitment of UP Police Constable Recruitment 2026-27. Those Candidates Are Interested to the Following UP Police Constable (Sipahi) Recruitment 2026-2027 Vacancy Can Apply Online from 11/12/2026 to 10/01/2027 . See the advertisement for information related to age limit, syllabus, selection procedure, pay scale and all other information 2026-27.",
       "rushScore": 118,
       "active": true
     }
